@@ -1,0 +1,1346 @@
+{
+ "version": 1,
+ "updated": "19 Kasım 2026",
+ "scenes": [
+  {
+   "id": "kafe",
+   "title": "Kafe",
+   "sub": "Sipariş vermek, ödemek",
+   "lines": [
+    [
+     "t",
+     "Hi, what can I get for you?",
+     "Merhaba, size ne getireyim?"
+    ],
+    [
+     "m",
+     "Can I see the menu first, please?",
+     "Önce menüyü görebilir miyim lütfen?"
+    ],
+    [
+     "t",
+     "Sure, here you go. Our special today is a caramel latte. Would you like to try it?",
+     "Tabii, buyurun. Bugünün özel içeceği karamelli latte. Denemek ister misiniz?"
+    ],
+    [
+     "m",
+     "Yes, I'd like to try it.",
+     "Evet, denemek isterim."
+    ],
+    [
+     "t",
+     "Great choice! What size would you like? And is it for here or to go?",
+     "Harika seçim! Hangi boy olsun? Burada mı, paket mi?"
+    ],
+    [
+     "m",
+     "A medium, for here, please.",
+     "Orta boy, burada içeceğim lütfen."
+    ],
+    [
+     "t",
+     "That's five dollars. Cash or card?",
+     "5 dolar. Nakit mi, kart mı?"
+    ],
+    [
+     "m",
+     "I'll pay cash.",
+     "Nakit ödeyeceğim."
+    ],
+    [
+     "t",
+     "Here's your change. Please have a seat, I'll bring it to you.",
+     "Para üstünüz. Lütfen oturun, ben getiririm."
+    ],
+    [
+     "m",
+     "Thanks a lot.",
+     "Çok teşekkürler."
+    ],
+    [
+     "t",
+     "Here's your caramel latte. How does it taste?",
+     "Karamelli latteniz. Tadı nasıl?"
+    ],
+    [
+     "m",
+     "Let me try it first, then I'll tell you.",
+     "Önce bir tadayım, sonra söylerim."
+    ],
+    [
+     "m",
+     "It's delicious.",
+     "Çok lezzetli."
+    ],
+    [
+     "t",
+     "I'm glad you like it! If you need anything else, just let me know.",
+     "Beğenmenize sevindim! Başka bir şey lazım olursa söylemeniz yeter."
+    ],
+    [
+     "m",
+     "Thanks, I will.",
+     "Teşekkürler, söylerim."
+    ]
+   ]
+  },
+  {
+   "id": "sokak",
+   "title": "Sokak",
+   "sub": "Yol sormak",
+   "lines": [
+    [
+     "m",
+     "Excuse me, is there a bank around here?",
+     "Affedersiniz, buralarda banka var mı?"
+    ],
+    [
+     "t",
+     "Yes, there's one on Main Street. Go straight, then turn left at the traffic lights. It's next to the pharmacy.",
+     "Evet, Ana Cadde'de bir tane var. Düz gidin, trafik ışıklarından sola dönün. Eczanenin yanında."
+    ],
+    [
+     "m",
+     "Thank you so much. Have a nice day.",
+     "Çok teşekkürler. İyi günler."
+    ],
+    [
+     "t",
+     "You too!",
+     "Size de!"
+    ]
+   ]
+  },
+  {
+   "id": "banka",
+   "title": "Banka",
+   "sub": "Para çekmek",
+   "lines": [
+    [
+     "t",
+     "Good morning! How can I help you today?",
+     "Günaydın! Bugün size nasıl yardımcı olabilirim?"
+    ],
+    [
+     "m",
+     "I'd like to withdraw some money, please.",
+     "Biraz para çekmek istiyorum lütfen."
+    ],
+    [
+     "t",
+     "Sure. How much would you like to withdraw? And can I see your ID, please?",
+     "Tabii. Ne kadar çekmek istersiniz? Kimliğinizi görebilir miyim?"
+    ],
+    [
+     "m",
+     "Here you go. I'd like to withdraw five hundred dollars.",
+     "Buyurun. Beş yüz dolar çekmek istiyorum."
+    ],
+    [
+     "t",
+     "How would you like your money? In hundreds or in twenties?",
+     "Paranızı nasıl istersiniz? Yüzlük mü, yirmilik mi?"
+    ],
+    [
+     "m",
+     "Hundreds, please.",
+     "Yüzlük lütfen."
+    ],
+    [
+     "t",
+     "Here you go. Is there anything else I can help you with?",
+     "Buyurun. Yardımcı olabileceğim başka bir şey var mı?",
+     [
+      "Is there anything else",
+      "I can help you with?"
+     ]
+    ],
+    [
+     "m",
+     "No, that's all. Thanks a lot!",
+     "Hayır, bu kadar. Çok teşekkürler!"
+    ],
+    [
+     "t",
+     "You're welcome. Have a great day!",
+     "Rica ederim. İyi günler!"
+    ],
+    [
+     "m",
+     "Thanks, you too!",
+     "Teşekkürler, size de!"
+    ]
+   ]
+  },
+  {
+   "id": "market",
+   "title": "Market",
+   "sub": "Ürün aramak, kasada ödemek",
+   "lines": [
+    [
+     "m",
+     "Excuse me, I'm looking for milk. Where can I find it?",
+     "Affedersiniz, süt arıyorum. Nerede bulabilirim?"
+    ],
+    [
+     "t",
+     "The milk is in aisle five, in the fridge section on your left.",
+     "Süt beşinci reyonda, solunuzdaki soğutucu bölümünde."
+    ],
+    [
+     "m",
+     "Thanks a lot. Have a nice day.",
+     "Çok teşekkürler. İyi günler."
+    ],
+    [
+     "t",
+     "Hi! Did you find everything you were looking for?",
+     "Merhaba! Aradığınız her şeyi buldunuz mu?"
+    ],
+    [
+     "m",
+     "Yes, I found everything.",
+     "Evet, her şeyi buldum."
+    ],
+    [
+     "t",
+     "That's three fifty. Do you need a bag?",
+     "3,50 dolar. Poşet ister misiniz?"
+    ],
+    [
+     "m",
+     "Yes, please.",
+     "Evet, lütfen."
+    ],
+    [
+     "t",
+     "Cash or card?",
+     "Nakit mi, kart mı?"
+    ],
+    [
+     "m",
+     "Card, please.",
+     "Kart lütfen."
+    ],
+    [
+     "t",
+     "Please tap or insert your card.",
+     "Lütfen kartınızı okutun ya da takın.",
+     [
+      "Please tap",
+      "or insert your card."
+     ]
+    ],
+    [
+     "t",
+     "Here's your receipt. Have a great day!",
+     "Fişiniz. İyi günler!"
+    ],
+    [
+     "m",
+     "Thanks, you too!",
+     "Teşekkürler, size de!"
+    ]
+   ]
+  },
+  {
+   "id": "taksi",
+   "title": "Taksi",
+   "sub": "Havalimanına gitmek",
+   "lines": [
+    [
+     "t",
+     "Hi there! Where to?",
+     "Merhaba! Nereye?"
+    ],
+    [
+     "m",
+     "To the airport, please.",
+     "Havalimanına lütfen."
+    ],
+    [
+     "t",
+     "Which terminal?",
+     "Hangi terminal?"
+    ],
+    [
+     "m",
+     "The main terminal, please.",
+     "Ana terminal lütfen."
+    ],
+    [
+     "t",
+     "Are you in a hurry? Traffic is a bit heavy right now.",
+     "Aceleniz var mı? Şu an trafik biraz yoğun."
+    ],
+    [
+     "m",
+     "Yes, I'm in a hurry. My flight's in two hours.",
+     "Evet, acelem var. Uçuşum iki saat sonra."
+    ],
+    [
+     "t",
+     "Don't worry, I'll take the highway. We'll be there in time.",
+     "Merak etmeyin, otoyoldan gideceğim. Zamanında orada oluruz.",
+     [
+      "Don't worry,",
+      "I'll take the highway.",
+      "We'll be there in time."
+     ]
+    ],
+    [
+     "m",
+     "How long will it take to get there?",
+     "Oraya varmak ne kadar sürer?",
+     [
+      "How long will it take",
+      "to get there?"
+     ]
+    ],
+    [
+     "t",
+     "About twenty-five minutes.",
+     "Yaklaşık 25 dakika."
+    ],
+    [
+     "t",
+     "Here we are at the main terminal. That's forty dollars, please.",
+     "İşte ana terminaldeyiz. 40 dolar lütfen.",
+     [
+      "Here we are",
+      "at the main terminal."
+     ]
+    ],
+    [
+     "m",
+     "Here you go. Keep the change.",
+     "Buyurun. Üstü kalsın."
+    ],
+    [
+     "t",
+     "Thank you so much! Have a safe flight!",
+     "Çok teşekkürler! İyi uçuşlar!"
+    ]
+   ]
+  },
+  {
+   "id": "havalimani",
+   "title": "Havalimanı",
+   "sub": "Check-in",
+   "lines": [
+    [
+     "t",
+     "Good afternoon! Where are you flying today? Can I see your passport, please?",
+     "İyi günler! Bugün nereye uçuyorsunuz? Pasaportunuzu görebilir miyim?"
+    ],
+    [
+     "m",
+     "Here you go. I'm flying to Istanbul.",
+     "Buyurun. İstanbul'a uçuyorum."
+    ],
+    [
+     "t",
+     "Do you have any bags to check in?",
+     "Bagaja verecek çantanız var mı?"
+    ],
+    [
+     "m",
+     "Yes, just two suitcases.",
+     "Evet, sadece iki valiz."
+    ],
+    [
+     "t",
+     "Please put them on the scale, one at a time.",
+     "Lütfen onları teker teker teraziye koyun."
+    ],
+    [
+     "t",
+     "Would you like a window seat or an aisle seat?",
+     "Cam kenarı mı, koridor tarafı mı istersiniz?"
+    ],
+    [
+     "m",
+     "I'd like a window seat, please.",
+     "Cam kenarı istiyorum lütfen."
+    ],
+    [
+     "t",
+     "Here's your boarding pass. Your gate is B12, and boarding starts at two thirty.",
+     "Biniş kartınız. Kapınız B12, biniş 2:30'da başlıyor."
+    ],
+    [
+     "m",
+     "Okay, I understand. Thank you so much.",
+     "Tamam, anladım. Çok teşekkürler."
+    ],
+    [
+     "t",
+     "You're welcome. Have a nice flight!",
+     "Rica ederim. İyi uçuşlar!"
+    ]
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "id": "seyahat",
+   "title": "Seyahat",
+   "sub": "Yola çıkmak, binmek, inmek"
+  },
+  {
+   "id": "rutin",
+   "title": "Günlük rutin",
+   "sub": "Uyanmak, açmak, giymek"
+  },
+  {
+   "id": "gunluk",
+   "title": "Günlük konuşma",
+   "sub": "Aramak, çözmek, vazgeçmek"
+  },
+  {
+   "id": "insan",
+   "title": "İnsanlarla",
+   "sub": "Telefon, buluşma, misafirlik"
+  }
+ ],
+ "verbs": [
+  {
+   "id": "set-off",
+   "g": "seyahat",
+   "v": "set off",
+   "m": "yola çıkmak",
+   "past": "set",
+   "note": "Geçmiş hali de \"set\". Gelecekte: I'll set off (will sonrası fiil yalın).",
+   "ex": [
+    [
+     "Sabah erkenden evden yola çıktım ve otobüse bindim.",
+     "I set off from home early in the morning and got on the bus.",
+     [
+      "I set off from home",
+      "early in the morning",
+      "and got on the bus."
+     ]
+    ],
+    [
+     "Evden çıkıyorum.",
+     "I'm setting off from home."
+    ],
+    [
+     "İstanbul'dan yola çıkacağım.",
+     "I'll set off from Istanbul."
+    ]
+   ]
+  },
+  {
+   "id": "check-in",
+   "g": "seyahat",
+   "v": "check in",
+   "m": "kayıt yaptırmak (otel, uçuş)",
+   "past": "checked in",
+   "ex": [
+    [
+     "Rezervasyonum var. Giriş yapmak istiyorum lütfen.",
+     "I have a reservation. I'd like to check in, please."
+    ],
+    [
+     "Havalimanında check-in yaptım.",
+     "I checked in at the airport."
+    ],
+    [
+     "Havalimanında otobüsten indim ve check-in yaptım.",
+     "I got off the bus at the airport and checked in."
+    ]
+   ]
+  },
+  {
+   "id": "get-on-off",
+   "g": "seyahat",
+   "v": "get on / get off",
+   "m": "büyük araca binmek / inmek",
+   "past": "got on / got off",
+   "note": "Otobüs, tren, uçak gibi içinde ayakta durabildiğin araçlar için.",
+   "ex": [
+    [
+     "Otobüse bindim.",
+     "I got on the bus."
+    ],
+    [
+     "Her gün otobüse binerim.",
+     "I get on the bus every day."
+    ],
+    [
+     "Son durakta indim.",
+     "I got off at the last stop."
+    ],
+    [
+     "Otobüsten inerim.",
+     "I get off the bus."
+    ]
+   ]
+  },
+  {
+   "id": "get-in-out",
+   "g": "seyahat",
+   "v": "get in / get out of",
+   "m": "küçük araca binmek / inmek",
+   "past": "got in / got out of",
+   "note": "Taksi ve araba gibi küçük araçlar için.",
+   "ex": [
+    [
+     "Taksiye biniyorum.",
+     "I'm getting in the taxi."
+    ],
+    [
+     "Taksiye bindim.",
+     "I got in the taxi."
+    ],
+    [
+     "Taksiden inerim.",
+     "I get out of the taxi."
+    ]
+   ]
+  },
+  {
+   "id": "pick-up",
+   "g": "seyahat",
+   "v": "pick up",
+   "m": "birini (arabayla) almak",
+   "past": "picked up",
+   "ex": [
+    [
+     "Arkadaşım beni havalimanından aldı.",
+     "My friend picked me up at the airport."
+    ],
+    [
+     "Beni otelin önünden aldın.",
+     "You picked me up in front of the hotel."
+    ],
+    [
+     "Beni otelin önünden alabilir misin?",
+     "Can you pick me up in front of the hotel?"
+    ]
+   ]
+  },
+  {
+   "id": "drop-off",
+   "g": "seyahat",
+   "v": "drop off",
+   "m": "birini bir yere bırakmak",
+   "past": "dropped off",
+   "ex": [
+    [
+     "Taksi beni otele bıraktı.",
+     "The taxi dropped me off at the hotel."
+    ],
+    [
+     "Beni burada bırakabilir misiniz lütfen?",
+     "Can you drop me off here, please?"
+    ]
+   ]
+  },
+  {
+   "id": "wake-get-up",
+   "g": "rutin",
+   "v": "wake up / get up",
+   "m": "uyanmak / yataktan kalkmak",
+   "past": "woke up / got up",
+   "note": "Uyanırsın ama hâlâ yatakta olabilirsin. \"Get up\" kalkmak demek.",
+   "ex": [
+    [
+     "Saat 7'de uyanırım.",
+     "I wake up at 7."
+    ],
+    [
+     "Hep 12 civarı uyanırım.",
+     "I always wake up around 12."
+    ],
+    [
+     "Bir saat sonra kalkacağım.",
+     "I'll get up in an hour."
+    ]
+   ]
+  },
+  {
+   "id": "turn-on-off",
+   "g": "rutin",
+   "v": "turn on / turn off",
+   "m": "açmak / kapatmak (ışık, TV, telefon)",
+   "past": "turned on / turned off",
+   "ex": [
+    [
+     "Işığı kapatır mısın? Uyumaya gidiyorum.",
+     "Can you turn off the light? I'm going to sleep."
+    ],
+    [
+     "Televizyonu açar mısın?",
+     "Can you turn on the TV?"
+    ],
+    [
+     "Telefonunuzu kapatın lütfen.",
+     "Turn off your phone, please."
+    ]
+   ]
+  },
+  {
+   "id": "put-on-take-off",
+   "g": "rutin",
+   "v": "put on / take off",
+   "m": "giymek / çıkarmak",
+   "past": "put on / took off",
+   "ex": [
+    [
+     "Pantolonumu giydim.",
+     "I put on my trousers."
+    ],
+    [
+     "Ceketimi giydim.",
+     "I put on my jacket."
+    ],
+    [
+     "Eve gelince ceketimi çıkarırım.",
+     "When I get home, I take off my jacket."
+    ],
+    [
+     "Ayakkabılarınızı çıkarın lütfen.",
+     "Take off your shoes, please."
+    ]
+   ]
+  },
+  {
+   "id": "look-for",
+   "g": "gunluk",
+   "v": "look for",
+   "m": "aramak",
+   "past": "looked for",
+   "ex": [
+    [
+     "Anahtarlarımı arıyorum.",
+     "I'm looking for my keys."
+    ],
+    [
+     "Taksi arıyorum. Nerede bulabilirim?",
+     "I'm looking for a taxi. Where can I find one?"
+    ],
+    [
+     "Süt arıyorum. Nerede bulabilirim?",
+     "I'm looking for milk. Where can I find it?"
+    ]
+   ]
+  },
+  {
+   "id": "find-out",
+   "g": "gunluk",
+   "v": "find out",
+   "m": "(bir bilgiyi) öğrenmek",
+   "past": "found out",
+   "note": "Sadece bilgi için. Eşya ya da taksi için sadece \"find\" kullanılır.",
+   "ex": [
+    [
+     "Gerçeği öğrendim.",
+     "I found out the truth."
+    ],
+    [
+     "Otobüs saatlerini öğrenmem lazım.",
+     "I need to find out the bus times."
+    ],
+    [
+     "Oda fiyatını nasıl öğrenebilirim?",
+     "How can I find out the room price?"
+    ]
+   ]
+  },
+  {
+   "id": "give-up",
+   "g": "gunluk",
+   "v": "give up",
+   "m": "vazgeçmek, bırakmak",
+   "past": "gave up",
+   "note": "Arkasından fiil gelirse -ing alır: give up learning. \"to\" ya da \"of\" gelmez.",
+   "ex": [
+    [
+     "İngilizce öğrenmekten vazgeçmemeliyim.",
+     "I shouldn't give up learning English."
+    ],
+    [
+     "Asla vazgeçme!",
+     "Never give up!"
+    ],
+    [
+     "Pes etmeyeceğim.",
+     "I won't give up."
+    ],
+    [
+     "Sigarayı bıraktım.",
+     "I gave up smoking."
+    ],
+    [
+     "Çok zordu ama vazgeçmedim.",
+     "It was very hard, but I didn't give up."
+    ],
+    [
+     "Neredeyse vazgeçiyordum.",
+     "I almost gave up."
+    ],
+    [
+     "Neden pes ettin?",
+     "Why did you give up?"
+    ],
+    [
+     "Kahveyi bırakmaya çalışıyorum.",
+     "I'm trying to give up coffee."
+    ],
+    [
+     "Hayallerinden asla vazgeçme.",
+     "Never give up on your dreams."
+    ],
+    [
+     "Kolay kolay pes etmem.",
+     "I don't give up easily."
+    ]
+   ]
+  },
+  {
+   "id": "keep-going",
+   "g": "gunluk",
+   "v": "keep going",
+   "m": "devam etmek",
+   "past": "kept going",
+   "note": "\"Keep\" sonrası fiil -ing alır: keep learning, keep putting it off.",
+   "ex": [
+    [
+     "Durma, devam et.",
+     "Don't stop, keep going."
+    ],
+    [
+     "Devam et, harika gidiyorsun!",
+     "Keep going, you're doing great!"
+    ]
+   ]
+  },
+  {
+   "id": "run-out-of",
+   "g": "gunluk",
+   "v": "run out of",
+   "m": "(bir şeyin) bitmesi, tükenmesi",
+   "past": "ran out of",
+   "note": "ran out of = bitti. running out of = bitmek üzere.",
+   "ex": [
+    [
+     "Sütümüz bitti, markete gitmeliyiz.",
+     "We should go to the market because we ran out of milk."
+    ],
+    [
+     "Telefonumun şarjı bitti.",
+     "My phone ran out of battery."
+    ],
+    [
+     "Zamanımız azalıyor.",
+     "We're running out of time."
+    ],
+    [
+     "Paramız bitmek üzere.",
+     "We're running out of money."
+    ],
+    [
+     "Tatilde paramız bitti.",
+     "We ran out of money on holiday."
+    ],
+    [
+     "Benzinimiz bitti.",
+     "We ran out of gas."
+    ],
+    [
+     "Kahvemiz bitmek üzere.",
+     "We're running out of coffee."
+    ],
+    [
+     "Sabrım tükeniyor.",
+     "I'm running out of patience."
+    ],
+    [
+     "Fikirlerim tükendi.",
+     "I ran out of ideas."
+    ]
+   ]
+  },
+  {
+   "id": "figure-out",
+   "g": "gunluk",
+   "v": "figure out",
+   "m": "çözmek, anlamak",
+   "past": "figured out",
+   "note": "Tek başına: figure it out. Arkasından how / what / where / why gelirse \"it\" yok: figure out how to...",
+   "ex": [
+    [
+     "Bunu çözemiyorum.",
+     "I can't figure it out."
+    ],
+    [
+     "Bu sorunu çözemedim.",
+     "I couldn't figure out this problem."
+    ],
+    [
+     "Bu kelimenin anlamını çözemedim.",
+     "I couldn't figure out the meaning of this word."
+    ],
+    [
+     "Bunu çözmemiz lazım.",
+     "We need to figure it out."
+    ],
+    [
+     "Bu sorunu nasıl çözeceğimizi bulmamız lazım.",
+     "We need to figure out how to solve this problem."
+    ],
+    [
+     "Nasıl yapacağımı çözemiyorum.",
+     "I can't figure out how to do it."
+    ],
+    [
+     "Bu kelimenin anlamını çözdüm.",
+     "I figured out the meaning of this word."
+    ],
+    [
+     "Sonunda çözdüm!",
+     "Finally, I figured it out."
+    ],
+    [
+     "Onun ne istediğini anlayamıyorum.",
+     "I can't figure out what he wants."
+    ],
+    [
+     "Nereye gideceğimizi çözmemiz lazım.",
+     "We need to figure out where to go."
+    ],
+    [
+     "Merak etme, çözeceğiz.",
+     "Don't worry, we'll figure it out."
+    ],
+    [
+     "Bu uygulamayı nasıl kullanacağımı çözdüm.",
+     "I figured out how to use this app."
+    ],
+    [
+     "Bunu kendin çözmelisin.",
+     "You should figure it out by yourself."
+    ],
+    [
+     "Neden çalışmadığını anlayamadım.",
+     "I couldn't figure out why it didn't work."
+    ]
+   ]
+  },
+  {
+   "id": "sort-out",
+   "g": "gunluk",
+   "v": "sort out",
+   "m": "halletmek, yoluna koymak",
+   "past": "sorted out",
+   "note": "\"sort\" s ile başlar (short değil).",
+   "ex": [
+    [
+     "Halledeceğim.",
+     "I'll sort it out."
+    ],
+    [
+     "Bu sorunu çözemedim ama halledeceğim.",
+     "I couldn't figure out this problem, but I'll sort it out."
+    ],
+    [
+     "Bazı sorunlarımız var.",
+     "We have some problems."
+    ]
+   ]
+  },
+  {
+   "id": "look-forward-to",
+   "g": "gunluk",
+   "v": "look forward to",
+   "m": "dört gözle beklemek",
+   "past": "looked forward to",
+   "note": "\"to\" sonrası fiil -ing alır: looking forward to seeing you. Araya \"on\" girmez.",
+   "ex": [
+    [
+     "Hafta sonunu dört gözle bekliyorum.",
+     "I'm looking forward to the weekend."
+    ],
+    [
+     "Seni görmeyi dört gözle bekliyorum.",
+     "I'm looking forward to seeing you."
+    ],
+    [
+     "Çin'e gitmeyi dört gözle bekliyorum.",
+     "I'm looking forward to going to China."
+    ],
+    [
+     "Tatilimi dört gözle bekliyorum.",
+     "I'm looking forward to my holiday."
+    ],
+    [
+     "Seninle çalışmayı dört gözle bekliyorum.",
+     "I'm looking forward to working with you."
+    ],
+    [
+     "Dönüşünüzü bekliyorum. (e-posta sonu)",
+     "I look forward to hearing from you.",
+     [
+      "I look forward to",
+      "hearing from you."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "get-along-with",
+   "g": "gunluk",
+   "v": "get along with",
+   "m": "biriyle iyi geçinmek",
+   "past": "got along with",
+   "ex": [
+    [
+     "Komşularımla iyi geçinirim.",
+     "I get along with my neighbors."
+    ],
+    [
+     "Kardeşimle iyi geçinirim.",
+     "I get along with my brother."
+    ],
+    [
+     "Patronumla iyi geçinemiyorum.",
+     "I don't get along with my boss."
+    ]
+   ]
+  },
+  {
+   "id": "come-up-with",
+   "g": "gunluk",
+   "v": "come up with",
+   "m": "(fikir, plan, çözüm) bulmak",
+   "past": "came up with",
+   "ex": [
+    [
+     "Harika bir fikir buldum.",
+     "I came up with a great idea."
+    ],
+    [
+     "İşim için yeni bir fikir buldum.",
+     "I came up with a new idea for my business."
+    ],
+    [
+     "Bir çözüm bulmalıyız.",
+     "We should come up with a solution."
+    ],
+    [
+     "Yeni bir plan bulmalıyız.",
+     "We should come up with a new plan."
+    ],
+    [
+     "Daha iyi bir plan bulabilir misin?",
+     "Can you come up with a better plan?"
+    ],
+    [
+     "Bir isim bulamadım.",
+     "I couldn't come up with a name."
+    ],
+    [
+     "Bu fikri kim buldu?",
+     "Who came up with this idea?"
+    ],
+    [
+     "Bir bahane uyduramadım.",
+     "I couldn't come up with an excuse."
+    ],
+    [
+     "Sonunda bir çözüm bulduk.",
+     "Finally, we came up with a solution."
+    ],
+    [
+     "Hep yeni fikirler buluyor.",
+     "He always comes up with new ideas."
+    ]
+   ]
+  },
+  {
+   "id": "put-off",
+   "g": "gunluk",
+   "v": "put off",
+   "m": "ertelemek",
+   "past": "put off",
+   "note": "Geçmiş hali de \"put\". \"it\" araya girer: put it off.",
+   "ex": [
+    [
+     "İşini erteleme.",
+     "Don't put off your work."
+    ],
+    [
+     "Toplantıyı erteleyelim.",
+     "Let's put off the meeting."
+    ],
+    [
+     "Toplantıyı yarına erteledik.",
+     "We put off the meeting until tomorrow."
+    ],
+    [
+     "Bunu sürekli erteliyorum.",
+     "I keep putting it off."
+    ],
+    [
+     "Bunu yarına erteleme.",
+     "Don't put it off until tomorrow."
+    ],
+    [
+     "Doktor randevumu sürekli erteliyorum.",
+     "I keep putting off my doctor's appointment."
+    ],
+    [
+     "Diyetimi sürekli erteliyorum.",
+     "I keep putting off my diet."
+    ],
+    [
+     "Toplantı gelecek haftaya ertelendi.",
+     "The meeting was put off until next week."
+    ]
+   ]
+  },
+  {
+   "id": "hang-on",
+   "g": "insan",
+   "v": "hang on",
+   "m": "bir saniye beklemek, hatta kalmak",
+   "past": "hung on",
+   "ex": [
+    [
+     "Bir saniye bekle.",
+     "Hang on a second."
+    ],
+    [
+     "Bir saniye bekle, kalemimi bulayım.",
+     "Hang on a second, let me find my pen."
+    ],
+    [
+     "Hattan ayrılmayın lütfen.",
+     "Please hang on."
+    ],
+    [
+     "Bekle, bir şey unuttum.",
+     "Hang on, I forgot something."
+    ],
+    [
+     "Bir saniye, telefonum çalıyor.",
+     "Hang on a sec, my phone is ringing."
+    ]
+   ]
+  },
+  {
+   "id": "call-back",
+   "g": "insan",
+   "v": "call back",
+   "m": "geri aramak",
+   "past": "called back",
+   "ex": [
+    [
+     "Seni geri ararım.",
+     "I'll call you back."
+    ],
+    [
+     "Şu an meşgulüm, seni sonra ararım.",
+     "I'm busy right now, I'll call you back later."
+    ],
+    [
+     "Beni geri arayabilir misin lütfen?",
+     "Can you call me back, please?"
+    ],
+    [
+     "Seni geri aradı mı?",
+     "Did she call you back?"
+    ]
+   ]
+  },
+  {
+   "id": "catch-up",
+   "g": "insan",
+   "v": "catch up",
+   "m": "hasret gidermek, haberleşmek / yetişmek",
+   "past": "caught up",
+   "note": "Otobüse yetişmek için sadece \"catch\": I'll catch the bus.",
+   "ex": [
+    [
+     "Yakında görüşüp hasret giderelim.",
+     "Let's catch up soon."
+    ],
+    [
+     "Bir kahve eşliğinde sohbet edelim.",
+     "Let's catch up over coffee."
+    ],
+    [
+     "Uzun zamandır görüşmedik, kahve içip hasret giderelim.",
+     "We haven't seen each other for a long time. Let's catch up over coffee."
+    ],
+    [
+     "Yıllardır görüşmedik, hasret gidermemiz lazım.",
+     "We haven't seen each other for years, we need to catch up.",
+     [
+      "We haven't seen each other for years,",
+      "we need to catch up."
+     ]
+    ],
+    [
+     "Birkaç ders kaçırdım, yetişmem lazım.",
+     "I missed some lessons, I need to catch up."
+    ],
+    [
+     "Sen git, ben arkandan yetişirim.",
+     "Go ahead, I'll catch up with you."
+    ],
+    [
+     "Otobüse yetişeceğim.",
+     "I'll catch the bus."
+    ]
+   ]
+  },
+  {
+   "id": "come-over",
+   "g": "insan",
+   "v": "come over",
+   "m": "birinin evine gelmek, uğramak",
+   "past": "came over",
+   "note": "Sadece eve gelmek için. Toplantıya, randevuya gelmek: show up.",
+   "ex": [
+    [
+     "Bu akşam bize gelsene.",
+     "Why don't you come over tonight?"
+    ],
+    [
+     "Dün akşam arkadaşlarım bize geldi.",
+     "My friends came over last night."
+    ],
+    [
+     "Yarın bize gelebilir misin?",
+     "Can you come over tomorrow?"
+    ]
+   ]
+  },
+  {
+   "id": "show-up",
+   "g": "insan",
+   "v": "show up",
+   "m": "(bir yere) gelmek, ortaya çıkmak",
+   "past": "showed up",
+   "ex": [
+    [
+     "Gelmedi.",
+     "He didn't show up."
+    ],
+    [
+     "Toplantıya geç geldi.",
+     "He showed up late to the meeting."
+    ],
+    [
+     "Partiye kimse gelmedi.",
+     "Nobody showed up to the party."
+    ],
+    [
+     "Randevusuna gelmedi.",
+     "He didn't show up to his appointment."
+    ]
+   ]
+  }
+ ],
+ "rules": [
+  {
+   "t": "Büyük araç mı, küçük araç mı?",
+   "b": "Otobüs, tren, uçak: get on / get off. Taksi, araba: get in / get out of.",
+   "ex": [
+    "I got on the bus.",
+    "I get off the bus.",
+    "I'm getting in the taxi.",
+    "I get out of the taxi."
+   ]
+  },
+  {
+   "t": "\"it\" araya girer",
+   "b": "Kısa kelimeler (it, me, them) iki parçanın arasına girer. Ama arkasından how, what, where, why gelirse \"it\" yok.",
+   "ex": [
+    "I can't figure it out.",
+    "Don't put it off until tomorrow.",
+    "I'll sort it out.",
+    "I can't figure out what he wants."
+   ]
+  },
+  {
+   "t": "Bu kalıplardan sonra fiil -ing alır",
+   "b": "give up, keep, look forward to sonrasında gelen fiil -ing olur.",
+   "ex": [
+    "I shouldn't give up learning English.",
+    "I keep putting it off.",
+    "I'm looking forward to seeing you."
+   ]
+  },
+  {
+   "t": "Fiil yalın kalır",
+   "b": "should, can, will, won't, don't, didn't, did sonrasında fiil hiç değişmez.",
+   "ex": [
+    "We should come up with a solution.",
+    "He didn't show up.",
+    "Why did you give up?",
+    "I'll set off from Istanbul."
+   ]
+  },
+  {
+   "t": "Geçmiş halleri",
+   "b": "run → ran, come → came, give → gave, get → got, catch → caught, take → took, figure → figured. set ve put değişmez.",
+   "ex": [
+    "We ran out of milk.",
+    "Who came up with this idea?",
+    "I gave up smoking.",
+    "We put off the meeting until tomorrow."
+   ]
+  },
+  {
+   "t": "ran out / running out",
+   "b": "ran out of: bitti. running out of: bitmek üzere. will run out of: yakında bitecek.",
+   "ex": [
+    "My phone ran out of battery.",
+    "We're running out of time."
+   ]
+  },
+  {
+   "t": "couldn't mı, didn't mi?",
+   "b": "couldn't: denedim ama yapamadım. didn't: yapmadım. \"Çözemedim, anlayamadım\" için couldn't.",
+   "ex": [
+    "I couldn't figure out this problem.",
+    "I couldn't come up with a name."
+   ]
+  },
+  {
+   "t": "I'll mı, I'm going to mu?",
+   "b": "Şimdi yapmak üzere olduğun ya da planladığın şey: I'm going to. O an verdiğin karar ya da söz: I'll.",
+   "ex": [
+    "I'm going to sleep.",
+    "I'm tired, I think I'll sleep now.",
+    "I'll call you back."
+   ]
+  },
+  {
+   "t": "Rica ederken Can you",
+   "b": "\"Gelebilir misin, yapabilir misin?\" diye rica ederken Can you kullanılır. Zamanı sondaki kelime söyler: tomorrow, tonight, next week.",
+   "ex": [
+    "Can you come over tomorrow?",
+    "Can you call me back, please?"
+   ]
+  },
+  {
+   "t": "Here you go / Here we go",
+   "b": "Here you go: bir şey uzatırken \"buyurun\". Here we go: \"hadi başlıyoruz\". Here we are: \"işte geldik\".",
+   "ex": [
+    "Here you go. Keep the change.",
+    "Here we are at the main terminal."
+   ]
+  },
+  {
+   "t": "İyi günler dileğine cevap",
+   "b": "Have a great day / Have a nice day denince en doğal cevap: Thanks, you too!",
+   "ex": [
+    "Thanks, you too!"
+   ]
+  },
+  {
+   "t": "home, house",
+   "b": "Evden, eve derken home. \"get home\" önüne to gelmez.",
+   "ex": [
+    "I'm setting off from home.",
+    "When I get home, I take off my jacket."
+   ]
+  },
+  {
+   "t": "Dil isimlerinden önce \"the\" yok",
+   "b": "English, Turkish, Chinese önüne the gelmez.",
+   "ex": [
+    "I shouldn't give up learning English."
+   ]
+  },
+  {
+   "t": "Sayılamayanlar, hep çoğullar",
+   "b": "luggage sayılamaz: two bags ya da two suitcases. trousers hep çoğul.",
+   "ex": [
+    "Yes, just two suitcases.",
+    "I put on my trousers."
+   ]
+  },
+  {
+   "t": "Kafede for here / to go",
+   "b": "for here: burada içeceğim. to go: paket.",
+   "ex": [
+    "A medium, for here, please."
+   ]
+  },
+  {
+   "t": "come over mı, show up mı?",
+   "b": "come over: birinin evine gelmek. show up: bir yere (toplantı, parti, randevu) gelmek, ortaya çıkmak.",
+   "ex": [
+    "My friends came over last night.",
+    "Nobody showed up to the party."
+   ]
+  },
+  {
+   "t": "solve mı, figure out mı?",
+   "b": "solve daha resmi, problem ve bulmaca için. figure out günlük konuşmada daha doğal, \"anlamak\" anlamı da var. Her solve yerine figure out diyebilirsin, tersi her zaman olmaz.",
+   "ex": [
+    "I solved the problem.",
+    "I can't figure out what he wants."
+   ]
+  },
+  {
+   "t": "Telaffuz notları",
+   "b": "tap (dokundur) ≠ stop (dur), başında s yok. sort s ile başlar, short değil. we're \"vir\", won't \"vont\". excuse (bahane) sonu s sesi, excuse me sonu z sesi. easily \"izili\".",
+   "ex": [
+    "Please tap or insert your card.",
+    "I'll sort it out.",
+    "We're running out of time.",
+    "I won't give up.",
+    "I don't give up easily."
+   ]
+  }
+ ],
+ "tricky": [
+  [
+   "Sütümüz bitti.",
+   "We ran out of milk.",
+   "run değil ran"
+  ],
+  [
+   "Halledeceğim.",
+   "I'll sort it out.",
+   "short değil sort"
+  ],
+  [
+   "Lütfen kartınızı okutun.",
+   "Please tap your card.",
+   "stop değil tap"
+  ],
+  [
+   "Bunu yarına erteleme.",
+   "Don't put it off until tomorrow.",
+   "it araya girer"
+  ],
+  [
+   "Seni görmeyi dört gözle bekliyorum.",
+   "I'm looking forward to seeing you.",
+   "to + -ing"
+  ],
+  [
+   "Hayır, bu kadar.",
+   "No, that's all.",
+   "Is there anything else? sorusuna cevap"
+  ],
+  [
+   "Uçuşum iki saat sonra.",
+   "My flight's in two hours.",
+   "a yok, hours çoğul"
+  ],
+  [
+   "Toplantıya geç geldi.",
+   "He showed up late to the meeting.",
+   "the eksik kalmasın"
+  ]
+ ]
+}
