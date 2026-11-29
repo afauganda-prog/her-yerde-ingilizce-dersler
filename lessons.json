@@ -1,6 +1,6 @@
 {
- "version": 1,
- "updated": "19 Kasım 2026",
+ "version": 2,
+ "updated": "29 Kasım 2026",
  "scenes": [
   {
    "id": "kafe",
@@ -401,6 +401,11 @@
    "id": "insan",
    "title": "İnsanlarla",
    "sub": "Telefon, buluşma, misafirlik"
+  },
+  {
+   "id": "kalip",
+   "title": "Günlük kalıplar",
+   "sub": "Her gün kullanılan hazır cümleler"
   }
  ],
  "verbs": [
@@ -1141,6 +1146,154 @@
     [
      "Randevusuna gelmedi.",
      "He didn't show up to his appointment."
+    ],
+    [
+     "Otobüsü bekliyorduk ama hiç gelmedi.",
+     "We were waiting for the bus, but it never showed up.",
+     [
+      "We were waiting for the bus,",
+      "but it never showed up."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "should-could-have",
+   "g": "kalip",
+   "v": "should've / could've",
+   "m": "-malıydım / -ebilirdim (olmuş bir şey için)",
+   "past": "should have / could have",
+   "note": "should've (şudıv) = -malıydım, shouldn't = -mamalıyım. could've (kudıv) = -ebilirdim, couldn't = -emezdim. Karıştırınca anlam tersine döner. call sonrası \"to\" gelmez: called you.",
+   "ex": [
+    [
+     "Seni aramalıydım ama tamamen unuttum.",
+     "I should've called you, but I totally forgot about it.",
+     [
+      "I should've called you,",
+      "but I totally forgot about it."
+     ]
+    ],
+    [
+     "Bana daha önce söyleseydin, sana yardım edebilirdim.",
+     "If you'd told me earlier, I could've helped you.",
+     [
+      "If you'd told me earlier,",
+      "I could've helped you."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "if-i-were-you",
+   "g": "kalip",
+   "v": "if I were you",
+   "m": "senin yerinde olsam (tavsiye)",
+   "past": "were (herkes için)",
+   "note": "wouldn't = yapmazdım, couldn't = yapamazdım. Tavsiyede wouldn't.",
+   "ex": [
+    [
+     "Senin yerinde olsam bunu yapmazdım.",
+     "I wouldn't do that if I were you.",
+     [
+      "I wouldn't do that",
+      "if I were you."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "mean-to",
+   "g": "kalip",
+   "v": "mean to",
+   "m": "(bir şeyi) yapmak istemek, kastetmek",
+   "past": "meant to",
+   "note": "I didn't mean to = istemeden oldu, kasıtlı değildi. I've been meaning to = bir süredir yapmak istiyordum. on purpose = bilerek, by accident = yanlışlıkla.",
+   "ex": [
+    [
+     "Bir süredir sana bir şey sormak istiyordum.",
+     "I've been meaning to ask you something.",
+     [
+      "I've been meaning to",
+      "ask you something."
+     ]
+    ],
+    [
+     "Seni kırmak istemedim.",
+     "I didn't mean to hurt you."
+    ],
+    [
+     "Kusura bakma, istemeden oldu.",
+     "Sorry, I didn't mean to."
+    ],
+    [
+     "Bilerek yapmadım.",
+     "I didn't do it on purpose."
+    ]
+   ]
+  },
+  {
+   "id": "might",
+   "g": "kalip",
+   "v": "might",
+   "m": "-ebilir (ihtimal)",
+   "past": "might (değişmez)",
+   "note": "work burada \"çalışmak\" değil \"işe yaramak\": It works = işe yarıyor.",
+   "ex": [
+    [
+     "Emin değilim ama bence işe yarayabilir.",
+     "I'm not sure, but I think it might work.",
+     [
+      "I'm not sure,",
+      "but I think it might work."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": "kisa-cevaplar",
+   "g": "kalip",
+   "v": "kısa cevaplar",
+   "m": "günlük konuşmada hazır cümleler",
+   "past": "—",
+   "note": "worth = değer. up to you = karar sende. make it = yetişmek, gelebilmek.",
+   "ex": [
+    [
+     "Değmez.",
+     "It's not worth it."
+    ],
+    [
+     "Sana kalmış.",
+     "It's up to you."
+    ],
+    [
+     "Fark etmez.",
+     "It doesn't matter."
+    ],
+    [
+     "Yoldayım, geliyorum.",
+     "I'm on my way."
+    ],
+    [
+     "Bu akşam gelemiyorum.",
+     "I can't make it tonight."
+    ]
+   ]
+  },
+  {
+   "id": "let-know",
+   "g": "kalip",
+   "v": "let … know",
+   "m": "haber vermek",
+   "past": "let (değişmez)",
+   "note": "Let me know = bana haber ver. I'll let you know = sana haber veririm.",
+   "ex": [
+    [
+     "Bir şeye ihtiyacın olursa haber ver.",
+     "Let me know if you need anything."
+    ],
+    [
+     "Sana haber veririm.",
+     "I'll let you know."
     ]
    ]
   }
@@ -1299,6 +1452,31 @@
     "I won't give up.",
     "I don't give up easily."
    ]
+  },
+  {
+   "t": "should've mı, shouldn't mu?",
+   "b": "should've / could've olmuş bir şey için: -malıydım, -ebilirdim. shouldn't / couldn't olumsuz: -mamalıyım, -emezdim. Konuşmada çok benzer duyulur, sondaki t sesine dikkat.",
+   "ex": [
+    "I should've called you.",
+    "I could've helped you.",
+    "I couldn't help you."
+   ]
+  },
+  {
+   "t": "Birini aramak: to yok",
+   "b": "call sonrasında kişi doğrudan gelir: call you, called me. \"called to you\" denmez.",
+   "ex": [
+    "I should've called you.",
+    "I'll call you back."
+   ]
+  },
+  {
+   "t": "Let me know / I'll let you know",
+   "b": "Let me know: bana haber ver. I'll let you know: sana haber veririm.",
+   "ex": [
+    "Let me know if you need anything.",
+    "I'll let you know."
+   ]
   }
  ],
  "tricky": [
@@ -1341,6 +1519,31 @@
    "Toplantıya geç geldi.",
    "He showed up late to the meeting.",
    "the eksik kalmasın"
+  ],
+  [
+   "Seni aramalıydım.",
+   "I should've called you.",
+   "to yok, shouldn't değil"
+  ],
+  [
+   "Sana kalmış.",
+   "It's up to you.",
+   "up to you"
+  ],
+  [
+   "Değmez.",
+   "It's not worth it.",
+   "worth = değer"
+  ],
+  [
+   "Sana haber veririm.",
+   "I'll let you know.",
+   "Let me know ile karıştırma"
+  ],
+  [
+   "Bence işe yarayabilir.",
+   "I think it might work.",
+   "in my work değil"
   ]
  ]
 }
