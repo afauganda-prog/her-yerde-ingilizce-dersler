@@ -90,13 +90,40 @@
     if (window.speechSynthesis) {
       speechSynthesis.cancel();
       var u = new SpeechSynthesisUtterance(text); u.lang = "en-US"; u.rate = rate;
-      var vs = speechSynthesis.getVoices().filter(function (x) { return /^en[-_]US/i.test(x.lang); });
-      var pick = vs.filter(function (x) { return /Samantha|Ava|Allison|Susan|Google US/i.test(x.name); })[0] || vs[0];
-      if (pick) u.voice = pick;
+      var pick = chosenVoice();
+      if (pick) { try { u.voice = pick; u.lang = pick.lang; } catch (e) {} }
       u.onend = function () { window.onSpeakDone(id); };
       speechSynthesis.speak(u);
     } else if (opt.onDone) { setTimeout(function () { window.onSpeakDone(id); }, 600); }
   }
+  // En doğal İngilizce sesleri öne al: Premium > Enhanced/Geliştirilmiş > bilinen iyi sesler
+  function voiceScore(v) {
+    var n = v.name + " " + (v.voiceURI || ""), sc = 0;
+    if (/premium/i.test(n)) sc += 100;
+    if (/enhanced|geliştirilmiş|gelistirilmis|natural|neural/i.test(n)) sc += 60;
+    if (/^en[-_]US/i.test(v.lang)) sc += 10; else if (/^en[-_]GB/i.test(v.lang)) sc += 8;
+    if (/Ava|Zoe|Evan|Nathan|Samantha|Allison|Susan|Joelle|Noelle|Tom|Serena|Daniel|Google US|Google UK/i.test(n)) sc += 5;
+    if (/compact/i.test(n)) sc -= 3;
+    if (/eloquence|Albert|Bad News|Bahh|Bells|Boing|Bubbles|Cellos|Good News|Jester|Organ|Superstar|Trinoids|Whisper|Wobble|Zarvox|Fred|Junior|Ralph|Kathy|Grandma|Grandpa|Rocko|Shelley|Sandy|Flo|Reed|Eddy/i.test(n)) sc -= 100;
+    return sc;
+  }
+  function enVoices() {
+    if (!window.speechSynthesis) return [];
+    return speechSynthesis.getVoices().filter(function (x) { return /^en[-_]/i.test(x.lang) && voiceScore(x) > -50; })
+      .sort(function (a, b) { return voiceScore(b) - voiceScore(a); });
+  }
+  function chosenVoice() {
+    var vs = enVoices(); if (!vs.length) return null;
+    if (S.voice) { var m = vs.filter(function (x) { return x.voiceURI === S.voice; })[0]; if (m) return m; }
+    return vs[0];
+  }
+  function voiceLabel(v) {
+    var q = /premium/i.test(v.name) ? "Premium" : /enhanced|geliştirilmiş|gelistirilmis/i.test(v.name) ? "Geliştirilmiş" : "";
+    var acc = /^en[-_]US/i.test(v.lang) ? "Amerikan" : /^en[-_]GB/i.test(v.lang) ? "İngiliz" : /^en[-_]AU/i.test(v.lang) ? "Avustralya" : /^en[-_]IE/i.test(v.lang) ? "İrlanda" : /^en[-_]IN/i.test(v.lang) ? "Hint" : v.lang;
+    return { name: v.name.replace(/\s*\((Premium|Enhanced|Geliştirilmiş)\)/i, ""), q: q, acc: acc };
+  }
+  if (window.speechSynthesis && speechSynthesis.addEventListener) speechSynthesis.addEventListener("voiceschanged", function () { if (cur && cur().n === "voices") rerender(); });
+
   function stopSpeak() { cbs = {}; if (A && A.stop) { try { A.stop(); } catch (e) {} } else if (window.speechSynthesis) speechSynthesis.cancel(); }
 
   var heardCb = null;
@@ -226,11 +253,25 @@
         toggleRow("slow", "Yavaş okuma", "Cümleler daha yavaş seslendirilir") +
         toggleRow("listenFirst", "Kartta önce ben dinleyeyim", "Cevap açılır ve okunur, sen tekrar edersin") +
         toggleRow("hideEn", "Fiillerde İngilizceyi gizle", "Önce Türkçeden kendin kurmaya çalış") +
+        (!(A && A.speak) && window.speechSynthesis ? '<button class="row" data-act="voices"><div class="main"><div class="t">Ses seçimi</div><div class="s">' + (chosenVoice() ? esc(voiceLabel(chosenVoice()).name + (voiceLabel(chosenVoice()).q ? " · " + voiceLabel(chosenVoice()).q : "")) : "Ses bulunamadı") + '</div></div><span class="chev">' + I.chev + "</span></button>" : "") +
         '<button class="row" data-act="update"><div class="main"><div class="t">Yeni dersleri kontrol et</div><div class="s">Ders sürümü ' + (D.version || 1) + " · " + esc(D.updated || "") + '</div></div><span class="chev">' + I.chev + "</span></button>" +
         (A && A.openTtsSettings ? '<button class="row" data-act="ttsSettings"><div class="main"><div class="t">Ses ayarları</div><div class="s">Telefonun metin okuma ayarları</div></div><span class="chev">' + I.chev + "</span></button>" : "") +
         '<button class="row" data-act="reset"><div class="main"><div class="t" style="color:var(--bad)">' + (resetArm ? "Emin misin? Silmek için tekrar dokun" : "İlerlemeyi sıfırla") + '</div><div class="s">Öğrendim / zorlanıyorum kayıtları silinir</div></div></button>' +
         "</div>" +
         '<p class="lead" style="margin:18px 2px 8px;font-size:13px">' + esc(D.updated || "") + " dersine kadar · " + D.scenes.length + " sahne, " + SETS.length + " ders, " + VERBS.length + " fiil, " + D.rules.length + " kural</p>";
+    },
+
+    voices: function () {
+      var vs = enVoices(), cv = chosenVoice();
+      var good = vs.filter(function (v) { return voiceScore(v) >= 60; }).length;
+      return top("Ses seçimi", "Dokun, dinle, seç", true) +
+        (good ? "" : '<div class="banner"><div><b>Doğal ses yüklü değil.</b> iPhone’da Ayarlar › Erişilebilirlik › Sesli İçerik › Sesler › İngilizce bölümüne gir. Ava, Zoe ya da Evan sesinin <b>Premium</b> veya <b>Geliştirilmiş</b> sürümünü indir. Sonra uygulamayı kapatıp aç, ses burada en üstte çıkar.</div></div>') +
+        '<p class="lead" style="margin-top:12px">En doğal sesler en üstte. Birine dokununca örnek cümle okunur ve o ses seçilir.</p>' +
+        '<div class="list" style="margin-top:12px">' + (vs.length ? vs.map(function (v) {
+          var l = voiceLabel(v), on = cv && v.voiceURI === cv.voiceURI;
+          return '<button class="row" data-act="pickVoice" data-v="' + esc(v.voiceURI) + '"><div class="main"><div class="t">' + esc(l.name) + (l.q ? ' <span class="chip" style="font-size:11.5px;padding:2px 8px;margin-left:4px">' + l.q + "</span>" : "") + '</div><div class="s">' + esc(l.acc) + "</div></div>" +
+            (on ? '<span style="color:var(--accent);font-weight:800">Seçili</span>' : "") + "</button>";
+        }).join("") : '<div class="row"><div class="main"><div class="s">Bu cihazda İngilizce ses bulunamadı.</div></div></div>') + "</div>";
     },
 
     sets: function () {
@@ -475,6 +516,8 @@
       case "verb": go("verb", { id: el.dataset.id }); break;
       case "set": go("set", { id: el.dataset.id }); break;
       case "tab": setTab(el.dataset.t); break;
+      case "voices": go("voices"); break;
+      case "pickVoice": S.voice = el.dataset.v; save("hyi_s", S); rerender(); speak("Hi! I'm on my way. Let me know if you need anything."); break;
       case "setTap": {
         var st0 = SETS.filter(function (x) { return x.id === c.a.id; })[0], k0 = +el.dataset.i;
         if (S.hideEn && !c.rev[k0]) { c.rev[k0] = 1; rerender(); }
