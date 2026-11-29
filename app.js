@@ -19,6 +19,7 @@
     home: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg>',
     chat: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/></svg>',
     layers: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></svg>',
+    cal: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="M8 14h2M12 14h2M8 17h2"/></svg>',
     book: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H4z"/><path d="M20 4h-6a3 3 0 0 0-3 3"/><path d="M20 4v14h-7"/></svg>',
     next: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>',
     prev: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>'
@@ -55,7 +56,13 @@
         ctx: prev && prev[0] === "t" ? { en: prev[1], tr: prev[2] } : null });
     });
   });
-  D.verbs.forEach(function (v) {
+  var SETS = (D.sets || []).slice();
+  var HIDE_G = SETS.length ? { kalip: 1 } : {};
+  var VERBS = D.verbs.filter(function (v) { return !HIDE_G[v.g]; });
+  SETS.forEach(function (st) {
+    st.items.forEach(function (e, i) { ITEMS.push({ id: "d:" + st.id + ":" + i, tr: e[0], en: e[1], parts: e[2] || null, hint: e[3] || null, src: st.title }); });
+  });
+  VERBS.forEach(function (v) {
     v.ex.forEach(function (e, i) { ITEMS.push({ id: "v:" + v.id + ":" + i, tr: e[0], en: e[1], parts: e[2], src: v.v }); });
   });
   var TRICKY = D.tricky.map(function (t, i) { return { id: "k:" + i, tr: t[0], en: t[1], hint: t[2], src: "Zorlandıkların" }; });
@@ -148,6 +155,7 @@
   /* ---------- yönlendirme ---------- */
   var TABS = [
     { id: "home", name: "Bugün", ic: I.home },
+    { id: "sets", name: "Derslerim", ic: I.cal },
     { id: "scenes", name: "Sahneler", ic: I.chat },
     { id: "verbs", name: "Fiiller", ic: I.layers },
     { id: "rules", name: "Kurallar", ic: I.book }
@@ -198,11 +206,12 @@
       var total = ITEMS.length, known = 0, weak = 0;
       ITEMS.forEach(function (it) { var s = state(it.id); if (s === "known") known++; else if (s === "weak") weak++; });
       var ttsBad = A && A.ttsOk && !A.ttsOk() && ttsChecked;
-      var last = D.verbs.filter(function (v) { return v.g === "insan"; });
+      var lastSet = SETS[SETS.length - 1];
       return top("Her Yerde İngilizce", "Claude ile derslerimiz") +
         (ttsBad ? '<div class="banner"><div><b>İngilizce ses bulunamadı.</b> Telefonda Ayarlar › Metin okuma bölümünden Google ses motorunu seç ve İngilizce (ABD) sesi indir.</div><div class="btns"><button class="btn small" data-act="ttsSettings">Ses ayarlarını aç</button></div></div>' : "") +
         '<section class="hero"><div><h2>Günün tekrarı</h2><p>10 karışık cümle. Önce zorlandıkların, sonra hiç görmediklerin gelir.</p></div>' +
         '<button class="btn" data-act="startMixed">' + I.play + "Başla</button></section>" +
+        (lastSet ? '<div class="label">Son ders · ' + esc(lastSet.date) + '</div>' + lessonCard(lastSet) : "") +
         '<div class="label">İlerleme</div><div class="stats">' +
         '<div class="stat"><b>' + total + "</b><span>Cümle</span></div>" +
         '<div class="stat good"><b>' + known + "</b><span>Öğrendim</span></div>" +
@@ -210,10 +219,9 @@
         '<div class="label">Çalış</div><div class="list">' +
         (weak ? '<button class="row" data-act="startWeak"><div class="main"><div class="t">Zorlandıklarım</div><div class="s">' + weak + " cümle tekrar bekliyor</div></div>" + '<span class="chev">' + I.chev + "</span></button>" : "") +
         '<button class="row" data-act="startTricky"><div class="main"><div class="t">Derste en çok takıldıklarım</div><div class="s">ran, sort it out, tap, to + -ing…</div></div><span class="chev">' + I.chev + "</span></button>" +
-        '<button class="row" data-act="startAllVerbs"><div class="main"><div class="t">Tüm phrasal verb’ler</div><div class="s">' + D.verbs.length + " fiil, karışık 15 cümle</div></div><span class=\"chev\">" + I.chev + "</span></button>" +
+        (SETS.length > 1 ? '<button class="row" data-act="tab" data-t="sets"><div class="main"><div class="t">Tüm derslerim</div><div class="s">' + SETS.length + " ders</div></div><span class=\"chev\">" + I.chev + "</span></button>" : "") +
+        '<button class="row" data-act="startAllVerbs"><div class="main"><div class="t">Tüm phrasal verb’ler</div><div class="s">' + VERBS.length + " fiil, karışık 15 cümle</div></div><span class=\"chev\">" + I.chev + "</span></button>" +
         "</div>" +
-        '<div class="label">Son ders · İnsanlarla</div><div class="list">' +
-        last.map(function (v) { return verbRow(v); }).join("") + "</div>" +
         '<div class="label">Ayarlar</div><div class="list">' +
         toggleRow("slow", "Yavaş okuma", "Cümleler daha yavaş seslendirilir") +
         toggleRow("listenFirst", "Kartta önce ben dinleyeyim", "Cevap açılır ve okunur, sen tekrar edersin") +
@@ -222,7 +230,34 @@
         (A && A.openTtsSettings ? '<button class="row" data-act="ttsSettings"><div class="main"><div class="t">Ses ayarları</div><div class="s">Telefonun metin okuma ayarları</div></div><span class="chev">' + I.chev + "</span></button>" : "") +
         '<button class="row" data-act="reset"><div class="main"><div class="t" style="color:var(--bad)">' + (resetArm ? "Emin misin? Silmek için tekrar dokun" : "İlerlemeyi sıfırla") + '</div><div class="s">Öğrendim / zorlanıyorum kayıtları silinir</div></div></button>' +
         "</div>" +
-        '<p class="lead" style="margin:18px 2px 8px;font-size:13px">' + esc(D.updated || "") + " dersine kadar · " + D.scenes.length + " sahne, " + D.verbs.length + " fiil, " + D.rules.length + " kural</p>";
+        '<p class="lead" style="margin:18px 2px 8px;font-size:13px">' + esc(D.updated || "") + " dersine kadar · " + D.scenes.length + " sahne, " + SETS.length + " ders, " + VERBS.length + " fiil, " + D.rules.length + " kural</p>";
+    },
+
+    sets: function () {
+      var list = SETS.slice().reverse();
+      return top("Derslerim", "Sesli derslerde çalıştığımız cümleler") +
+        '<p class="lead">Her ders kendi tarihiyle burada. En yenisi en üstte.</p>' +
+        (list.length ? '<div class="list" style="margin-top:12px">' + list.map(setRow).join("") + "</div>"
+          : '<p class="lead" style="margin-top:16px">Henüz ders eklenmedi.</p>');
+    },
+
+    set: function (a, c) {
+      var st = SETS.filter(function (x) { return x.id === a.id; })[0];
+      c.rev = c.rev || {};
+      return top(st.title, st.date, true) +
+        (st.sub ? '<p class="lead">' + esc(st.sub) + "</p>" : "") +
+        '<div class="list" style="margin:12px 0 8px">' + toggleRow("hideEn", "İngilizceyi gizle", "Önce kendin kur, sonra dokun") + "</div>" +
+        '<div class="list">' + st.items.map(function (e, i) {
+          var id = "d:" + st.id + ":" + i, hid = S.hideEn && !c.rev[i];
+          return '<div class="ex' + (c.playing === i ? " playing" : "") + '" data-i="' + i + '"><span class="num">' + (i + 1) + '</span><button class="tx" data-act="setTap" data-i="' + i + '"><div class="tr">' + esc(e[0]) + '</div><div class="en' + (hid ? ' hid">Göstermek için dokun' : '">' + esc(e[1])) + "</div>" +
+            (e[3] && !hid ? '<div class="hint">' + esc(e[3]) + "</div>" : "") + "</button>" +
+            dots(id) +
+            '<button class="btn icon small" data-act="say" data-t="' + esc(e[1]) + '" aria-label="Dinle">' + I.spk + "</button>" +
+            '<button class="btn icon small" data-act="shadowSet" data-i="' + i + '" aria-label="Gölgele">' + I.shadow + "</button></div>";
+        }).join("") + "</div>" +
+        '<div class="stickybar">' +
+        (c.playing != null ? '<button class="btn" data-act="stopSet">' + I.stop + "Durdur</button>" : '<button class="btn" data-act="playSet">' + I.play + "Hepsini dinle</button>") +
+        '<button class="btn primary" data-act="setDrill" data-id="' + st.id + '">Çalış</button></div>';
     },
 
     scenes: function () {
@@ -253,9 +288,9 @@
     },
 
     verbs: function () {
-      return top("Phrasal verb’ler", D.verbs.length + " fiil") +
+      return top("Phrasal verb’ler", VERBS.length + " fiil") +
         '<div class="btns grow" style="margin-top:4px"><button class="btn primary" data-act="startAllVerbs">' + I.play + "Karışık çalış</button></div>" +
-        D.groups.map(function (g) {
+        D.groups.filter(function (g) { return !HIDE_G[g.id]; }).map(function (g) {
           return '<div class="label">' + esc(g.title) + "</div><div class=\"list\">" +
             D.verbs.filter(function (v) { return v.g === g.id; }).map(verbRow).join("") + "</div>";
         }).join("");
@@ -334,6 +369,20 @@
     }
   };
 
+  function setStats(st) {
+    var k = 0; st.items.forEach(function (_, i) { if (state("d:" + st.id + ":" + i) === "known") k++; });
+    return { k: k, n: st.items.length };
+  }
+  function setRow(st) {
+    var x = setStats(st);
+    return '<button class="row" data-act="set" data-id="' + st.id + '"><span class="num">' + x.n + '</span><div class="main"><div class="t">' + esc(st.title) + '</div><div class="s">' + esc(st.date) + " · " + x.k + "/" + x.n + ' öğrenildi</div></div><span class="chev">' + I.chev + "</span></button>";
+  }
+  function lessonCard(st) {
+    var x = setStats(st), pct = x.n ? Math.round(x.k / x.n * 100) : 0;
+    return '<section class="lesson"><div class="lt">' + esc(st.title) + '</div><div class="ls">' + x.n + " cümle · " + x.k + " öğrenildi</div>" +
+      '<div class="bar"><i style="width:' + pct + '%"></i></div>' +
+      '<div class="btns grow"><button class="btn" data-act="set" data-id="' + st.id + '">Cümleler</button><button class="btn primary" data-act="setDrill" data-id="' + st.id + '">' + I.play + "Çalış</button></div></section>";
+  }
   function verbRow(v) {
     var n = v.ex.length, k = 0;
     v.ex.forEach(function (_, i) { if (state("v:" + v.id + ":" + i) === "known") k++; });
@@ -424,6 +473,17 @@
       case "startAllVerbs": startPractice("Phrasal verb’ler", mixedDeck(ITEMS.filter(function (it) { return it.id.indexOf("v:") === 0; }), 15)); break;
       case "scene": go("scene", { id: el.dataset.id }); break;
       case "verb": go("verb", { id: el.dataset.id }); break;
+      case "set": go("set", { id: el.dataset.id }); break;
+      case "tab": setTab(el.dataset.t); break;
+      case "setTap": {
+        var st0 = SETS.filter(function (x) { return x.id === c.a.id; })[0], k0 = +el.dataset.i;
+        if (S.hideEn && !c.rev[k0]) { c.rev[k0] = 1; rerender(); }
+        speak(st0.items[k0][1]); break;
+      }
+      case "shadowSet": { var st1 = SETS.filter(function (x) { return x.id === c.a.id; })[0], e1 = st1.items[+el.dataset.i]; openShadow(e1[1], e1[0], e1[2]); break; }
+      case "setDrill": { var sid = el.dataset.id; var st2 = SETS.filter(function (x) { return x.id === sid; })[0]; startPractice(st2.title, shuffle(ITEMS.filter(function (it) { return it.id.indexOf("d:" + sid + ":") === 0; }))); break; }
+      case "playSet": playSet(0); break;
+      case "stopSet": stopSpeak(); c.playing = null; rerender(); break;
 
       case "bub": {
         var sc = D.scenes.filter(function (s) { return s.id === c.a.id; })[0], i = +el.dataset.i, l = sc.lines[i];
@@ -494,6 +554,15 @@
 
   function shadowText(s) { return s.i >= s.parts.length ? s.en : s.parts[s.i]; }
 
+  function playSet(i) {
+    var c = cur(); if (c.n !== "set") return;
+    var st = SETS.filter(function (x) { return x.id === c.a.id; })[0];
+    if (i >= st.items.length) { c.playing = null; rerender(); return; }
+    c.playing = i; c.rev[i] = 1; rerender();
+    var b = view.querySelector('.ex[data-i="' + i + '"]');
+    if (b && b.scrollIntoView) b.scrollIntoView({ block: "center", behavior: "smooth" });
+    speak(st.items[i][1], { onDone: function () { setTimeout(function () { if (cur() === c && c.playing === i) playSet(i + 1); }, 900); } });
+  }
   function playAll(i) {
     var c = cur(); if (c.n !== "scene") return;
     var sc = D.scenes.filter(function (s) { return s.id === c.a.id; })[0];
@@ -507,7 +576,7 @@
   window.onLessons = function (v) {
     if (v > (D.version || 0)) {
       try { sessionStorage.setItem("hyi_new", "1"); } catch (e) {}
-      if (cur().n === "home" || cur().n === "scenes" || cur().n === "verbs" || cur().n === "rules") location.reload();
+      if (cur().n === "home" || cur().n === "sets" || cur().n === "scenes" || cur().n === "verbs" || cur().n === "rules") location.reload();
       else toast("Yeni dersler indi. Ana sayfaya dönünce görünecek.");
     } else if (manualCheck) toast("Dersler güncel");
     manualCheck = false;

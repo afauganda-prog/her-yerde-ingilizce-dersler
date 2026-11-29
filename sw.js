@@ -1,5 +1,5 @@
 // Her Yerde İngilizce: internetsiz çalışma
-var CACHE = "hyi-v3";
+var CACHE = "hyi-v4";
 var SHELL = ["./", "index.html", "app.js", "lessons.json", "manifest.webmanifest", "icon-180.png", "icon-512.png"];
 self.addEventListener("install", function (e) { e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(SHELL); })); self.skipWaiting(); });
 self.addEventListener("activate", function (e) {

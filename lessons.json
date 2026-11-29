@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "updated": "29 Kasım 2026",
  "scenes": [
   {
@@ -1545,5 +1545,135 @@
    "I think it might work.",
    "in my work değil"
   ]
+ ],
+ "sets": [
+  {
+   "id": "2026-11-kaliplar",
+   "date": "27-29 Kasım 2026",
+   "title": "Günlük kalıplar",
+   "sub": "Sesli derste dinleme ve gölgelemeyle çalıştığımız 15 cümle, sonunda özür dilemenin iki yolu.",
+   "items": [
+    [
+     "Bana daha önce söyleseydin, sana yardım edebilirdim.",
+     "If you'd told me earlier, I could've helped you.",
+     [
+      "If you'd told me earlier,",
+      "I could've helped you."
+     ],
+     "could've = -ebilirdim, couldn't değil"
+    ],
+    [
+     "Seni aramalıydım ama tamamen unuttum.",
+     "I should've called you, but I totally forgot about it.",
+     [
+      "I should've called you,",
+      "but I totally forgot about it."
+     ],
+     "called you: araya \"to\" girmez"
+    ],
+    [
+     "Otobüsü bekliyorduk ama hiç gelmedi.",
+     "We were waiting for the bus, but it never showed up.",
+     [
+      "We were waiting for the bus,",
+      "but it never showed up."
+     ],
+     null
+    ],
+    [
+     "Senin yerinde olsam bunu yapmazdım.",
+     "I wouldn't do that if I were you.",
+     [
+      "I wouldn't do that",
+      "if I were you."
+     ],
+     "wouldn't = yapmazdım, couldn't = yapamazdım"
+    ],
+    [
+     "Emin değilim ama bence işe yarayabilir.",
+     "I'm not sure, but I think it might work.",
+     [
+      "I'm not sure,",
+      "but I think it might work."
+     ],
+     "work burada \"işe yaramak\""
+    ],
+    [
+     "Bir süredir sana bir şey sormak istiyordum.",
+     "I've been meaning to ask you something.",
+     [
+      "I've been meaning to",
+      "ask you something."
+     ],
+     "I've been meaning to = bir süredir ...mak istiyordum"
+    ],
+    [
+     "Değmez.",
+     "It's not worth it.",
+     null,
+     "worth = değer"
+    ],
+    [
+     "Seni görmeyi dört gözle bekliyorum.",
+     "I'm looking forward to seeing you.",
+     null,
+     null
+    ],
+    [
+     "Bir şeye ihtiyacın olursa haber ver.",
+     "Let me know if you need anything.",
+     null,
+     "Let me know = bana haber ver"
+    ],
+    [
+     "Seni kırmak istemedim.",
+     "I didn't mean to hurt you.",
+     null,
+     "Yanlışlıkla oldu demek"
+    ],
+    [
+     "Sana kalmış.",
+     "It's up to you.",
+     null,
+     "Karar sende"
+    ],
+    [
+     "Yoldayım, geliyorum.",
+     "I'm on my way.",
+     null,
+     "\"the\" yok: on my way"
+    ],
+    [
+     "Bu akşam gelemiyorum.",
+     "I can't make it tonight.",
+     null,
+     null
+    ],
+    [
+     "Fark etmez.",
+     "It doesn't matter.",
+     null,
+     null
+    ],
+    [
+     "Sana haber veririm.",
+     "I'll let you know.",
+     null,
+     "Let me know ile karıştırma"
+    ],
+    [
+     "Kusura bakma, istemeden oldu.",
+     "Sorry, I didn't mean to.",
+     null,
+     null
+    ],
+    [
+     "Bilerek yapmadım.",
+     "I didn't do it on purpose.",
+     null,
+     "on purpose = bilerek, by accident = yanlışlıkla"
+    ]
+   ]
+  }
  ]
 }
