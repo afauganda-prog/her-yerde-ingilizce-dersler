@@ -223,6 +223,11 @@ p.lead{margin:2px 2px 0;color:var(--muted);font-size:14.5px}
       window.onLessons && window.onLessons(o.version || 0);
     }).catch(function () { window.onLessonsError && window.onLessonsError(); });
   };
+  // Doğal kayıtlı sesler
+  var AK = "hyi_audio";
+  try { var ac = localStorage.getItem(AK); if (ac) window.AUDIO = JSON.parse(ac); } catch (e) {}
+  fetch("audio/index.json?t=" + Date.now(), { cache: "no-store" }).then(function (r) { if (!r.ok) throw 0; return r.json(); })
+    .then(function (o) { o.base = "audio/"; window.AUDIO = o; try { localStorage.setItem(AK, JSON.stringify(o)); } catch (e) {} }).catch(function () {});
   var c = cached();
   if (c && c.verbs) { boot(c); setTimeout(window.webCheckUpdate, 800); }
   else get().then(function (o) { store(o); boot(o); }).catch(function () {

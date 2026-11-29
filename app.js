@@ -86,6 +86,27 @@
     var rate = slow ? 0.62 : 0.92;
     var id = "u" + (++sid);
     if (opt.onDone) cbs[id] = opt.onDone;
+    if (!S.deviceVoice && playRecorded(text, slow, id)) return;
+    deviceSpeak(text, rate, id);
+  }
+  // Kayıtlı doğal ses (audio/index.json); yoksa telefonun sesi
+  var player = null;
+  function playRecorded(text, slow, id) {
+    var AU = window.AUDIO, f = AU && AU.files && AU.files[String(text).trim()];
+    if (!f) return false;
+    try {
+      if (!player) { player = new Audio(); player.preload = "auto"; }
+      player.onended = function () { window.onSpeakDone(id); };
+      player.onerror = function () { player.onerror = null; deviceSpeak(text, slow ? 0.62 : 0.92, id); };
+      player.src = (AU.base || "audio/") + f;
+      player.playbackRate = slow ? 0.75 : 1;
+      try { player.preservesPitch = true; player.webkitPreservesPitch = true; } catch (e) {}
+      var pr = player.play();
+      if (pr && pr.catch) pr.catch(function () { deviceSpeak(text, slow ? 0.62 : 0.92, id); });
+      return true;
+    } catch (e) { return false; }
+  }
+  function deviceSpeak(text, rate, id) {
     if (A && A.speak) { try { A.speak(text, rate, id); return; } catch (e) {} }
     if (window.speechSynthesis) {
       speechSynthesis.cancel();
@@ -124,7 +145,7 @@
   }
   if (window.speechSynthesis && speechSynthesis.addEventListener) speechSynthesis.addEventListener("voiceschanged", function () { if (cur && cur().n === "voices") rerender(); });
 
-  function stopSpeak() { cbs = {}; if (A && A.stop) { try { A.stop(); } catch (e) {} } else if (window.speechSynthesis) speechSynthesis.cancel(); }
+  function stopSpeak() { cbs = {}; if (player) { try { player.onended = null; player.pause(); } catch (e) {} } if (A && A.stop) { try { A.stop(); } catch (e) {} } else if (window.speechSynthesis) speechSynthesis.cancel(); }
 
   var heardCb = null;
   window.onHeard = function (arr) { var f = heardCb; heardCb = null; if (f) f(arr || [], null); };
@@ -253,7 +274,7 @@
         toggleRow("slow", "Yavaş okuma", "Cümleler daha yavaş seslendirilir") +
         toggleRow("listenFirst", "Kartta önce ben dinleyeyim", "Cevap açılır ve okunur, sen tekrar edersin") +
         toggleRow("hideEn", "Fiillerde İngilizceyi gizle", "Önce Türkçeden kendin kurmaya çalış") +
-        (!(A && A.speak) && window.speechSynthesis ? '<button class="row" data-act="voices"><div class="main"><div class="t">Ses seçimi</div><div class="s">' + (chosenVoice() ? esc(voiceLabel(chosenVoice()).name + (voiceLabel(chosenVoice()).q ? " · " + voiceLabel(chosenVoice()).q : "")) : "Ses bulunamadı") + '</div></div><span class="chev">' + I.chev + "</span></button>" : "") +
+        (!(A && A.speak) && window.speechSynthesis ? '<button class="row" data-act="voices"><div class="main"><div class="t">Ses seçimi</div><div class="s">' + (!S.deviceVoice && window.AUDIO ? "Doğal kayıtlı ses" : chosenVoice() ? esc(voiceLabel(chosenVoice()).name + (voiceLabel(chosenVoice()).q ? " · " + voiceLabel(chosenVoice()).q : "")) : "Ses bulunamadı") + '</div></div><span class="chev">' + I.chev + "</span></button>" : "") +
         '<button class="row" data-act="update"><div class="main"><div class="t">Yeni dersleri kontrol et</div><div class="s">Ders sürümü ' + (D.version || 1) + " · " + esc(D.updated || "") + '</div></div><span class="chev">' + I.chev + "</span></button>" +
         (A && A.openTtsSettings ? '<button class="row" data-act="ttsSettings"><div class="main"><div class="t">Ses ayarları</div><div class="s">Telefonun metin okuma ayarları</div></div><span class="chev">' + I.chev + "</span></button>" : "") +
         '<button class="row" data-act="reset"><div class="main"><div class="t" style="color:var(--bad)">' + (resetArm ? "Emin misin? Silmek için tekrar dokun" : "İlerlemeyi sıfırla") + '</div><div class="s">Öğrendim / zorlanıyorum kayıtları silinir</div></div></button>' +
@@ -265,6 +286,8 @@
       var vs = enVoices(), cv = chosenVoice();
       var good = vs.filter(function (v) { return voiceScore(v) >= 60; }).length;
       return top("Ses seçimi", "Dokun, dinle, seç", true) +
+        '<div class="list" style="margin-bottom:12px">' + toggleRow("deviceVoice", "Telefonun sesini kullan", "Kapalıyken uygulamadaki doğal kayıtlı ses çalar (önerilen)") + "</div>" +
+        (S.deviceVoice ? "" : '<p class="lead">Şu an doğal kayıtlı ses kullanılıyor. Aşağıdaki telefon sesleri sadece kaydı olmayan cümlelerde ya da internetsiz, daha önce açılmamış cümlelerde devreye girer.</p>') +
         (good ? "" : '<div class="banner"><div><b>Doğal ses yüklü değil.</b> iPhone’da Ayarlar › Erişilebilirlik › Sesli İçerik › Sesler › İngilizce bölümüne gir. Ava, Zoe ya da Evan sesinin <b>Premium</b> veya <b>Geliştirilmiş</b> sürümünü indir. Sonra uygulamayı kapatıp aç, ses burada en üstte çıkar.</div></div>') +
         '<p class="lead" style="margin-top:12px">En doğal sesler en üstte. Birine dokununca örnek cümle okunur ve o ses seçilir.</p>' +
         '<div class="list" style="margin-top:12px">' + (vs.length ? vs.map(function (v) {
@@ -517,7 +540,7 @@
       case "set": go("set", { id: el.dataset.id }); break;
       case "tab": setTab(el.dataset.t); break;
       case "voices": go("voices"); break;
-      case "pickVoice": S.voice = el.dataset.v; save("hyi_s", S); rerender(); speak("Hi! I'm on my way. Let me know if you need anything."); break;
+      case "pickVoice": S.voice = el.dataset.v; S.deviceVoice = true; save("hyi_s", S); rerender(); speak("Hi! I'm on my way. Let me know if you need anything."); break;
       case "setTap": {
         var st0 = SETS.filter(function (x) { return x.id === c.a.id; })[0], k0 = +el.dataset.i;
         if (S.hideEn && !c.rev[k0]) { c.rev[k0] = 1; rerender(); }
