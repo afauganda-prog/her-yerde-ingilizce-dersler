@@ -1,6 +1,6 @@
 {
- "version": 3,
- "updated": "29 Kasım 2026",
+ "version": 4,
+ "updated": "30 Kasım 2026",
  "scenes": [
   {
    "id": "kafe",
@@ -1672,6 +1672,152 @@
      "I didn't do it on purpose.",
      null,
      "on purpose = bilerek, by accident = yanlışlıkla"
+    ]
+   ]
+  },
+  {
+   "id": "2026-11-kisa-cumleler",
+   "date": "29-30 Kasım 2026",
+   "title": "Günlük kısa cümleler",
+   "sub": "Sesli derste çalıştığımız 20 kısa cümle, sonunda derste geçen üç ek kalıp.",
+   "items": [
+    [
+     "Düşüneceğim.",
+     "I'll think about it.",
+     null,
+     "th: dil dişlerin arasında"
+    ],
+    [
+     "Mantıklı.",
+     "That makes sense.",
+     null,
+     null
+    ],
+    [
+     "Havamda değilim.",
+     "I'm not in the mood.",
+     null,
+     null
+    ],
+    [
+     "Önemli değil, büyütecek bir şey yok.",
+     "It's not a big deal.",
+     null,
+     "It doesn't matter = fark etmez"
+    ],
+    [
+     "Sana dönerim. (Sonra cevap veririm.)",
+     "I'll get back to you.",
+     null,
+     null
+    ],
+    [
+     "Geç kalıyorum.",
+     "I'm running late.",
+     null,
+     "Kişi geç kalıyor"
+    ],
+    [
+     "Acele etme.",
+     "Take your time.",
+     null,
+     null
+    ],
+    [
+     "Buna alışık değilim.",
+     "I'm not used to it.",
+     null,
+     "used to it = alışık (eskiden yapardım anlamındaki used to'dan farklı)"
+    ],
+    [
+     "Ne demek istiyorsun?",
+     "What do you mean?",
+     null,
+     null
+    ],
+    [
+     "Geç oluyor.",
+     "It's getting late.",
+     null,
+     "Saat ilerliyor, özne it"
+    ],
+    [
+     "Fikrimi değiştirdim.",
+     "I changed my mind.",
+     null,
+     null
+    ],
+    [
+     "İletişimde kalalım.",
+     "Keep in touch.",
+     null,
+     "Let's keep in touch, Stay in touch da olur"
+    ],
+    [
+     "İyiyim, teşekkürler.",
+     "I'm good, thanks.",
+     null,
+     "I'm okay: tona göre \"idare eder\" gibi duyulabilir"
+    ],
+    [
+     "Bende de öyle.",
+     "Same here.",
+     null,
+     null
+    ],
+    [
+     "Boş ver.",
+     "Never mind.",
+     null,
+     null
+    ],
+    [
+     "Elimde değil.",
+     "I can't help it.",
+     null,
+     "I can't help you = sana yardım edemem"
+    ],
+    [
+     "Aklımdan çıkmış.",
+     "It slipped my mind.",
+     null,
+     null
+    ],
+    [
+     "Ben hallederim.",
+     "I'll take care of it.",
+     null,
+     "take care of: işi üstlenmek, sort out: sorunu çözmek"
+    ],
+    [
+     "Anlayamadım, duyamadım.",
+     "I didn't catch that.",
+     null,
+     null
+    ],
+    [
+     "Hesap benden.",
+     "It's on me.",
+     null,
+     "from değil on"
+    ],
+    [
+     "Bu sefer benden.",
+     "This one's on me.",
+     null,
+     null
+    ],
+    [
+     "Gülmeden edemiyorum.",
+     "I can't help laughing.",
+     null,
+     "can't help + -ing"
+    ],
+    [
+     "İletişimde kalalım. (ikimiz için)",
+     "Let's keep in touch.",
+     null,
+     null
     ]
    ]
   }
