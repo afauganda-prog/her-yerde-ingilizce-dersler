@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 6,
  "updated": "4 Aralık 2026",
  "scenes": [
   {
@@ -2023,6 +2023,326 @@
       "I have class in five minutes."
      ],
      "to go = paket, götürmek için · in five minutes = beş dakika sonra"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-is-yerinde",
+   "date": "4 Aralık 2026",
+   "title": "İş yerinde",
+   "sub": "Toplantı, rapor, izin ve iş arkadaşlarıyla konuşmak için uzun cümleler. Notlarda kelime anlamları var.",
+   "items": [
+    [
+     "Geç kaldığım için kusura bakmayın. Bu sabah trafik çok yoğundu.",
+     "Sorry I'm late. There was a lot of traffic this morning.",
+     null,
+     "traffic = trafik · a lot of = çok"
+    ],
+    [
+     "Bir dakikanız var mı? Sizinle bir konu hakkında konuşmak istiyorum.",
+     "Do you have a minute? I'd like to talk to you about something.",
+     null,
+     "have a minute = bir dakikası olmak · talk about = hakkında konuşmak"
+    ],
+    [
+     "Yarın öğleden sonraya bir toplantı ayarlayabilir miyiz?",
+     "Can we schedule a meeting for tomorrow afternoon?",
+     null,
+     "schedule = ayarlamak, planlamak · meeting = toplantı · afternoon = öğleden sonra"
+    ],
+    [
+     "Şu an rapor üzerinde çalışıyorum. Gün sonuna kadar size gönderirim.",
+     "I'm working on the report right now. I'll send it to you by the end of the day.",
+     null,
+     "work on = üzerinde çalışmak · report = rapor · by the end of the day = gün sonuna kadar"
+    ],
+    [
+     "Detayları bana e-postayla gönderebilir misiniz?",
+     "Could you send me the details by email?",
+     null,
+     "details = detaylar · by email = e-postayla"
+    ],
+    [
+     "Üzgünüm ama cumaya kadar bitirebileceğimi sanmıyorum.",
+     "I'm sorry, but I don't think I can finish it by Friday.",
+     null,
+     "I don't think = sanmıyorum · finish = bitirmek · by Friday = cumaya kadar"
+    ],
+    [
+     "Bu projeden kim sorumlu?",
+     "Who is in charge of this project?",
+     null,
+     "in charge of = -den sorumlu"
+    ],
+    [
+     "Programıma bakıp size döneyim.",
+     "Let me check my schedule and get back to you.",
+     null,
+     "check = kontrol etmek · schedule = program, takvim · get back to = dönüş yapmak"
+    ],
+    [
+     "Bu hafta çok işim var ama elimden geleni yapacağım.",
+     "I have a lot on my plate this week, but I'll do my best.",
+     null,
+     "have a lot on my plate = işi başından aşkın olmak · do my best = elimden geleni yapmak"
+    ],
+    [
+     "Pazartesi izin alabilir miyim? Doktor randevum var.",
+     "Can I take the day off on Monday? I have a doctor's appointment.",
+     null,
+     "take the day off = izin almak · appointment = randevu"
+    ],
+    [
+     "Yardımın için teşekkürler. Gerçekten minnettarım.",
+     "Thanks for your help. I really appreciate it.",
+     null,
+     "appreciate = minnettar olmak, takdir etmek"
+    ],
+    [
+     "Ben çıkıyorum. Yarın sabah görüşürüz.",
+     "I'm leaving now. See you tomorrow morning.",
+     null,
+     "leave = çıkmak, ayrılmak"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-doktor-eczane",
+   "date": "4 Aralık 2026",
+   "title": "Doktorda ve eczanede",
+   "sub": "Randevu almak, şikâyetini anlatmak ve ilaç sormak için uzun cümleler. Notlarda kelime anlamları var.",
+   "items": [
+    [
+     "Bir doktordan randevu almak istiyorum lütfen.",
+     "I'd like to make an appointment with a doctor, please.",
+     null,
+     "make an appointment = randevu almak"
+    ],
+    [
+     "Dünden beri başım ve boğazım ağrıyor.",
+     "I've had a headache and a sore throat since yesterday.",
+     null,
+     "headache = baş ağrısı · sore throat = boğaz ağrısı · since = -den beri"
+    ],
+    [
+     "Ateşim var ve kendimi çok yorgun hissediyorum.",
+     "I have a fever and I feel really tired.",
+     null,
+     "fever = ateş · feel = hissetmek"
+    ],
+    [
+     "Buraya bastırınca acıyor.",
+     "It hurts here when I press on it.",
+     null,
+     "hurt = acımak · press = bastırmak"
+    ],
+    [
+     "Herhangi bir ilaca alerjiniz var mı?",
+     "Are you allergic to any medicine?",
+     null,
+     "allergic to = -e alerjisi olan · medicine = ilaç"
+    ],
+    [
+     "Bunu günde kaç kez almalıyım?",
+     "How many times a day should I take this?",
+     null,
+     "times a day = günde ... kez · take = (ilaç) almak"
+    ],
+    [
+     "Yemeklerden önce mi sonra mı almalıyım?",
+     "Should I take it before or after meals?",
+     null,
+     "before = önce · after = sonra · meals = yemekler, öğünler"
+    ],
+    [
+     "Bunun için reçete gerekiyor mu, yoksa reçetesiz alabilir miyim?",
+     "Do I need a prescription for this, or can I buy it over the counter?",
+     null,
+     "prescription = reçete · over the counter = reçetesiz"
+    ],
+    [
+     "Bu ilacın yan etkisi var mı?",
+     "Does this medicine have any side effects?",
+     null,
+     "side effects = yan etkiler"
+    ],
+    [
+     "Öksürük için bir şey önerebilir misiniz?",
+     "Can you recommend something for a cough?",
+     null,
+     "recommend = önermek · cough = öksürük"
+    ],
+    [
+     "Beş gün boyunca günde iki kez bir tablet alın.",
+     "Take one tablet twice a day for five days.",
+     null,
+     "Eczacı cümlesi · tablet = tablet, hap · twice a day = günde iki kez · for five days = beş gün boyunca"
+    ],
+    [
+     "Üç gün içinde kendinizi daha iyi hissetmezseniz lütfen doktora görünün.",
+     "If you don't feel better in three days, please see a doctor.",
+     null,
+     "feel better = iyileşmek · see a doctor = doktora görünmek"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-otelde",
+   "date": "4 Aralık 2026",
+   "title": "Otelde",
+   "sub": "Giriş, oda, sorun bildirme ve çıkış için uzun cümleler. Notlarda kelime anlamları var.",
+   "items": [
+    [
+     "Merhaba, Ahmet adına bir rezervasyonum var.",
+     "Hi, I have a reservation under the name Ahmet.",
+     null,
+     "reservation = rezervasyon · under the name = ... adına"
+    ],
+    [
+     "Yarın çıkış saati kaç?",
+     "What time is check-out tomorrow?",
+     null,
+     "check-out = otelden çıkış"
+    ],
+    [
+     "Kahvaltı fiyata dahil mi?",
+     "Is breakfast included in the price?",
+     null,
+     "included = dahil · price = fiyat"
+    ],
+    [
+     "Mümkünse manzaralı bir oda alabilir miyim?",
+     "Could I have a room with a view, if possible?",
+     null,
+     "view = manzara · if possible = mümkünse"
+    ],
+    [
+     "Odamdaki klima çalışmıyor.",
+     "The air conditioning in my room isn't working.",
+     null,
+     "air conditioning = klima"
+    ],
+    [
+     "Tamir etmesi için birini gönderebilir misiniz lütfen?",
+     "Could you send someone to fix it, please?",
+     null,
+     "send = göndermek · fix = tamir etmek"
+    ],
+    [
+     "Wi-Fi şifresi ne?",
+     "What's the Wi-Fi password?",
+     null,
+     "password = şifre"
+    ],
+    [
+     "Çıkış yaptıktan sonra bavullarımı burada bırakabilir miyim?",
+     "Can I leave my luggage here after I check out?",
+     null,
+     "leave = bırakmak · luggage = bavullar, bagaj · check out = çıkış yapmak"
+    ],
+    [
+     "Benim için taksi çağırabilir misiniz? Saat altıya kadar havalimanında olmam lazım.",
+     "Could you call a taxi for me? I need to be at the airport by six.",
+     null,
+     "call a taxi = taksi çağırmak · by six = saat altıya kadar"
+    ],
+    [
+     "Bir gece daha kalmak istiyorum. Oda hâlâ müsait mi?",
+     "I'd like to stay one more night. Is the room still available?",
+     null,
+     "stay = kalmak · still = hâlâ · available = müsait, boş"
+    ],
+    [
+     "Faturamda bir hata var. Minibarı kullanmadım.",
+     "There's a mistake on my bill. I didn't use the minibar.",
+     null,
+     "mistake = hata · bill = fatura, hesap"
+    ],
+    [
+     "Teşekkürler, her şey harikaydı. Kesinlikle tekrar geleceğim.",
+     "Thank you, everything was great. I'll definitely come back.",
+     null,
+     "definitely = kesinlikle · come back = geri gelmek"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-alisveriste",
+   "date": "4 Aralık 2026",
+   "title": "Alışverişte",
+   "sub": "Beden, renk, fiyat, ödeme ve iade için uzun cümleler. Notlarda kelime anlamları var.",
+   "items": [
+    [
+     "Sadece bakıyorum, teşekkürler.",
+     "I'm just looking, thanks.",
+     null,
+     "just = sadece"
+    ],
+    [
+     "Bunun daha büyük bedeni var mı?",
+     "Do you have this in a bigger size?",
+     null,
+     "size = beden · bigger = daha büyük"
+    ],
+    [
+     "Bunu deneyebilir miyim? Deneme kabinleri nerede?",
+     "Can I try this on? Where are the fitting rooms?",
+     null,
+     "try on = (kıyafet) denemek · fitting room = deneme kabini"
+    ],
+    [
+     "Biraz fazla dar. Başka rengi var mı?",
+     "It's a bit too tight. Do you have it in another color?",
+     null,
+     "too tight = fazla dar · another = başka · color = renk"
+    ],
+    [
+     "Bu ne kadar? İndirim var mı?",
+     "How much does this cost? Is there a discount?",
+     null,
+     "cost = (fiyatı) tutmak · discount = indirim"
+    ],
+    [
+     "Biraz pahalı. Daha ucuz bir şeyiniz var mı?",
+     "That's a little expensive. Do you have anything cheaper?",
+     null,
+     "expensive = pahalı · cheaper = daha ucuz"
+    ],
+    [
+     "Bunu alıyorum. Kartla ödeyebilir miyim?",
+     "I'll take it. Can I pay by card?",
+     null,
+     "I'll take it = alıyorum (karar verince) · pay by card = kartla ödemek"
+    ],
+    [
+     "Bir poşet alabilir miyim lütfen?",
+     "Could I get a bag, please?",
+     null,
+     "bag = poşet, çanta"
+    ],
+    [
+     "Olmazsa iade edebilir miyim?",
+     "Can I return it if it doesn't fit?",
+     null,
+     "return = iade etmek · fit = (beden) uymak, olmak"
+    ],
+    [
+     "Değiştirmek için fişe ihtiyacım var mı?",
+     "Do I need the receipt to exchange it?",
+     null,
+     "receipt = fiş · exchange = değiştirmek"
+    ],
+    [
+     "Bunu dün aldım ama çalışmıyor. Paramı geri istiyorum.",
+     "I bought this yesterday, but it doesn't work. I'd like a refund.",
+     null,
+     "bought = aldım (buy) · refund = para iadesi"
+    ],
+    [
+     "Ayakkabılar nerede? İkinci katta mı?",
+     "Where can I find the shoes? Are they on the second floor?",
+     null,
+     "shoes = ayakkabılar · floor = kat"
     ]
    ]
   }
