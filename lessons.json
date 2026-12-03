@@ -1,6 +1,6 @@
 {
- "version": 4,
- "updated": "30 Kasım 2026",
+ "version": 5,
+ "updated": "4 Aralık 2026",
  "scenes": [
   {
    "id": "kafe",
@@ -1818,6 +1818,211 @@
      "Let's keep in touch.",
      null,
      null
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-okulda",
+   "date": "4 Aralık 2026",
+   "title": "Okulda",
+   "sub": "Derste, sınıfta ve arkadaşlarla kullanılacak uzun cümleler. Altlarındaki notlarda bilmediğin kelimelerin anlamları var.",
+   "items": [
+    [
+     "Bugün derse geç kaldım çünkü otobüsü kaçırdım.",
+     "I was late for class today because I missed the bus.",
+     [
+      "I was late for class today",
+      "because I missed the bus."
+     ],
+     "be late for = -e geç kalmak · miss the bus = otobüsü kaçırmak"
+    ],
+    [
+     "Bunu tekrar açıklayabilir misiniz? Anlamadım.",
+     "Can you explain that again? I didn't understand.",
+     null,
+     "explain = açıklamak · again = tekrar"
+    ],
+    [
+     "Ödevimi getirmeyi unuttum.",
+     "I forgot to bring my homework.",
+     null,
+     "forget to = -meyi unutmak · bring = getirmek · homework = ev ödevi"
+    ],
+    [
+     "Sınav ne zaman ve neye çalışmamız gerekiyor?",
+     "When is the exam, and what do we need to study?",
+     [
+      "When is the exam,",
+      "and what do we need to study?"
+     ],
+     "exam = sınav · need to = -mek gerekmek · study = ders çalışmak"
+    ],
+    [
+     "Kalemini ödünç alabilir miyim? Benimkini evde unuttum.",
+     "Can I borrow your pen? I left mine at home.",
+     null,
+     "borrow = ödünç almak · mine = benimki · left = bıraktım, unuttum"
+    ],
+    [
+     "Dünkü notlarını bana ödünç verebilir misin?",
+     "Could you lend me your notes from yesterday?",
+     [
+      "Could you lend me your notes",
+      "from yesterday?"
+     ],
+     "lend = ödünç vermek (borrow'un tersi) · notes = notlar"
+    ],
+    [
+     "Pardon, dikkatimi vermemiştim. Kaçıncı sayfadayız?",
+     "Sorry, I wasn't paying attention. What page are we on?",
+     null,
+     "pay attention = dikkat etmek · page = sayfa"
+    ],
+    [
+     "Soruyu anladığımdan emin değilim. Daha yavaş söyleyebilir misiniz?",
+     "I'm not sure I understood the question. Could you say it more slowly?",
+     [
+      "I'm not sure I understood the question.",
+      "Could you say it more slowly?"
+     ],
+     "question = soru · slowly = yavaşça"
+    ],
+    [
+     "Ödevi cuma gününe kadar teslim etmemiz gerekiyor mu?",
+     "Do we have to hand in the assignment by Friday?",
+     [
+      "Do we have to hand in the assignment",
+      "by Friday?"
+     ],
+     "have to = zorunda olmak · hand in = teslim etmek · assignment = ödev, proje · by = -e kadar"
+    ],
+    [
+     "Bu hafta sonu sınava birlikte çalışmak ister misin?",
+     "Would you like to study together for the exam this weekend?",
+     [
+      "Would you like to study together",
+      "for the exam this weekend?"
+     ],
+     "would you like to = ister misin · together = birlikte · weekend = hafta sonu"
+    ],
+    [
+     "İyi bir not aldım ama yine de birkaç hata yaptım.",
+     "I got a good grade, but I still made a few mistakes.",
+     [
+      "I got a good grade,",
+      "but I still made a few mistakes."
+     ],
+     "grade = not · still = yine de · make a mistake = hata yapmak (do değil make)"
+    ],
+    [
+     "Dün derse gelemedim. Önemli bir şey kaçırdım mı?",
+     "I couldn't come to class yesterday. Did I miss anything important?",
+     [
+      "I couldn't come to class yesterday.",
+      "Did I miss anything important?"
+     ],
+     "couldn't = -emedim · miss = kaçırmak · important = önemli"
+    ]
+   ]
+  },
+  {
+   "id": "2026-12-kantinde",
+   "date": "4 Aralık 2026",
+   "title": "Kantinde ve kafeteryada",
+   "sub": "Yemek almak, ödemek ve yer bulmak için uzun cümleler. Notlarda kelime anlamları var.",
+   "items": [
+    [
+     "Bugün öğle yemeğinde ne var?",
+     "What do you have for lunch today?",
+     null,
+     "lunch = öğle yemeği"
+    ],
+    [
+     "Bir peynirli sandviç ve bir şişe su alabilir miyim lütfen?",
+     "Can I get a cheese sandwich and a bottle of water, please?",
+     [
+      "Can I get a cheese sandwich",
+      "and a bottle of water, please?"
+     ],
+     "Can I get = alabilir miyim (sipariş verirken) · bottle = şişe"
+    ],
+    [
+     "Hepsi toplam ne kadar?",
+     "How much is it altogether?",
+     null,
+     "altogether = toplam, hepsi birden"
+    ],
+    [
+     "Vejetaryen bir şeyiniz var mı?",
+     "Do you have anything vegetarian?",
+     null,
+     "anything = herhangi bir şey (soruda)"
+    ],
+    [
+     "Kartla ödeyebilir miyim, yoksa sadece nakit mi?",
+     "Can I pay by card, or is it cash only?",
+     [
+      "Can I pay by card,",
+      "or is it cash only?"
+     ],
+     "pay by card = kartla ödemek · cash only = sadece nakit"
+    ],
+    [
+     "Dünküyle aynısını alayım.",
+     "I'll have the same thing as yesterday.",
+     null,
+     "I'll have = alayım (sipariş) · the same as = ... ile aynı"
+    ],
+    [
+     "Benim için ısıtabilir misiniz lütfen?",
+     "Could you heat it up for me, please?",
+     null,
+     "heat up = ısıtmak"
+    ],
+    [
+     "Bu yer dolu mu, yoksa buraya oturabilir miyim?",
+     "Is this seat taken, or can I sit here?",
+     [
+      "Is this seat taken,",
+      "or can I sit here?"
+     ],
+     "seat = yer, sandalye · taken = dolu, kapılmış"
+    ],
+    [
+     "Sıra çok uzun. On dakika sonra tekrar gelelim.",
+     "The line is really long. Let's come back in ten minutes.",
+     [
+      "The line is really long.",
+      "Let's come back in ten minutes."
+     ],
+     "line = sıra, kuyruk · come back = geri gelmek · in ten minutes = on dakika sonra"
+    ],
+    [
+     "Affedersiniz, sanırım para üstünü yanlış verdiniz.",
+     "Excuse me, I think you gave me the wrong change.",
+     [
+      "Excuse me,",
+      "I think you gave me the wrong change."
+     ],
+     "change = para üstü · wrong = yanlış"
+    ],
+    [
+     "Çok aç değilim, o yüzden sadece bir kahve alacağım.",
+     "I'm not very hungry, so I'll just have a coffee.",
+     [
+      "I'm not very hungry,",
+      "so I'll just have a coffee."
+     ],
+     "hungry = aç · so = bu yüzden · just = sadece"
+    ],
+    [
+     "Bunu paket alabilir miyim? Beş dakika sonra dersim var.",
+     "Can I get this to go? I have class in five minutes.",
+     [
+      "Can I get this to go?",
+      "I have class in five minutes."
+     ],
+     "to go = paket, götürmek için · in five minutes = beş dakika sonra"
     ]
    ]
   }
