@@ -1,5 +1,5 @@
 {
- "version": 6,
+ "version": 7,
  "updated": "4 Aralık 2026",
  "scenes": [
   {
@@ -1822,527 +1822,3202 @@
    ]
   },
   {
-   "id": "2026-12-okulda",
-   "date": "4 Aralık 2026",
-   "title": "Okulda",
-   "sub": "Derste, sınıfta ve arkadaşlarla kullanılacak uzun cümleler. Altlarındaki notlarda bilmediğin kelimelerin anlamları var.",
+   "id": "temel-A",
+   "letter": "A",
+   "start": 1,
+   "date": "Cümle 1–25",
+   "title": "Set A · Selamlaşma ve tanışma",
+   "sub": "Günlük hayatta en çok kullanılan doğal cümleler. Notlarda kelime anlamları var.",
    "items": [
     [
-     "Bugün derse geç kaldım çünkü otobüsü kaçırdım.",
-     "I was late for class today because I missed the bus.",
-     [
-      "I was late for class today",
-      "because I missed the bus."
-     ],
-     "be late for = -e geç kalmak · miss the bus = otobüsü kaçırmak"
-    ],
-    [
-     "Bunu tekrar açıklayabilir misiniz? Anlamadım.",
-     "Can you explain that again? I didn't understand.",
+     "Merhaba, nasılsın?",
+     "Hi, how are you?",
      null,
-     "explain = açıklamak · again = tekrar"
+     null
     ],
     [
-     "Ödevimi getirmeyi unuttum.",
-     "I forgot to bring my homework.",
+     "İyiyim, teşekkürler. Sen?",
+     "I'm good, thanks. And you?",
      null,
-     "forget to = -meyi unutmak · bring = getirmek · homework = ev ödevi"
+     null
     ],
     [
-     "Sınav ne zaman ve neye çalışmamız gerekiyor?",
-     "When is the exam, and what do we need to study?",
-     [
-      "When is the exam,",
-      "and what do we need to study?"
-     ],
-     "exam = sınav · need to = -mek gerekmek · study = ders çalışmak"
-    ],
-    [
-     "Kalemini ödünç alabilir miyim? Benimkini evde unuttum.",
-     "Can I borrow your pen? I left mine at home.",
+     "Fena değil. Nasıl gidiyor?",
+     "Not bad. How's it going?",
      null,
-     "borrow = ödünç almak · mine = benimki · left = bıraktım, unuttum"
+     "how's it going = nasıl gidiyor"
     ],
     [
-     "Dünkü notlarını bana ödünç verebilir misin?",
-     "Could you lend me your notes from yesterday?",
-     [
-      "Could you lend me your notes",
-      "from yesterday?"
-     ],
-     "lend = ödünç vermek (borrow'un tersi) · notes = notlar"
-    ],
-    [
-     "Pardon, dikkatimi vermemiştim. Kaçıncı sayfadayız?",
-     "Sorry, I wasn't paying attention. What page are we on?",
+     "Naber?",
+     "What's up?",
      null,
-     "pay attention = dikkat etmek · page = sayfa"
+     "what's up = naber, ne var ne yok"
     ],
     [
-     "Soruyu anladığımdan emin değilim. Daha yavaş söyleyebilir misiniz?",
-     "I'm not sure I understood the question. Could you say it more slowly?",
-     [
-      "I'm not sure I understood the question.",
-      "Could you say it more slowly?"
-     ],
-     "question = soru · slowly = yavaşça"
+     "Günaydın! İyi uyudun mu?",
+     "Good morning! Did you sleep well?",
+     null,
+     null
     ],
     [
-     "Ödevi cuma gününe kadar teslim etmemiz gerekiyor mu?",
-     "Do we have to hand in the assignment by Friday?",
-     [
-      "Do we have to hand in the assignment",
-      "by Friday?"
-     ],
-     "have to = zorunda olmak · hand in = teslim etmek · assignment = ödev, proje · by = -e kadar"
+     "Tanıştığımıza memnun oldum.",
+     "Nice to meet you.",
+     null,
+     "meet = tanışmak"
     ],
     [
-     "Bu hafta sonu sınava birlikte çalışmak ister misin?",
-     "Would you like to study together for the exam this weekend?",
-     [
-      "Would you like to study together",
-      "for the exam this weekend?"
-     ],
-     "would you like to = ister misin · together = birlikte · weekend = hafta sonu"
+     "Ben de memnun oldum.",
+     "Nice to meet you too.",
+     null,
+     null
     ],
     [
-     "İyi bir not aldım ama yine de birkaç hata yaptım.",
-     "I got a good grade, but I still made a few mistakes.",
-     [
-      "I got a good grade,",
-      "but I still made a few mistakes."
-     ],
-     "grade = not · still = yine de · make a mistake = hata yapmak (do değil make)"
+     "Adın ne?",
+     "What's your name?",
+     null,
+     null
     ],
     [
-     "Dün derse gelemedim. Önemli bir şey kaçırdım mı?",
-     "I couldn't come to class yesterday. Did I miss anything important?",
-     [
-      "I couldn't come to class yesterday.",
-      "Did I miss anything important?"
-     ],
-     "couldn't = -emedim · miss = kaçırmak · important = önemli"
+     "Benim adım Ahmet.",
+     "My name is Ahmet.",
+     null,
+     null
+    ],
+    [
+     "Nerelisin?",
+     "Where are you from?",
+     null,
+     null
+    ],
+    [
+     "Türkiye'denim ama şu an Uganda'da yaşıyorum.",
+     "I'm from Turkey, but I live in Uganda now.",
+     null,
+     null
+    ],
+    [
+     "Ne iş yapıyorsun?",
+     "What do you do?",
+     null,
+     "What do you do = mesleğin ne (What are you doing değil)"
+    ],
+    [
+     "Kendi işimi yürütüyorum.",
+     "I run my own business.",
+     null,
+     "run a business = iş yürütmek"
+    ],
+    [
+     "Ne zamandır buradasın?",
+     "How long have you been here?",
+     null,
+     "how long = ne kadar süre"
+    ],
+    [
+     "İki yıldır buradayım.",
+     "I've been here for two years.",
+     null,
+     "for = (süre) -dır"
+    ],
+    [
+     "İngilizce konuşuyor musun?",
+     "Do you speak English?",
+     null,
+     null
+    ],
+    [
+     "Biraz İngilizce konuşuyorum. Hâlâ öğreniyorum.",
+     "I speak a little English. I'm still learning.",
+     null,
+     "a little = biraz · still = hâlâ"
+    ],
+    [
+     "İngilizcen gerçekten çok iyi.",
+     "Your English is really good.",
+     null,
+     null
+    ],
+    [
+     "Uzun zamandır görüşemedik! Nasılsın, neler yaptın?",
+     "Long time no see! How have you been?",
+     null,
+     "how have you been = son zamanlarda nasılsın"
+    ],
+    [
+     "Ne var ne yok? Yeni bir şey var mı?",
+     "What's new?",
+     null,
+     null
+    ],
+    [
+     "Pek bir şey yok. Her zamanki gibi.",
+     "Not much. Same old, same old.",
+     null,
+     "same old = hep aynı"
+    ],
+    [
+     "Bu arkadaşım Mark.",
+     "This is my friend, Mark.",
+     null,
+     null
+    ],
+    [
+     "Daha önce tanışmış mıydık?",
+     "Have we met before?",
+     null,
+     null
+    ],
+    [
+     "Tanıdık geliyorsun.",
+     "You look familiar.",
+     null,
+     "familiar = tanıdık"
+    ],
+    [
+     "Buraya ilk gelişin mi?",
+     "Is this your first time here?",
+     null,
+     null
     ]
    ]
   },
   {
-   "id": "2026-12-kantinde",
-   "date": "4 Aralık 2026",
-   "title": "Kantinde ve kafeteryada",
-   "sub": "Yemek almak, ödemek ve yer bulmak için uzun cümleler. Notlarda kelime anlamları var.",
+   "id": "temel-B",
+   "letter": "B",
+   "start": 26,
+   "date": "Cümle 26–50",
+   "title": "Set B · Teşekkür, özür ve nezaket",
+   "sub": "Günlük hayatta en çok kullanılan doğal cümleler. Notlarda kelime anlamları var.",
    "items": [
     [
-     "Bugün öğle yemeğinde ne var?",
-     "What do you have for lunch today?",
+     "Çok teşekkür ederim.",
+     "Thank you so much.",
      null,
-     "lunch = öğle yemeği"
+     null
     ],
     [
-     "Bir peynirli sandviç ve bir şişe su alabilir miyim lütfen?",
-     "Can I get a cheese sandwich and a bottle of water, please?",
-     [
-      "Can I get a cheese sandwich",
-      "and a bottle of water, please?"
-     ],
-     "Can I get = alabilir miyim (sipariş verirken) · bottle = şişe"
-    ],
-    [
-     "Hepsi toplam ne kadar?",
-     "How much is it altogether?",
+     "Yardımın için çok teşekkürler.",
+     "Thanks a lot for your help.",
      null,
-     "altogether = toplam, hepsi birden"
+     null
     ],
     [
-     "Vejetaryen bir şeyiniz var mı?",
-     "Do you have anything vegetarian?",
+     "Rica ederim.",
+     "You're welcome.",
      null,
-     "anything = herhangi bir şey (soruda)"
+     null
     ],
     [
-     "Kartla ödeyebilir miyim, yoksa sadece nakit mi?",
-     "Can I pay by card, or is it cash only?",
-     [
-      "Can I pay by card,",
-      "or is it cash only?"
-     ],
-     "pay by card = kartla ödemek · cash only = sadece nakit"
-    ],
-    [
-     "Dünküyle aynısını alayım.",
-     "I'll have the same thing as yesterday.",
+     "Sorun değil.",
+     "No problem.",
      null,
-     "I'll have = alayım (sipariş) · the same as = ... ile aynı"
+     null
     ],
     [
-     "Benim için ısıtabilir misiniz lütfen?",
-     "Could you heat it up for me, please?",
+     "Lafı bile olmaz.",
+     "Don't mention it.",
      null,
-     "heat up = ısıtmak"
+     "mention = bahsetmek"
     ],
     [
-     "Bu yer dolu mu, yoksa buraya oturabilir miyim?",
-     "Is this seat taken, or can I sit here?",
-     [
-      "Is this seat taken,",
-      "or can I sit here?"
-     ],
-     "seat = yer, sandalye · taken = dolu, kapılmış"
-    ],
-    [
-     "Sıra çok uzun. On dakika sonra tekrar gelelim.",
-     "The line is really long. Let's come back in ten minutes.",
-     [
-      "The line is really long.",
-      "Let's come back in ten minutes."
-     ],
-     "line = sıra, kuyruk · come back = geri gelmek · in ten minutes = on dakika sonra"
-    ],
-    [
-     "Affedersiniz, sanırım para üstünü yanlış verdiniz.",
-     "Excuse me, I think you gave me the wrong change.",
-     [
-      "Excuse me,",
-      "I think you gave me the wrong change."
-     ],
-     "change = para üstü · wrong = yanlış"
-    ],
-    [
-     "Çok aç değilim, o yüzden sadece bir kahve alacağım.",
-     "I'm not very hungry, so I'll just have a coffee.",
-     [
-      "I'm not very hungry,",
-      "so I'll just have a coffee."
-     ],
-     "hungry = aç · so = bu yüzden · just = sadece"
-    ],
-    [
-     "Bunu paket alabilir miyim? Beş dakika sonra dersim var.",
-     "Can I get this to go? I have class in five minutes.",
-     [
-      "Can I get this to go?",
-      "I have class in five minutes."
-     ],
-     "to go = paket, götürmek için · in five minutes = beş dakika sonra"
-    ]
-   ]
-  },
-  {
-   "id": "2026-12-is-yerinde",
-   "date": "4 Aralık 2026",
-   "title": "İş yerinde",
-   "sub": "Toplantı, rapor, izin ve iş arkadaşlarıyla konuşmak için uzun cümleler. Notlarda kelime anlamları var.",
-   "items": [
-    [
-     "Geç kaldığım için kusura bakmayın. Bu sabah trafik çok yoğundu.",
-     "Sorry I'm late. There was a lot of traffic this morning.",
-     null,
-     "traffic = trafik · a lot of = çok"
-    ],
-    [
-     "Bir dakikanız var mı? Sizinle bir konu hakkında konuşmak istiyorum.",
-     "Do you have a minute? I'd like to talk to you about something.",
-     null,
-     "have a minute = bir dakikası olmak · talk about = hakkında konuşmak"
-    ],
-    [
-     "Yarın öğleden sonraya bir toplantı ayarlayabilir miyiz?",
-     "Can we schedule a meeting for tomorrow afternoon?",
-     null,
-     "schedule = ayarlamak, planlamak · meeting = toplantı · afternoon = öğleden sonra"
-    ],
-    [
-     "Şu an rapor üzerinde çalışıyorum. Gün sonuna kadar size gönderirim.",
-     "I'm working on the report right now. I'll send it to you by the end of the day.",
-     null,
-     "work on = üzerinde çalışmak · report = rapor · by the end of the day = gün sonuna kadar"
-    ],
-    [
-     "Detayları bana e-postayla gönderebilir misiniz?",
-     "Could you send me the details by email?",
-     null,
-     "details = detaylar · by email = e-postayla"
-    ],
-    [
-     "Üzgünüm ama cumaya kadar bitirebileceğimi sanmıyorum.",
-     "I'm sorry, but I don't think I can finish it by Friday.",
-     null,
-     "I don't think = sanmıyorum · finish = bitirmek · by Friday = cumaya kadar"
-    ],
-    [
-     "Bu projeden kim sorumlu?",
-     "Who is in charge of this project?",
-     null,
-     "in charge of = -den sorumlu"
-    ],
-    [
-     "Programıma bakıp size döneyim.",
-     "Let me check my schedule and get back to you.",
-     null,
-     "check = kontrol etmek · schedule = program, takvim · get back to = dönüş yapmak"
-    ],
-    [
-     "Bu hafta çok işim var ama elimden geleni yapacağım.",
-     "I have a lot on my plate this week, but I'll do my best.",
-     null,
-     "have a lot on my plate = işi başından aşkın olmak · do my best = elimden geleni yapmak"
-    ],
-    [
-     "Pazartesi izin alabilir miyim? Doktor randevum var.",
-     "Can I take the day off on Monday? I have a doctor's appointment.",
-     null,
-     "take the day off = izin almak · appointment = randevu"
-    ],
-    [
-     "Yardımın için teşekkürler. Gerçekten minnettarım.",
-     "Thanks for your help. I really appreciate it.",
+     "Gerçekten minnettarım.",
+     "I really appreciate it.",
      null,
      "appreciate = minnettar olmak, takdir etmek"
     ],
     [
-     "Ben çıkıyorum. Yarın sabah görüşürüz.",
-     "I'm leaving now. See you tomorrow morning.",
+     "Affedersiniz, size bir şey sorabilir miyim?",
+     "Excuse me, can I ask you something?",
      null,
-     "leave = çıkmak, ayrılmak"
+     null
+    ],
+    [
+     "Pardon, geçebilir miyim?",
+     "Excuse me, can I get past?",
+     null,
+     "get past = yanından geçmek"
+    ],
+    [
+     "Kusura bakma, istemeden oldu.",
+     "Sorry, I didn't mean to.",
+     null,
+     "mean to = bilerek yapmak"
+    ],
+    [
+     "Geç kaldığım için özür dilerim.",
+     "I'm sorry I'm late.",
+     null,
+     null
+    ],
+    [
+     "Rahatsız ettiğim için kusura bakma.",
+     "Sorry to bother you.",
+     null,
+     "bother = rahatsız etmek"
+    ],
+    [
+     "Benim hatam.",
+     "My bad.",
+     null,
+     "my bad = benim hatam (günlük dil)"
+    ],
+    [
+     "Önemli değil. Dert etme.",
+     "That's okay. Don't worry about it.",
+     null,
+     null
+    ],
+    [
+     "Büyütecek bir şey değil.",
+     "It's not a big deal.",
+     null,
+     "big deal = büyük mesele"
+    ],
+    [
+     "Önce siz buyurun.",
+     "After you.",
+     null,
+     null
+    ],
+    [
+     "Buyur, kendin al.",
+     "Help yourself.",
+     null,
+     "help yourself = kendine servis yap"
+    ],
+    [
+     "Kendi evin gibi rahat ol.",
+     "Make yourself at home.",
+     null,
+     null
+    ],
+    [
+     "Çok naziksin.",
+     "That's very kind of you.",
+     null,
+     "kind = nazik"
+    ],
+    [
+     "Bana bir iyilik yapabilir misin?",
+     "Could you do me a favor?",
+     null,
+     "favor = iyilik"
+    ],
+    [
+     "Tabii, dert değil.",
+     "Sure, no worries.",
+     null,
+     "no worries = sorun değil"
+    ],
+    [
+     "Sana bir borcum var, bunu unutmam.",
+     "I owe you one.",
+     null,
+     "owe = borçlu olmak"
+    ],
+    [
+     "Tebrikler! Senin adına çok sevindim.",
+     "Congratulations! I'm so happy for you.",
+     null,
+     null
+    ],
+    [
+     "Sınavında bol şans!",
+     "Good luck with your exam!",
+     null,
+     null
+    ],
+    [
+     "Çok yaşa! (hapşırınca)",
+     "Bless you!",
+     null,
+     null
+    ],
+    [
+     "Başın sağ olsun.",
+     "I'm sorry for your loss.",
+     null,
+     "loss = kayıp"
     ]
    ]
   },
   {
-   "id": "2026-12-doktor-eczane",
-   "date": "4 Aralık 2026",
-   "title": "Doktorda ve eczanede",
-   "sub": "Randevu almak, şikâyetini anlatmak ve ilaç sormak için uzun cümleler. Notlarda kelime anlamları var.",
+   "id": "temel-C",
+   "letter": "C",
+   "start": 51,
+   "date": "Cümle 51–75",
+   "title": "Set C · Anlamak ve anlaşılmak",
+   "sub": "Günlük hayatta en çok kullanılan doğal cümleler. Notlarda kelime anlamları var.",
    "items": [
     [
-     "Bir doktordan randevu almak istiyorum lütfen.",
-     "I'd like to make an appointment with a doctor, please.",
+     "Pardon, anlamıyorum.",
+     "Sorry, I don't understand.",
      null,
-     "make an appointment = randevu almak"
+     null
     ],
     [
-     "Dünden beri başım ve boğazım ağrıyor.",
-     "I've had a headache and a sore throat since yesterday.",
+     "Tekrar söyler misin?",
+     "Could you say that again?",
      null,
-     "headache = baş ağrısı · sore throat = boğaz ağrısı · since = -den beri"
+     null
     ],
     [
-     "Ateşim var ve kendimi çok yorgun hissediyorum.",
-     "I have a fever and I feel really tired.",
+     "Biraz daha yavaş konuşabilir misin?",
+     "Could you speak a little slower?",
      null,
-     "fever = ateş · feel = hissetmek"
+     "slower = daha yavaş"
     ],
     [
-     "Buraya bastırınca acıyor.",
-     "It hurts here when I press on it.",
+     "Anlayamadım, duyamadım.",
+     "I didn't catch that.",
      null,
-     "hurt = acımak · press = bastırmak"
+     "catch = yakalamak (burada: duymak)"
     ],
     [
-     "Herhangi bir ilaca alerjiniz var mı?",
-     "Are you allergic to any medicine?",
+     "Bu kelime ne demek?",
+     "What does this word mean?",
      null,
-     "allergic to = -e alerjisi olan · medicine = ilaç"
+     null
     ],
     [
-     "Bunu günde kaç kez almalıyım?",
-     "How many times a day should I take this?",
+     "Bunu İngilizce nasıl söylersin?",
+     "How do you say this in English?",
      null,
-     "times a day = günde ... kez · take = (ilaç) almak"
+     null
     ],
     [
-     "Yemeklerden önce mi sonra mı almalıyım?",
-     "Should I take it before or after meals?",
+     "Bunu nasıl yazıyorsun? (harf harf)",
+     "How do you spell that?",
      null,
-     "before = önce · after = sonra · meals = yemekler, öğünler"
+     "spell = harf harf söylemek"
     ],
     [
-     "Bunun için reçete gerekiyor mu, yoksa reçetesiz alabilir miyim?",
-     "Do I need a prescription for this, or can I buy it over the counter?",
+     "Ne demek istiyorsun?",
+     "What do you mean?",
      null,
-     "prescription = reçete · over the counter = reçetesiz"
+     null
     ],
     [
-     "Bu ilacın yan etkisi var mı?",
-     "Does this medicine have any side effects?",
+     "Ne demek istediğimi anlıyor musun?",
+     "Do you know what I mean?",
      null,
-     "side effects = yan etkiler"
+     null
     ],
     [
-     "Öksürük için bir şey önerebilir misiniz?",
-     "Can you recommend something for a cough?",
+     "Anladım. Mantıklı.",
+     "I see. That makes sense.",
      null,
-     "recommend = önermek · cough = öksürük"
+     "make sense = mantıklı olmak"
     ],
     [
-     "Beş gün boyunca günde iki kez bir tablet alın.",
-     "Take one tablet twice a day for five days.",
+     "Anladım. (kısa)",
+     "Got it.",
      null,
-     "Eczacı cümlesi · tablet = tablet, hap · twice a day = günde iki kez · for five days = beş gün boyunca"
+     null
     ],
     [
-     "Üç gün içinde kendinizi daha iyi hissetmezseniz lütfen doktora görünün.",
-     "If you don't feel better in three days, please see a doctor.",
+     "Anladığımdan emin değilim.",
+     "I'm not sure I understand.",
      null,
-     "feel better = iyileşmek · see a doctor = doktora görünmek"
+     null
+    ],
+    [
+     "Bir örnek verebilir misin?",
+     "Can you give me an example?",
+     null,
+     "example = örnek"
+    ],
+    [
+     "Benim için yazabilir misin?",
+     "Can you write it down for me?",
+     null,
+     "write down = not etmek, yazmak"
+    ],
+    [
+     "Kusura bakma, İngilizcem çok iyi değil.",
+     "Sorry, my English isn't very good.",
+     null,
+     null
+    ],
+    [
+     "Bir saniye düşüneyim.",
+     "Let me think for a second.",
+     null,
+     null
+    ],
+    [
+     "Buna ne deniyor?",
+     "What's the word for this?",
+     null,
+     null
+    ],
+    [
+     "Bu doğru mu?",
+     "Is that right?",
+     null,
+     "right = doğru"
+    ],
+    [
+     "Doğru söyledim mi?",
+     "Did I say it right?",
+     null,
+     null
+    ],
+    [
+     "Başka bir şekilde açıklayabilir misin?",
+     "Can you explain it another way?",
+     null,
+     "another way = başka bir şekilde"
+    ],
+    [
+     "Seni duyamıyorum. Burası çok gürültülü.",
+     "I can't hear you. It's too loud in here.",
+     null,
+     "loud = gürültülü"
+    ],
+    [
+     "Pardon, ne dedin?",
+     "Sorry, what was that?",
+     null,
+     null
+    ],
+    [
+     "Seni takip ediyorum, anlıyorum.",
+     "I'm with you.",
+     null,
+     null
+    ],
+    [
+     "Demek istediğim bu değildi.",
+     "That's not what I meant.",
+     null,
+     "meant = kastettim (mean)"
+    ],
+    [
+     "Başka türlü anlatayım.",
+     "Let me put it another way.",
+     null,
+     "put it = ifade etmek"
     ]
    ]
   },
   {
-   "id": "2026-12-otelde",
-   "date": "4 Aralık 2026",
-   "title": "Otelde",
-   "sub": "Giriş, oda, sorun bildirme ve çıkış için uzun cümleler. Notlarda kelime anlamları var.",
+   "id": "temel-D",
+   "letter": "D",
+   "start": 76,
+   "date": "Cümle 76–100",
+   "title": "Set D · Fikir: evet, hayır, belki",
+   "sub": "Günlük hayatta en çok kullanılan doğal cümleler. Notlarda kelime anlamları var.",
    "items": [
     [
-     "Merhaba, Ahmet adına bir rezervasyonum var.",
-     "Hi, I have a reservation under the name Ahmet.",
+     "Bence öyle.",
+     "I think so.",
      null,
-     "reservation = rezervasyon · under the name = ... adına"
+     null
     ],
     [
-     "Yarın çıkış saati kaç?",
-     "What time is check-out tomorrow?",
+     "Sanmıyorum.",
+     "I don't think so.",
      null,
-     "check-out = otelden çıkış"
+     null
     ],
     [
-     "Kahvaltı fiyata dahil mi?",
-     "Is breakfast included in the price?",
+     "Sana katılıyorum.",
+     "I agree with you.",
      null,
-     "included = dahil · price = fiyat"
+     "agree = katılmak"
     ],
     [
-     "Mümkünse manzaralı bir oda alabilir miyim?",
-     "Could I have a room with a view, if possible?",
+     "Katılmıyorum.",
+     "I don't agree.",
      null,
-     "view = manzara · if possible = mümkünse"
+     null
     ],
     [
-     "Odamdaki klima çalışmıyor.",
-     "The air conditioning in my room isn't working.",
+     "Haklısın.",
+     "You're right.",
      null,
-     "air conditioning = klima"
+     null
     ],
     [
-     "Tamir etmesi için birini gönderebilir misiniz lütfen?",
-     "Could you send someone to fix it, please?",
+     "Belki, emin değilim.",
+     "Maybe, I'm not sure.",
      null,
-     "send = göndermek · fix = tamir etmek"
+     null
     ],
     [
-     "Wi-Fi şifresi ne?",
-     "What's the Wi-Fi password?",
+     "Tabii ki!",
+     "Of course!",
      null,
-     "password = şifre"
+     null
     ],
     [
-     "Çıkış yaptıktan sonra bavullarımı burada bırakabilir miyim?",
-     "Can I leave my luggage here after I check out?",
+     "Kesinlikle.",
+     "Definitely.",
      null,
-     "leave = bırakmak · luggage = bavullar, bagaj · check out = çıkış yapmak"
+     null
     ],
     [
-     "Benim için taksi çağırabilir misiniz? Saat altıya kadar havalimanında olmam lazım.",
-     "Could you call a taxi for me? I need to be at the airport by six.",
+     "Pek değil.",
+     "Not really.",
      null,
-     "call a taxi = taksi çağırmak · by six = saat altıya kadar"
+     null
     ],
     [
-     "Bir gece daha kalmak istiyorum. Oda hâlâ müsait mi?",
-     "I'd like to stay one more night. Is the room still available?",
+     "Duruma bağlı.",
+     "It depends.",
      null,
-     "stay = kalmak · still = hâlâ · available = müsait, boş"
+     "depend = bağlı olmak"
     ],
     [
-     "Faturamda bir hata var. Minibarı kullanmadım.",
-     "There's a mistake on my bill. I didn't use the minibar.",
+     "Umarım.",
+     "I hope so.",
      null,
-     "mistake = hata · bill = fatura, hesap"
+     null
     ],
     [
-     "Teşekkürler, her şey harikaydı. Kesinlikle tekrar geleceğim.",
-     "Thank you, everything was great. I'll definitely come back.",
+     "Umarım değildir.",
+     "I hope not.",
      null,
-     "definitely = kesinlikle · come back = geri gelmek"
+     null
+    ],
+    [
+     "Aynen! Ben de öyle düşünüyorum.",
+     "Exactly! That's what I think.",
+     null,
+     null
+    ],
+    [
+     "Bence iyi bir fikir.",
+     "In my opinion, it's a good idea.",
+     null,
+     "in my opinion = bence"
+    ],
+    [
+     "Ondan pek emin değilim.",
+     "I'm not so sure about that.",
+     null,
+     null
+    ],
+    [
+     "Doğru ama çok pahalı.",
+     "That's true, but it's too expensive.",
+     null,
+     null
+    ],
+    [
+     "Sana kalmış.",
+     "It's up to you.",
+     null,
+     "up to you = karar sende"
+    ],
+    [
+     "Benim için fark etmez.",
+     "It doesn't matter to me.",
+     null,
+     null
+    ],
+    [
+     "Bana uyar, sorun değil.",
+     "I don't mind.",
+     null,
+     "mind = sakıncası olmak"
+    ],
+    [
+     "Olur, iyi fikir!",
+     "Sounds good!",
+     null,
+     null
+    ],
+    [
+     "Harika bir fikir gibi duruyor.",
+     "That sounds like a great idea.",
+     null,
+     null
+    ],
+    [
+     "Pek hoşlandığım bir şey değil.",
+     "I'm not a big fan of it.",
+     null,
+     "fan = hayran"
+    ],
+    [
+     "Hiçbir fikrim yok.",
+     "I have no idea.",
+     null,
+     null
+    ],
+    [
+     "Muhtemelen.",
+     "Probably.",
+     null,
+     null
+    ],
+    [
+     "Olamaz! İnanamıyorum.",
+     "No way! I can't believe it.",
+     null,
+     "no way = olamaz"
     ]
    ]
   },
   {
-   "id": "2026-12-alisveriste",
-   "date": "4 Aralık 2026",
-   "title": "Alışverişte",
-   "sub": "Beden, renk, fiyat, ödeme ve iade için uzun cümleler. Notlarda kelime anlamları var.",
+   "id": "temel-E",
+   "letter": "E",
+   "start": 101,
+   "date": "Cümle 101–125",
+   "title": "Set E · İstek ve rica",
+   "sub": "Günlük hayatta en çok kullanılan doğal cümleler. Notlarda kelime anlamları var.",
    "items": [
+    [
+     "Sana bir soru sorabilir miyim?",
+     "Can I ask you a question?",
+     null,
+     null
+    ],
+    [
+     "Bana yardım edebilir misiniz lütfen?",
+     "Could you help me, please?",
+     null,
+     null
+    ],
+    [
+     "Bir kahve istiyorum lütfen.",
+     "I'd like a coffee, please.",
+     null,
+     "I'd like = isterim (kibar)"
+    ],
+    [
+     "Biraz su alabilir miyim lütfen?",
+     "Can I have some water, please?",
+     null,
+     null
+    ],
+    [
+     "Bununla ilgili biraz yardıma ihtiyacım var.",
+     "I need some help with this.",
+     null,
+     null
+    ],
+    [
+     "Buraya otursam sakıncası var mı?",
+     "Do you mind if I sit here?",
+     null,
+     "do you mind if = sakıncası var mı"
+    ],
+    [
+     "Pencereyi açar mısın?",
+     "Would you mind opening the window?",
+     null,
+     "would you mind + -ing = ... eder misin"
+    ],
+    [
+     "Bana bir el atabilir misin?",
+     "Can you give me a hand?",
+     null,
+     "give a hand = yardım etmek"
+    ],
+    [
+     "Bir dakika bekleyebilir misin?",
+     "Could you wait a minute?",
+     null,
+     null
+    ],
+    [
+     "Telefonunu kullanabilir miyim?",
+     "Can I use your phone?",
+     null,
+     null
+    ],
+    [
+     "Şarj aletini ödünç alabilir miyim?",
+     "Can I borrow your charger?",
+     null,
+     "borrow = ödünç almak · charger = şarj aleti"
+    ],
+    [
+     "Bana biraz borç verebilir misin? Yarın geri öderim.",
+     "Could you lend me some money? I'll pay you back tomorrow.",
+     null,
+     "lend = ödünç vermek · pay back = geri ödemek"
+    ],
+    [
+     "Bunu nasıl yapacağımı gösterebilir misin?",
+     "Can you show me how to do it?",
+     null,
+     null
+    ],
+    [
+     "Lütfen en kısa zamanda haber ver.",
+     "Please let me know as soon as possible.",
+     null,
+     "as soon as possible = en kısa zamanda"
+    ],
+    [
+     "Müziğin sesini biraz kısabilir misin?",
+     "Could you turn the music down a little?",
+     null,
+     "turn down = sesini kısmak"
+    ],
+    [
+     "Beni saat sekizde alabilir misin?",
+     "Can you pick me up at eight?",
+     null,
+     "pick up = (arabayla) almak"
+    ],
+    [
+     "Bana adresi gönderebilir misin?",
+     "Could you send me the address?",
+     null,
+     null
+    ],
+    [
+     "Kartla ödeyebilir miyim?",
+     "Can I pay by card?",
+     null,
+     null
+    ],
+    [
+     "İki kişilik masa ayırtmak istiyorum.",
+     "I'd like to book a table for two.",
+     null,
+     "book = rezervasyon yapmak"
+    ],
+    [
+     "Bizim bir fotoğrafımızı çekebilir misiniz?",
+     "Can you take a picture of us?",
+     null,
+     null
+    ],
+    [
+     "Hesabı alabilir miyim lütfen?",
+     "Can I get the check, please?",
+     null,
+     "check = hesap (restoranda)"
+    ],
+    [
+     "Bir dakika çantama göz kulak olur musun?",
+     "Could you keep an eye on my bag for a minute?",
+     null,
+     "keep an eye on = göz kulak olmak"
+    ],
+    [
+     "Lütfen kimseye söyleme.",
+     "Please don't tell anyone.",
+     null,
+     null
+    ],
+    [
+     "Sonra konuşabilir miyiz?",
+     "Can we talk later?",
+     null,
+     null
+    ],
+    [
+     "Biraz geç gelsem olur mu?",
+     "Is it okay if I come a little late?",
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "id": "temel-F",
+   "letter": "F",
+   "start": 126,
+   "date": "Cümle 126–150",
+   "title": "Set F · Soru kalıpları",
+   "sub": "Günlük hayatta en çok kullanılan doğal cümleler. Notlarda kelime anlamları var.",
+   "items": [
+    [
+     "Saat kaç?",
+     "What time is it?",
+     null,
+     null
+    ],
+    [
+     "Tuvalet nerede?",
+     "Where's the bathroom?",
+     null,
+     null
+    ],
+    [
+     "Bu ne kadar?",
+     "How much is this?",
+     null,
+     null
+    ],
+    [
+     "Oraya gitmek ne kadar sürer?",
+     "How long does it take to get there?",
+     null,
+     "take = (zaman) sürmek"
+    ],
+    [
+     "Buradan ne kadar uzakta?",
+     "How far is it from here?",
+     null,
+     "far = uzak"
+    ],
+    [
+     "Bunun adı ne?",
+     "What's this called?",
+     null,
+     null
+    ],
+    [
+     "Ne oldu?",
+     "What happened?",
+     null,
+     null
+    ],
+    [
+     "Ne oldu, bir sorun mu var?",
+     "What's wrong?",
+     null,
+     null
+    ],
+    [
+     "Neden olmasın?",
+     "Why not?",
+     null,
+     null
+    ],
+    [
+     "O kim?",
+     "Who's that?",
+     null,
+     null
+    ],
+    [
+     "Hangisini daha çok beğeniyorsun?",
+     "Which one do you like better?",
+     null,
+     "which one = hangisi"
+    ],
+    [
+     "Sen ne düşünüyorsun?",
+     "What do you think?",
+     null,
+     null
+    ],
+    [
+     "Ne yapıyorsun?",
+     "What are you doing?",
+     null,
+     null
+    ],
+    [
+     "Ne arıyorsun?",
+     "What are you looking for?",
+     null,
+     null
+    ],
+    [
+     "Spor salonuna ne sıklıkla gidiyorsun?",
+     "How often do you go to the gym?",
+     null,
+     "how often = ne sıklıkla"
+    ],
+    [
+     "Ne zaman açılıyor?",
+     "When does it open?",
+     null,
+     null
+    ],
+    [
+     "Dükkân saat kaçta kapanıyor?",
+     "What time does the shop close?",
+     null,
+     null
+    ],
+    [
+     "Yakında eczane var mı?",
+     "Is there a pharmacy near here?",
+     null,
+     null
+    ],
+    [
+     "Buralarda iyi restoran var mı?",
+     "Are there any good restaurants around here?",
+     null,
+     null
+    ],
+    [
+     "Kaç kişi geliyor?",
+     "How many people are coming?",
+     null,
+     null
+    ],
+    [
+     "Ne tür müzik seversin?",
+     "What kind of music do you like?",
+     null,
+     "kind = tür"
+    ],
+    [
+     "Bu kimin telefonu?",
+     "Whose phone is this?",
+     null,
+     "whose = kimin"
+    ],
+    [
+     "Nasıl geçti?",
+     "How did it go?",
+     null,
+     null
+    ],
+    [
+     "Bugün hava nasıl?",
+     "What's the weather like today?",
+     null,
+     null
+    ],
+    [
+     "Sorusu olan var mı?",
+     "Any questions?",
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "id": "temel-G",
+   "letter": "G",
+   "start": 151,
+   "date": "Cümle 151–175",
+   "title": "Set G · Zaman ve plan",
+   "sub": "Günlük hayatta en çok kullanılan doğal cümleler. Notlarda kelime anlamları var.",
+   "items": [
+    [
+     "Yarın müsait misin?",
+     "Are you free tomorrow?",
+     null,
+     "free = boş, müsait"
+    ],
+    [
+     "Bu akşam ne yapıyorsun?",
+     "What are you doing tonight?",
+     null,
+     null
+    ],
+    [
+     "Saat yedide buluşalım.",
+     "Let's meet at seven.",
+     null,
+     null
+    ],
+    [
+     "Senin için hangi saat uygun?",
+     "What time works for you?",
+     null,
+     "work for = uygun olmak"
+    ],
+    [
+     "Şu an meşgulüm. Sonra konuşabilir miyiz?",
+     "I'm busy right now. Can we talk later?",
+     null,
+     null
+    ],
+    [
+     "Yoldayım, geliyorum.",
+     "I'm on my way.",
+     null,
+     null
+    ],
+    [
+     "Geç kalıyorum. On dakikaya oradayım.",
+     "I'm running late. I'll be there in ten minutes.",
+     null,
+     "running late = geç kalıyor"
+    ],
+    [
+     "Kusura bakma, bugün gelemiyorum.",
+     "Sorry, I can't make it today.",
+     null,
+     "make it = yetişmek, gelebilmek"
+    ],
+    [
+     "Başka bir gün yapabilir miyiz?",
+     "Can we do it another day?",
+     null,
+     null
+    ],
+    [
+     "Gelecek haftaya erteleyelim.",
+     "Let's reschedule for next week.",
+     null,
+     "reschedule = yeniden planlamak"
+    ],
+    [
+     "Sonra görüşürüz.",
+     "See you later.",
+     null,
+     null
+    ],
+    [
+     "Pazartesi saat beşte görüşürüz.",
+     "See you on Monday at five.",
+     null,
+     "on + gün · at + saat"
+    ],
+    [
+     "Bir dakikaya dönerim.",
+     "I'll be back in a minute.",
+     null,
+     null
+    ],
+    [
+     "Acele etme. Acelesi yok.",
+     "Take your time. There's no rush.",
+     null,
+     "rush = acele"
+    ],
+    [
+     "Fazla zamanımız yok.",
+     "We don't have much time.",
+     null,
+     null
+    ],
+    [
+     "Geç oluyor.",
+     "It's getting late.",
+     null,
+     "Saat ilerliyor, özne it"
+    ],
+    [
+     "Hafta sonu için plan ne?",
+     "What's the plan for the weekend?",
+     null,
+     null
+    ],
+    [
+     "Genelde yedide kalkarım.",
+     "I usually get up at seven.",
+     null,
+     "usually = genellikle"
+    ],
+    [
+     "Eve varınca seni ararım.",
+     "I'll call you when I get home.",
+     null,
+     "get home = eve varmak"
+    ],
+    [
+     "Bir saattir bekliyorum.",
+     "I've been waiting for an hour.",
+     null,
+     null
+    ],
+    [
+     "Sabah dokuzda başlıyor.",
+     "It starts at nine in the morning.",
+     null,
+     null
+    ],
+    [
+     "Sonra yaparım.",
+     "I'll do it later.",
+     null,
+     null
+    ],
+    [
+     "Neredeyse bitirdim.",
+     "I'm almost done.",
+     null,
+     "done = bitmiş"
+    ],
+    [
+     "Tam zamanında orada olurum.",
+     "I'll be there on time.",
+     null,
+     "on time = tam vaktinde"
+    ],
+    [
+     "Zamanımız azalıyor.",
+     "We're running out of time.",
+     null,
+     "run out of = tükenmek"
+    ]
+   ]
+  },
+  {
+   "id": "temel-H",
+   "letter": "H",
+   "start": 176,
+   "date": "Cümle 176–200",
+   "title": "Set H · Yön ve ulaşım",
+   "sub": "Günlük hayatta en çok kullanılan doğal cümleler. Notlarda kelime anlamları var.",
+   "items": [
+    [
+     "Affedersiniz, istasyona nasıl gidebilirim?",
+     "Excuse me, how do I get to the station?",
+     null,
+     "get to = varmak"
+    ],
+    [
+     "Buradan uzak mı?",
+     "Is it far from here?",
+     null,
+     null
+    ],
+    [
+     "Yürüyerek yaklaşık on dakika.",
+     "It's about ten minutes on foot.",
+     null,
+     "on foot = yürüyerek"
+    ],
+    [
+     "Düz gidin ve ışıklardan sola dönün.",
+     "Go straight and turn left at the lights.",
+     null,
+     "straight = düz · turn left = sola dönmek"
+    ],
+    [
+     "Sağınızda, bankanın yanında.",
+     "It's on your right, next to the bank.",
+     null,
+     "next to = yanında"
+    ],
+    [
+     "Haritada gösterebilir misiniz?",
+     "Can you show me on the map?",
+     null,
+     null
+    ],
+    [
+     "Sanırım kayboldum.",
+     "I think I'm lost.",
+     null,
+     "lost = kaybolmuş"
+    ],
+    [
+     "Şehir merkezine hangi otobüs gidiyor?",
+     "Which bus goes to the city center?",
+     null,
+     null
+    ],
+    [
+     "Nereden bilet alabilirim?",
+     "Where can I buy a ticket?",
+     null,
+     null
+    ],
+    [
+     "Bu tren havalimanında duruyor mu?",
+     "Does this train stop at the airport?",
+     null,
+     null
+    ],
+    [
+     "Sonraki otobüs ne zaman?",
+     "When's the next bus?",
+     null,
+     null
+    ],
+    [
+     "Otobüsümü kaçırdım.",
+     "I missed my bus.",
+     null,
+     "miss = kaçırmak"
+    ],
+    [
+     "Bana bir taksi çağırabilir misiniz?",
+     "Could you call me a taxi?",
+     null,
+     null
+    ],
+    [
+     "Havalimanına lütfen.",
+     "To the airport, please.",
+     null,
+     null
+    ],
+    [
+     "Beni burada bırakabilir misiniz?",
+     "Can you drop me off here?",
+     null,
+     "drop off = bırakmak"
+    ],
+    [
+     "Ücret ne kadar?",
+     "How much is the fare?",
+     null,
+     "fare = yol ücreti"
+    ],
+    [
+     "Lütfen biraz yavaşlayın.",
+     "Please slow down a little.",
+     null,
+     "slow down = yavaşlamak"
+    ],
+    [
+     "Bu koltuk dolu mu?",
+     "Is this seat taken?",
+     null,
+     "taken = dolu"
+    ],
+    [
+     "Nerede inmeliyim?",
+     "Where do I get off?",
+     null,
+     "get off = (araçtan) inmek"
+    ],
+    [
+     "Bugün trafik çok yoğun.",
+     "There's a lot of traffic today.",
+     null,
+     null
+    ],
+    [
+     "Metroya bineceğim. Daha hızlı.",
+     "I'll take the subway. It's faster.",
+     null,
+     "subway = metro"
+    ],
+    [
+     "Oraya yürüyebilir miyim?",
+     "Can I walk there?",
+     null,
+     null
+    ],
+    [
+     "Hemen köşede.",
+     "It's just around the corner.",
+     null,
+     "around the corner = köşeyi dönünce"
+    ],
+    [
+     "Yakında park yeri var mı?",
+     "Is there parking near here?",
+     null,
+     "parking = park yeri"
+    ],
+    [
+     "Uçuşum sabah altıda.",
+     "My flight is at six in the morning.",
+     null,
+     "flight = uçuş"
+    ]
+   ]
+  },
+  {
+   "id": "temel-I",
+   "letter": "I",
+   "start": 201,
+   "date": "Cümle 201–225",
+   "title": "Set I · Duygular ve durum",
+   "sub": "Günlük hayatta en çok kullanılan doğal cümleler. Notlarda kelime anlamları var.",
+   "items": [
+    [
+     "Bugün çok yorgunum.",
+     "I'm really tired today.",
+     null,
+     null
+    ],
+    [
+     "Acıktım. Bir şeyler yiyelim.",
+     "I'm hungry. Let's get something to eat.",
+     null,
+     "hungry = aç"
+    ],
+    [
+     "Seni gördüğüme çok sevindim.",
+     "I'm so happy to see you.",
+     null,
+     null
+    ],
+    [
+     "Bu konuda biraz endişeliyim.",
+     "I'm a bit worried about it.",
+     null,
+     "worried = endişeli"
+    ],
+    [
+     "Merak etme, her şey yoluna girecek.",
+     "Don't worry, everything will be fine.",
+     null,
+     null
+    ],
+    [
+     "Sıkıldım. Bir şey yapalım.",
+     "I'm bored. Let's do something.",
+     null,
+     "bored = sıkılmış"
+    ],
+    [
+     "Havamda değilim.",
+     "I'm not in the mood.",
+     null,
+     "mood = ruh hali"
+    ],
+    [
+     "Şimdi çok daha iyi hissediyorum.",
+     "I feel much better now.",
+     null,
+     null
+    ],
+    [
+     "Kendimi iyi hissetmiyorum.",
+     "I don't feel well.",
+     null,
+     null
+    ],
+    [
+     "Gezi için çok heyecanlıyım.",
+     "I'm so excited about the trip.",
+     null,
+     "excited = heyecanlı"
+    ],
+    [
+     "Mülakat için gerginim.",
+     "I'm nervous about the interview.",
+     null,
+     "nervous = gergin · interview = mülakat"
+    ],
+    [
+     "Bu çok sinir bozucu.",
+     "That's so annoying.",
+     null,
+     "annoying = sinir bozucu"
+    ],
+    [
+     "Seninle gerçekten gurur duyuyorum.",
+     "I'm really proud of you.",
+     null,
+     "proud = gururlu"
+    ],
+    [
+     "Ailemi özlüyorum.",
+     "I miss my family.",
+     null,
+     "miss = özlemek"
+    ],
+    [
+     "Bunu duyduğuma üzüldüm.",
+     "I'm sorry to hear that.",
+     null,
+     null
+    ],
+    [
+     "Harika bir haber!",
+     "That's great news!",
+     null,
+     null
+    ],
+    [
+     "Üzgünüm ve kızgınım çünkü kimse bana söylemedi.",
+     "I'm upset because nobody told me.",
+     null,
+     "upset = üzgün, bozulmuş"
+    ],
+    [
+     "Uçaktan korkuyorum.",
+     "I'm scared of flying.",
+     null,
+     "scared of = -den korkmak"
+    ],
+    [
+     "Şaşırdım. Bunu beklemiyordum.",
+     "I'm surprised. I didn't expect that.",
+     null,
+     "expect = beklemek"
+    ],
+    [
+     "Bundan bıktım.",
+     "I'm fed up with this.",
+     null,
+     "fed up with = -den bıkmış"
+    ],
+    [
+     "Sakin ol. Senin hatan değil.",
+     "Calm down. It's not your fault.",
+     null,
+     "calm down = sakinleşmek · fault = kusur"
+    ],
+    [
+     "Bugün keyfim yerinde.",
+     "I'm in a good mood today.",
+     null,
+     null
+    ],
+    [
+     "İş yüzünden stresliyim.",
+     "I'm stressed out because of work.",
+     null,
+     "because of = yüzünden"
+    ],
+    [
+     "Geldiğine sevindim.",
+     "I'm glad you came.",
+     null,
+     "glad = memnun"
+    ],
+    [
+     "Seni görmek için sabırsızlanıyorum.",
+     "I can't wait to see you.",
+     null,
+     "can't wait = sabırsızlanmak"
+    ]
+   ]
+  },
+  {
+   "id": "temel-J",
+   "letter": "J",
+   "start": 226,
+   "date": "Cümle 226–250",
+   "title": "Set J · Kendinden bahsetmek",
+   "sub": "Günlük hayatta en çok kullanılan doğal cümleler. Notlarda kelime anlamları var.",
+   "items": [
+    [
+     "Eczacıyım ama şu an serbest çalışıyorum.",
+     "I'm a pharmacist, but now I work freelance.",
+     null,
+     "pharmacist = eczacı · freelance = serbest"
+    ],
+    [
+     "E-ticaret ve yazılım alanında çalışıyorum.",
+     "I work in e-commerce and software.",
+     null,
+     null
+    ],
+    [
+     "Yurt dışında çalışabilmek için İngilizce öğreniyorum.",
+     "I'm learning English so I can work abroad.",
+     null,
+     "abroad = yurt dışı · so = ki, -sin diye"
+    ],
+    [
+     "Birkaç aydır İngilizce öğreniyorum.",
+     "I've been learning English for a few months.",
+     null,
+     null
+    ],
+    [
+     "Otuzlu yaşlarımdayım.",
+     "I'm in my thirties.",
+     null,
+     null
+    ],
+    [
+     "Türkiye'de doğdum.",
+     "I was born in Turkey.",
+     null,
+     "born = doğmuş"
+    ],
+    [
+     "Kardeşin var mı?",
+     "Do you have any brothers or sisters?",
+     null,
+     null
+    ],
+    [
+     "Boş zamanlarımda kitap okumayı ve film izlemeyi severim.",
+     "In my free time, I like reading and watching movies.",
+     null,
+     "free time = boş zaman"
+    ],
+    [
+     "Teknolojiyle ve işle ilgileniyorum.",
+     "I'm into technology and business.",
+     null,
+     "be into = ilgi duymak (günlük dil)"
+    ],
+    [
+     "Problem çözmekte iyiyim.",
+     "I'm good at solving problems.",
+     null,
+     "good at = -de iyi"
+    ],
+    [
+     "Yemek yapmakta pek iyi değilim.",
+     "I'm not very good at cooking.",
+     null,
+     null
+    ],
+    [
+     "Genellikle evden çalışırım.",
+     "I usually work from home.",
+     null,
+     "work from home = evden çalışmak"
+    ],
+    [
+     "Eskiden İstanbul'da yaşardım.",
+     "I used to live in Istanbul.",
+     null,
+     "used to = eskiden ...rdım"
+    ],
+    [
+     "Başka bir ülkeye taşınmayı planlıyorum.",
+     "I'm planning to move to another country.",
+     null,
+     "move = taşınmak"
+    ],
+    [
+     "Seyahat etmeyi ve yeni insanlarla tanışmayı severim.",
+     "I love traveling and meeting new people.",
+     null,
+     null
+    ],
+    [
+     "Sabah insanıyım.",
+     "I'm a morning person.",
+     null,
+     null
+    ],
+    [
+     "Gece kuşuyum. Gece geç saatte çalışmayı severim.",
+     "I'm a night owl. I like working late at night.",
+     null,
+     "night owl = gece kuşu"
+    ],
+    [
+     "Daha sağlıklı beslenmeye çalışıyorum.",
+     "I'm trying to eat healthier.",
+     null,
+     "healthier = daha sağlıklı"
+    ],
+    [
+     "En sevdiğim yemek Türk yemeği.",
+     "My favorite food is Turkish food.",
+     null,
+     "favorite = en sevdiğim"
+    ],
+    [
+     "Son zamanlarda işle meşgulüm.",
+     "I've been busy with work lately.",
+     null,
+     "lately = son zamanlarda"
+    ],
+    [
+     "Hiç Çin'e gitmedim ama gitmek isterim.",
+     "I've never been to China, but I'd like to go.",
+     null,
+     null
+    ],
+    [
+     "Türkçe ve biraz İngilizce konuşuyorum.",
+     "I speak Turkish and a little English.",
+     null,
+     null
+    ],
+    [
+     "Üniversitede eczacılık okudum.",
+     "I studied pharmacy in college.",
+     null,
+     "pharmacy = eczacılık · college = üniversite"
+    ],
+    [
+     "Hedefim İngilizceyi akıcı konuşmak.",
+     "My goal is to speak English fluently.",
+     null,
+     "goal = hedef · fluently = akıcı"
+    ],
+    [
+     "Peki ya sen?",
+     "What about you?",
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "id": "temel-K",
+   "letter": "K",
+   "start": 251,
+   "date": "Cümle 251–275",
+   "title": "Set K · Yemek ve içecek",
+   "sub": "Günlük hayatta en çok kullanılan doğal cümleler. Notlarda kelime anlamları var.",
+   "items": [
+    [
+     "Açlıktan ölüyorum. Bir şeyler yiyelim.",
+     "I'm starving. Let's grab something to eat.",
+     null,
+     "starving = çok aç · grab = hızlıca almak"
+    ],
+    [
+     "Menüyü görebilir miyim lütfen?",
+     "Can I see the menu, please?",
+     null,
+     null
+    ],
+    [
+     "Ne önerirsiniz?",
+     "What do you recommend?",
+     null,
+     "recommend = önermek"
+    ],
+    [
+     "Tavuk alayım lütfen.",
+     "I'll have the chicken, please.",
+     null,
+     "I'll have = ...alayım (sipariş)"
+    ],
+    [
+     "Bunu soğansız alabilir miyim?",
+     "Can I get this without onions?",
+     null,
+     "without = -sız"
+    ],
+    [
+     "Acı mı?",
+     "Is it spicy?",
+     null,
+     "spicy = acı, baharatlı"
+    ],
+    [
+     "Kuruyemişe alerjim var.",
+     "I'm allergic to nuts.",
+     null,
+     "allergic to = -e alerjik"
+    ],
+    [
+     "Biraz daha ekmek alabilir miyiz?",
+     "Could we get some more bread?",
+     null,
+     null
+    ],
+    [
+     "Bu çok lezzetli!",
+     "This is delicious!",
+     null,
+     "delicious = lezzetli"
+    ],
+    [
+     "Doydum. Daha fazla yiyemem.",
+     "I'm full. I can't eat any more.",
+     null,
+     "full = tok"
+    ],
+    [
+     "Bunu paket alabilir miyim?",
+     "Can I get this to go?",
+     null,
+     "to go = paket"
+    ],
+    [
+     "Hesabı bölüşelim.",
+     "Let's split the bill.",
+     null,
+     "split = bölüşmek"
+    ],
+    [
+     "Hesap benden.",
+     "It's on me.",
+     null,
+     null
+    ],
+    [
+     "Üstü kalsın.",
+     "Keep the change.",
+     null,
+     "change = para üstü"
+    ],
+    [
+     "Kahveni nasıl içersin?",
+     "How do you take your coffee?",
+     null,
+     null
+    ],
+    [
+     "Sütlü, şekersiz lütfen.",
+     "With milk, no sugar, please.",
+     null,
+     null
+    ],
+    [
+     "İki kişilik masanız var mı?",
+     "Do you have a table for two?",
+     null,
+     null
+    ],
+    [
+     "Sipariş vermeye hazırız.",
+     "We're ready to order.",
+     null,
+     "order = sipariş vermek"
+    ],
+    [
+     "Affedersiniz, bu benim sipariş ettiğim şey değil.",
+     "Excuse me, this isn't what I ordered.",
+     null,
+     null
+    ],
+    [
+     "Bunu ısıtabilir misiniz lütfen?",
+     "Could you heat this up, please?",
+     null,
+     "heat up = ısıtmak"
+    ],
+    [
+     "Bir ara kahve içelim.",
+     "Let's grab a coffee sometime.",
+     null,
+     "sometime = bir ara"
+    ],
+    [
+     "Diyetteyim.",
+     "I'm on a diet.",
+     null,
+     null
+    ],
+    [
+     "Bu yemeğin içinde ne var?",
+     "What's in this dish?",
+     null,
+     "dish = yemek, tabak"
+    ],
+    [
+     "Bir bardak su alabilir miyim?",
+     "Can I get a glass of water?",
+     null,
+     "glass = bardak"
+    ],
+    [
+     "Afiyet olsun!",
+     "Enjoy your meal!",
+     null,
+     "meal = yemek"
+    ]
+   ]
+  },
+  {
+   "id": "temel-L",
+   "letter": "L",
+   "start": 276,
+   "date": "Cümle 276–300",
+   "title": "Set L · Alışveriş ve para",
+   "sub": "Günlük hayatta en çok kullanılan doğal cümleler. Notlarda kelime anlamları var.",
+   "items": [
+    [
+     "Bu ne kadar tutuyor?",
+     "How much does this cost?",
+     null,
+     "cost = (fiyatı) tutmak"
+    ],
+    [
+     "Bu fazlasıyla pahalı.",
+     "That's way too expensive.",
+     null,
+     "way too = fazlasıyla"
+    ],
+    [
+     "İndirim var mı?",
+     "Is there a discount?",
+     null,
+     "discount = indirim"
+    ],
+    [
+     "Daha ucuz bir şeyiniz var mı?",
+     "Do you have anything cheaper?",
+     null,
+     "cheaper = daha ucuz"
+    ],
     [
      "Sadece bakıyorum, teşekkürler.",
      "I'm just looking, thanks.",
      null,
-     "just = sadece"
+     null
     ],
     [
      "Bunun daha büyük bedeni var mı?",
      "Do you have this in a bigger size?",
      null,
-     "size = beden · bigger = daha büyük"
+     "size = beden"
     ],
     [
-     "Bunu deneyebilir miyim? Deneme kabinleri nerede?",
-     "Can I try this on? Where are the fitting rooms?",
+     "Deneyebilir miyim?",
+     "Can I try it on?",
      null,
-     "try on = (kıyafet) denemek · fitting room = deneme kabini"
+     "try on = (kıyafet) denemek"
     ],
     [
-     "Biraz fazla dar. Başka rengi var mı?",
-     "It's a bit too tight. Do you have it in another color?",
+     "Olmadı, uymadı.",
+     "It doesn't fit.",
      null,
-     "too tight = fazla dar · another = başka · color = renk"
+     "fit = (beden) uymak"
     ],
     [
-     "Bu ne kadar? İndirim var mı?",
-     "How much does this cost? Is there a discount?",
+     "Bunu alıyorum.",
+     "I'll take it.",
      null,
-     "cost = (fiyatı) tutmak · discount = indirim"
+     null
     ],
     [
-     "Biraz pahalı. Daha ucuz bir şeyiniz var mı?",
-     "That's a little expensive. Do you have anything cheaper?",
+     "Nakit ödeyebilir miyim?",
+     "Can I pay in cash?",
      null,
-     "expensive = pahalı · cheaper = daha ucuz"
+     "cash = nakit"
     ],
     [
-     "Bunu alıyorum. Kartla ödeyebilir miyim?",
-     "I'll take it. Can I pay by card?",
+     "Kart geçiyor mu?",
+     "Do you take cards?",
      null,
-     "I'll take it = alıyorum (karar verince) · pay by card = kartla ödemek"
+     "take = kabul etmek"
     ],
     [
-     "Bir poşet alabilir miyim lütfen?",
-     "Could I get a bag, please?",
+     "Fiş alabilir miyim lütfen?",
+     "Can I get a receipt, please?",
      null,
-     "bag = poşet, çanta"
+     "receipt = fiş"
     ],
     [
-     "Olmazsa iade edebilir miyim?",
-     "Can I return it if it doesn't fit?",
+     "Bunu iade etmek istiyorum.",
+     "I'd like to return this.",
      null,
-     "return = iade etmek · fit = (beden) uymak, olmak"
+     "return = iade etmek"
     ],
     [
-     "Değiştirmek için fişe ihtiyacım var mı?",
-     "Do I need the receipt to exchange it?",
+     "Başka bir renkle değiştirebilir miyim?",
+     "Can I exchange it for a different color?",
      null,
-     "receipt = fiş · exchange = değiştirmek"
+     "exchange = değiştirmek"
     ],
     [
-     "Bunu dün aldım ama çalışmıyor. Paramı geri istiyorum.",
-     "I bought this yesterday, but it doesn't work. I'd like a refund.",
+     "Paramı geri istiyorum lütfen.",
+     "I'd like a refund, please.",
      null,
-     "bought = aldım (buy) · refund = para iadesi"
+     "refund = para iadesi"
     ],
     [
-     "Ayakkabılar nerede? İkinci katta mı?",
-     "Where can I find the shoes? Are they on the second floor?",
+     "Kasa nerede?",
+     "Where's the checkout?",
      null,
-     "shoes = ayakkabılar · floor = kat"
+     "checkout = kasa"
+    ],
+    [
+     "Bu indirimde mi?",
+     "Is this on sale?",
+     null,
+     "on sale = indirimde"
+    ],
+    [
+     "Nakit param kalmadı. Yakında ATM var mı?",
+     "I'm out of cash. Is there an ATM nearby?",
+     null,
+     "out of = bitmiş · nearby = yakında"
+    ],
+    [
+     "Bu iyi bir fiyat.",
+     "That's a good price.",
+     null,
+     null
+    ],
+    [
+     "Şu an buna gücüm yetmez.",
+     "I can't afford it right now.",
+     null,
+     "afford = (parası) yetmek"
+    ],
+    [
+     "Eve teslimat yapıyor musunuz?",
+     "Do you deliver?",
+     null,
+     "deliver = teslim etmek"
+    ],
+    [
+     "Ne zaman gelir?",
+     "When will it arrive?",
+     null,
+     "arrive = varmak, gelmek"
+    ],
+    [
+     "Daha iyi bir fiyat verebilir misiniz?",
+     "Can you give me a better price?",
+     null,
+     null
+    ],
+    [
+     "Bir düşüneyim.",
+     "I'll think about it.",
+     null,
+     null
+    ],
+    [
+     "Hâlâ garantisi var mı?",
+     "Is it still under warranty?",
+     null,
+     "warranty = garanti"
+    ]
+   ]
+  },
+  {
+   "id": "temel-M",
+   "letter": "M",
+   "start": 301,
+   "date": "Cümle 301–325",
+   "title": "Set M · Telefon ve mesaj",
+   "sub": "Günlük hayatta en çok kullanılan doğal cümleler. Notlarda kelime anlamları var.",
+   "items": [
+    [
+     "Merhaba, kiminle görüşüyorum?",
+     "Hi, who's this?",
+     null,
+     null
+    ],
+    [
+     "Merhaba, ben Ahmet. Müsait misin?",
+     "Hi, it's Ahmet. Is this a good time?",
+     null,
+     "a good time = uygun zaman"
+    ],
+    [
+     "Seni sonra geri arayabilir miyim?",
+     "Can I call you back later?",
+     null,
+     "call back = geri aramak"
+    ],
+    [
+     "Beş dakika sonra seni geri ararım.",
+     "I'll call you back in five minutes.",
+     null,
+     null
+    ],
+    [
+     "Kusura bakma, aramanı kaçırdım.",
+     "Sorry, I missed your call.",
+     null,
+     "missed call = cevapsız arama"
+    ],
+    [
+     "Bir saniye bekle.",
+     "Hang on a second.",
+     null,
+     "hang on = beklemek"
+    ],
+    [
+     "Sesin kesik kesik geliyor. Seni duyamıyorum.",
+     "You're breaking up. I can't hear you.",
+     null,
+     "break up = (ses) kesilmek"
+    ],
+    [
+     "Şarjım bitmek üzere.",
+     "My battery's about to die.",
+     null,
+     "about to = -mek üzere · die = (pil) bitmek"
+    ],
+    [
+     "Adresi bana mesaj atar mısın?",
+     "Can you text me the address?",
+     null,
+     "text = mesaj atmak"
+    ],
+    [
+     "Oraya varınca sana mesaj atarım.",
+     "I'll text you when I get there.",
+     null,
+     null
+    ],
+    [
+     "Numaran ne?",
+     "What's your number?",
+     null,
+     null
+    ],
+    [
+     "Numaranı alabilir miyim?",
+     "Can I get your number?",
+     null,
+     null
+    ],
+    [
+     "Sana haber veririm.",
+     "I'll let you know.",
+     null,
+     null
+    ],
+    [
+     "Bir şeye ihtiyacın olursa haber ver.",
+     "Let me know if you need anything.",
+     null,
+     null
+    ],
+    [
+     "Yarın sana dönerim.",
+     "I'll get back to you tomorrow.",
+     null,
+     "get back to = dönüş yapmak"
+    ],
+    [
+     "Şu an burada değil. Not alayım mı?",
+     "He's not here right now. Can I take a message?",
+     null,
+     "take a message = not almak"
+    ],
+    [
+     "Beni geri aramasını söyleyebilir misiniz?",
+     "Could you ask him to call me back?",
+     null,
+     null
+    ],
+    [
+     "Pardon, yanlış numara.",
+     "Sorry, wrong number.",
+     null,
+     null
+    ],
+    [
+     "Mesajını almadım.",
+     "I didn't get your message.",
+     null,
+     null
+    ],
+    [
+     "E-postamı gördün mü?",
+     "Did you see my email?",
+     null,
+     null
+    ],
+    [
+     "Sana WhatsApp'tan gönderirim.",
+     "I'll send it to you on WhatsApp.",
+     null,
+     null
+    ],
+    [
+     "Onun yerine görüntülü konuşabilir miyiz?",
+     "Can we do a video call instead?",
+     null,
+     "instead = onun yerine"
+    ],
+    [
+     "Bağlantı çok kötü.",
+     "The connection is really bad.",
+     null,
+     "connection = bağlantı"
+    ],
+    [
+     "Toplantıdayım. Sonra ararım.",
+     "I'm in a meeting. I'll call you after.",
+     null,
+     null
+    ],
+    [
+     "Yakında konuşuruz.",
+     "Talk to you soon.",
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "id": "temel-N",
+   "letter": "N",
+   "start": 326,
+   "date": "Cümle 326–350",
+   "title": "Set N · Yardım ve sorunlar",
+   "sub": "Günlük hayatta en çok kullanılan doğal cümleler. Notlarda kelime anlamları var.",
+   "items": [
+    [
+     "Bana yardım edebilir misin? Bir sorunum var.",
+     "Can you help me? I've got a problem.",
+     null,
+     null
+    ],
+    [
+     "Çalışmıyor.",
+     "It doesn't work.",
+     null,
+     null
+    ],
+    [
+     "Telefonumda bir sorun var.",
+     "Something's wrong with my phone.",
+     null,
+     null
+    ],
+    [
+     "Cüzdanımı kaybettim.",
+     "I lost my wallet.",
+     null,
+     "lost = kaybettim · wallet = cüzdan"
+    ],
+    [
+     "Anahtarlarımı hiçbir yerde bulamıyorum.",
+     "I can't find my keys anywhere.",
+     null,
+     "anywhere = hiçbir yerde (olumsuzda)"
+    ],
+    [
+     "Kapıda kaldım, anahtar içeride kaldı.",
+     "I locked myself out.",
+     null,
+     "lock out = dışarıda kilitli kalmak"
+    ],
+    [
+     "Ambulans çağırın!",
+     "Call an ambulance!",
+     null,
+     "ambulance = ambulans"
+    ],
+    [
+     "Doktora görünmem lazım.",
+     "I need to see a doctor.",
+     null,
+     null
+    ],
+    [
+     "Her şey yolunda mı?",
+     "Is everything okay?",
+     null,
+     null
+    ],
+    [
+     "İyi misin? Yorgun görünüyorsun.",
+     "Are you okay? You look tired.",
+     null,
+     "look = görünmek"
+    ],
+    [
+     "Ne yapmalıyım?",
+     "What should I do?",
+     null,
+     null
+    ],
+    [
+     "Panik yapma. Bir yolunu buluruz.",
+     "Don't panic. We'll figure it out.",
+     null,
+     "figure out = çözmek"
+    ],
+    [
+     "Ben hallederim.",
+     "I'll take care of it.",
+     null,
+     "take care of = halletmek"
+    ],
+    [
+     "Tamir edebilir misin?",
+     "Can you fix it?",
+     null,
+     "fix = tamir etmek"
+    ],
+    [
+     "İnternet çalışmıyor.",
+     "The internet's not working.",
+     null,
+     null
+    ],
+    [
+     "Uçuşum iptal oldu.",
+     "My flight got canceled.",
+     null,
+     "canceled = iptal edilmiş"
+    ],
+    [
+     "Uçağı kaçırdım. Ne yapabilirim?",
+     "I missed my flight. What can I do?",
+     null,
+     null
+    ],
+    [
+     "Biri çantamı çaldı.",
+     "Someone stole my bag.",
+     null,
+     "stole = çaldı (steal)"
+    ],
+    [
+     "En yakın hastane nerede?",
+     "Where's the nearest hospital?",
+     null,
+     "nearest = en yakın"
+    ],
+    [
+     "Telefonumu şarj etmem lazım.",
+     "I need to charge my phone.",
+     null,
+     "charge = şarj etmek"
+    ],
+    [
+     "Bozuk.",
+     "It's broken.",
+     null,
+     "broken = bozuk, kırık"
+    ],
+    [
+     "Ne yapacağımı bilmiyorum.",
+     "I don't know what to do.",
+     null,
+     null
+    ],
+    [
+     "Tekrar kontrol edebilir misin lütfen?",
+     "Could you check it again, please?",
+     null,
+     "check = kontrol etmek"
+    ],
+    [
+     "Benim hatamdı. Özür dilerim.",
+     "It was my fault. I'm sorry.",
+     null,
+     "fault = kusur, hata"
+    ],
+    [
+     "Sağ ol, günümü kurtardın.",
+     "Thanks, you saved my day.",
+     null,
+     "save = kurtarmak"
+    ]
+   ]
+  },
+  {
+   "id": "temel-O",
+   "letter": "O",
+   "start": 351,
+   "date": "Cümle 351–375",
+   "title": "Set O · Sohbeti sürdürmek",
+   "sub": "Günlük hayatta en çok kullanılan doğal cümleler. Notlarda kelime anlamları var.",
+   "items": [
+    [
+     "Gerçekten mi?",
+     "Really?",
+     null,
+     null
+    ],
+    [
+     "İlginç. Biraz daha anlat.",
+     "That's interesting. Tell me more.",
+     null,
+     "interesting = ilginç"
+    ],
+    [
+     "Bununla ne demek istiyorsun?",
+     "What do you mean by that?",
+     null,
+     null
+    ],
+    [
+     "Bu arada, gezin nasıldı?",
+     "By the way, how was your trip?",
+     null,
+     "by the way = bu arada"
+    ],
+    [
+     "Neyse, işe dönelim.",
+     "Anyway, let's get back to work.",
+     null,
+     "anyway = neyse"
+    ],
+    [
+     "Aslında fikrimi değiştirdim.",
+     "Actually, I changed my mind.",
+     null,
+     "actually = aslında"
+    ],
+    [
+     "Açıkçası beğenmedim.",
+     "To be honest, I didn't like it.",
+     null,
+     "to be honest = açıkçası"
+    ],
+    [
+     "Bil bakalım ne oldu? İşi aldım!",
+     "Guess what? I got the job!",
+     null,
+     "guess = tahmin etmek"
+    ],
+    [
+     "Biliyor musun? Haklısın.",
+     "You know what? You're right.",
+     null,
+     null
+    ],
+    [
+     "Yemek demişken, aç mısın?",
+     "Speaking of food, are you hungry?",
+     null,
+     "speaking of = ... demişken"
+    ],
+    [
+     "Ben de.",
+     "Me too.",
+     null,
+     null
+    ],
+    [
+     "Bende de öyle.",
+     "Same here.",
+     null,
+     null
+    ],
+    [
+     "Ben de değil.",
+     "Me neither.",
+     null,
+     "neither = olumsuza katılmak"
+    ],
+    [
+     "Nasıl yani? Neden?",
+     "How come?",
+     null,
+     "how come = nasıl oluyor da"
+    ],
+    [
+     "Ciddi misin?",
+     "Are you serious?",
+     null,
+     "serious = ciddi"
+    ],
+    [
+     "Çok komik.",
+     "That's so funny.",
+     null,
+     null
+    ],
+    [
+     "Ne demek istediğini anlıyorum.",
+     "I know what you mean.",
+     null,
+     null
+    ],
+    [
+     "Tam bunu söyleyecektim.",
+     "I was just about to say that.",
+     null,
+     "about to = -mek üzere"
+    ],
+    [
+     "Sana bir şey söyleyeyim.",
+     "Let me tell you something.",
+     null,
+     null
+    ],
+    [
+     "Nerede kalmıştım?",
+     "Where was I?",
+     null,
+     null
+    ],
+    [
+     "Ne hakkında konuşuyorduk?",
+     "What were we talking about?",
+     null,
+     null
+    ],
+    [
+     "Uzun hikâye.",
+     "It's a long story.",
+     null,
+     null
+    ],
+    [
+     "Uzun lafın kısası, uçağı kaçırdık.",
+     "Long story short, we missed the flight.",
+     null,
+     "long story short = uzun lafın kısası"
+    ],
+    [
+     "Şaka yapıyorum.",
+     "I'm just kidding.",
+     null,
+     "kid = şaka yapmak"
+    ],
+    [
+     "Boş ver. Önemli değil.",
+     "Never mind. It's not important.",
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "id": "temel-P",
+   "letter": "P",
+   "start": 376,
+   "date": "Cümle 376–400",
+   "title": "Set P · Davet ve teklif",
+   "sub": "Günlük hayatta en çok kullanılan doğal cümleler. Notlarda kelime anlamları var.",
+   "items": [
+    [
+     "Bizimle akşam yemeği yemek ister misin?",
+     "Would you like to have dinner with us?",
+     null,
+     "would you like to = ister misin"
+    ],
+    [
+     "Bizimle gelmek ister misin?",
+     "Do you want to come with us?",
+     null,
+     null
+    ],
+    [
+     "Bu akşam bize gelsene.",
+     "Why don't you come over tonight?",
+     null,
+     "come over = (eve) gelmek"
+    ],
+    [
+     "Çok isterim!",
+     "I'd love to!",
+     null,
+     null
+    ],
+    [
+     "Harika olur. Saat kaçta?",
+     "That sounds great. What time?",
+     null,
+     null
+    ],
+    [
+     "Teşekkürler ama gelemem. Belki bir dahaki sefere.",
+     "Thanks, but I can't. Maybe next time.",
+     null,
+     "next time = bir dahaki sefere"
+    ],
+    [
+     "Kusura bakma, zaten planım var.",
+     "Sorry, I already have plans.",
+     null,
+     "already = zaten"
+    ],
+    [
+     "Bu hafta sonu dışarı çıkalım.",
+     "Let's go out this weekend.",
+     null,
+     "go out = dışarı çıkmak"
+    ],
+    [
+     "Bir şey içmek ister misin?",
+     "Would you like something to drink?",
+     null,
+     null
+    ],
+    [
+     "Sana bir şey getireyim mi?",
+     "Can I get you anything?",
+     null,
+     null
+    ],
+    [
+     "Sana yardım etmemi ister misin?",
+     "Do you want me to help you?",
+     null,
+     null
+    ],
+    [
+     "Gidelim mi?",
+     "Shall we go?",
+     null,
+     "shall we = ...elim mi"
+    ],
+    [
+     "Kahve eşliğinde hasret giderelim.",
+     "Let's catch up over coffee.",
+     null,
+     "catch up = hasret gidermek"
+    ],
+    [
+     "Ben de varım!",
+     "Count me in!",
+     null,
+     "count in = dahil etmek"
+    ],
+    [
+     "Bu sefer pas geçeyim.",
+     "I'll pass this time.",
+     null,
+     "pass = pas geçmek"
+    ],
+    [
+     "İstediğin zaman beni arayabilirsin.",
+     "Feel free to call me anytime.",
+     null,
+     "feel free = çekinme · anytime = her zaman"
+    ],
+    [
+     "Burada her zaman başımızın üstünde yerin var.",
+     "You're always welcome here.",
+     null,
+     "welcome = hoş karşılanan"
+    ],
+    [
+     "Fikrini değiştirirsen haber ver.",
+     "Let me know if you change your mind.",
+     null,
+     null
+    ],
+    [
+     "Onun yerine yarına ne dersin?",
+     "How about tomorrow instead?",
+     null,
+     "how about = ... ne dersin"
+    ],
+    [
+     "Sahile gitmeye ne dersin?",
+     "What about going to the beach?",
+     null,
+     null
+    ],
+    [
+     "Ben yiyecek bir şeyler getiririm.",
+     "I'll bring something to eat.",
+     null,
+     null
+    ],
+    [
+     "Beni davet ettiğin için teşekkürler.",
+     "Thanks for inviting me.",
+     null,
+     "invite = davet etmek"
+    ],
+    [
+     "Benden, ben ısmarlıyorum.",
+     "It's my treat.",
+     null,
+     "treat = ısmarlama"
+    ],
+    [
+     "Bunu ben ödeyeyim.",
+     "Let me get this one.",
+     null,
+     "get = (hesabı) ödemek"
+    ],
+    [
+     "Geliyor musun, gelmiyor musun?",
+     "Are you coming or not?",
+     null,
+     null
+    ]
+   ]
+  },
+  {
+   "id": "temel-Q",
+   "letter": "Q",
+   "start": 401,
+   "date": "Cümle 401–425",
+   "title": "Set Q · Hatırlamak, unutmak, öğrenmek",
+   "sub": "Günlük hayatta en çok kullanılan doğal cümleler. Notlarda kelime anlamları var.",
+   "items": [
+    [
+     "Adını unuttum.",
+     "I forgot his name.",
+     null,
+     null
+    ],
+    [
+     "Aklımdan çıkmış.",
+     "It slipped my mind.",
+     null,
+     "slip = kaymak"
+    ],
+    [
+     "Beni aramayı unutma.",
+     "Don't forget to call me.",
+     null,
+     null
+    ],
+    [
+     "Yarın bana hatırlatabilir misin?",
+     "Can you remind me tomorrow?",
+     null,
+     "remind = hatırlatmak"
+    ],
+    [
+     "Seni hatırlıyorum. Geçen yıl tanışmıştık.",
+     "I remember you. We met last year.",
+     null,
+     null
+    ],
+    [
+     "Nereye koyduğumu hatırlayamıyorum.",
+     "I can't remember where I put it.",
+     null,
+     null
+    ],
+    [
+     "Ha, şimdi hatırladım!",
+     "Oh, now I remember!",
+     null,
+     null
+    ],
+    [
+     "Dilimin ucunda.",
+     "It's on the tip of my tongue.",
+     null,
+     "tip of my tongue = dilimin ucunda"
+    ],
+    [
+     "Bugün çok şey öğrendim.",
+     "I learned a lot today.",
+     null,
+     null
+    ],
+    [
+     "Hâlâ öğreniyorum.",
+     "I'm still learning.",
+     null,
+     null
+    ],
+    [
+     "İşleye işleye demir ışıldar.",
+     "Practice makes perfect.",
+     null,
+     "practice = pratik"
+    ],
+    [
+     "Daha çok pratik yapmam lazım.",
+     "I need to practice more.",
+     null,
+     null
+    ],
+    [
+     "Her gün daha iyiye gidiyorum.",
+     "I'm getting better every day.",
+     null,
+     "get better = gelişmek"
+    ],
+    [
+     "Notlarıma bakayım.",
+     "Let me check my notes.",
+     null,
+     null
+    ],
+    [
+     "Unutmamam için yazabilir misin?",
+     "Could you write it down so I don't forget?",
+     null,
+     null
+    ],
+    [
+     "Çözdüm.",
+     "I figured it out.",
+     null,
+     "figure out = çözmek"
+    ],
+    [
+     "Bunu nasıl kullanacağımı çözemiyorum.",
+     "I can't figure out how to use this.",
+     null,
+     null
+    ],
+    [
+     "Bir süredir sana bir şey sormak istiyordum.",
+     "I've been meaning to ask you something.",
+     null,
+     "meaning to = yapmayı düşünüyordum"
+    ],
+    [
+     "Bunu bilmiyordum.",
+     "I didn't know that.",
+     null,
+     null
+    ],
+    [
+     "Bilmek iyi oldu. Teşekkürler.",
+     "Good to know. Thanks.",
+     null,
+     null
+    ],
+    [
+     "Bunu aklımda tutacağım.",
+     "I'll keep that in mind.",
+     null,
+     "keep in mind = akılda tutmak"
+    ],
+    [
+     "Bir hata yaptım ama ondan ders aldım.",
+     "I made a mistake, but I learned from it.",
+     null,
+     "make a mistake = hata yapmak"
+    ],
+    [
+     "Tekrar deneyelim.",
+     "Let's try again.",
+     null,
+     null
+    ],
+    [
+     "Henüz buna alışık değilim.",
+     "I'm not used to it yet.",
+     null,
+     "used to it = alışık · yet = henüz"
+    ],
+    [
+     "Pes etme. Devam et.",
+     "Don't give up. Keep going.",
+     null,
+     "give up = pes etmek"
+    ]
+   ]
+  },
+  {
+   "id": "temel-R",
+   "letter": "R",
+   "start": 426,
+   "date": "Cümle 426–450",
+   "title": "Set R · Geçmiş ve deneyim",
+   "sub": "Günlük hayatta en çok kullanılan doğal cümleler. Notlarda kelime anlamları var.",
+   "items": [
+    [
+     "Hiç Londra'ya gittin mi?",
+     "Have you ever been to London?",
+     null,
+     "have you ever = hiç ...dın mı"
+    ],
+    [
+     "Oraya hiç gitmedim ama gitmek istiyorum.",
+     "I've never been there, but I want to go.",
+     null,
+     null
+    ],
+    [
+     "Geçen ay Kenya'ya gittim.",
+     "I went to Kenya last month.",
+     null,
+     "Zaman varsa went"
+    ],
+    [
+     "Hiç Türk kahvesi denedin mi?",
+     "Have you ever tried Turkish coffee?",
+     null,
+     "try = denemek"
+    ],
+    [
+     "Oraya iki kez gittim.",
+     "I've been there twice.",
+     null,
+     "twice = iki kez"
+    ],
+    [
+     "Eskiden her hafta futbol oynardım.",
+     "I used to play football every week.",
+     null,
+     "used to = eskiden ...rdım"
+    ],
+    [
+     "Eskiden kahveyi sevmezdim.",
+     "I didn't use to like coffee.",
+     null,
+     null
+    ],
+    [
+     "Dün ne yaptın?",
+     "What did you do yesterday?",
+     null,
+     null
+    ],
+    [
+     "Evde kaldım ve dinlendim.",
+     "I stayed home and relaxed.",
+     null,
+     "relax = dinlenmek"
+    ],
+    [
+     "Hafta sonun nasıldı?",
+     "How was your weekend?",
+     null,
+     null
+    ],
+    [
+     "Harikaydı. Sahile gittik.",
+     "It was great. We went to the beach.",
+     null,
+     null
+    ],
+    [
+     "İngilizce öğrenmeye ne zaman başladın?",
+     "When did you start learning English?",
+     null,
+     null
+    ],
+    [
+     "Onu on yıldır tanıyorum.",
+     "I've known him for ten years.",
+     null,
+     "for = (süre) -dır"
+    ],
+    [
+     "2024'ten beri burada yaşıyorum.",
+     "I've lived here since 2024.",
+     null,
+     "since = -den beri"
+    ],
+    [
+     "İşi az önce bitirdim.",
+     "I just finished work.",
+     null,
+     "just = az önce"
+    ],
+    [
+     "O filmi henüz izlemedim.",
+     "I haven't seen that movie yet.",
+     null,
+     "yet = henüz"
+    ],
+    [
+     "Yemek yedin mi?",
+     "Have you eaten yet?",
+     null,
+     null
+    ],
+    [
+     "Sana zaten söyledim.",
+     "I already told you.",
+     null,
+     "already = zaten"
+    ],
+    [
+     "Hayatımın en güzel günüydü.",
+     "It was the best day of my life.",
+     null,
+     null
+    ],
+    [
+     "Çocukken küçük bir kasabada yaşıyordum.",
+     "When I was a kid, I lived in a small town.",
+     null,
+     "kid = çocuk · town = kasaba"
+    ],
+    [
+     "Aradığında uyuyordum.",
+     "I was sleeping when you called.",
+     null,
+     null
+    ],
+    [
+     "Otobüsü bekliyorduk ama hiç gelmedi.",
+     "We were waiting for the bus, but it never showed up.",
+     null,
+     "show up = gelmek, ortaya çıkmak"
+    ],
+    [
+     "Seni aramalıydım ama tamamen unuttum.",
+     "I should've called you, but I totally forgot.",
+     null,
+     "should've = -malıydım"
+    ],
+    [
+     "Bana daha önce söyleseydin, sana yardım edebilirdim.",
+     "If you'd told me earlier, I could've helped you.",
+     null,
+     "could've = -ebilirdim"
+    ],
+    [
+     "Son görüşmemizin üzerinden uzun zaman geçti.",
+     "It's been a long time since we last met.",
+     null,
+     "since = -den beri"
+    ]
+   ]
+  },
+  {
+   "id": "temel-S",
+   "letter": "S",
+   "start": 451,
+   "date": "Cümle 451–475",
+   "title": "Set S · Tavsiye ve fikir",
+   "sub": "Günlük hayatta en çok kullanılan doğal cümleler. Notlarda kelime anlamları var.",
+   "items": [
+    [
+     "Bunu denemelisin.",
+     "You should try it.",
+     null,
+     "should = -meli"
+    ],
+    [
+     "Bu kadar endişelenmemelisin.",
+     "You shouldn't worry so much.",
+     null,
+     null
+    ],
+    [
+     "Senin yerinde olsam işi kabul ederdim.",
+     "If I were you, I'd take the job.",
+     null,
+     "if I were you = senin yerinde olsam"
+    ],
+    [
+     "Senin yerinde olsam bunu yapmazdım.",
+     "I wouldn't do that if I were you.",
+     null,
+     null
+    ],
+    [
+     "Neden ona sormuyorsun? Sor bence.",
+     "Why don't you ask him?",
+     null,
+     "why don't you = önerirken kullanılır"
+    ],
+    [
+     "Sence ne yapmalıyım?",
+     "What do you think I should do?",
+     null,
+     null
+    ],
+    [
+     "Benim yerimde olsan ne yapardın?",
+     "What would you do if you were me?",
+     null,
+     null
+    ],
+    [
+     "Biraz beklemek daha iyi.",
+     "It's better to wait a little.",
+     null,
+     null
+    ],
+    [
+     "Değmez.",
+     "It's not worth it.",
+     null,
+     "worth = değer"
+    ],
+    [
+     "Denemeye değer.",
+     "It's worth a try.",
+     null,
+     null
+    ],
+    [
+     "Kapıyı kilitlediğinden emin ol.",
+     "Make sure you lock the door.",
+     null,
+     "make sure = emin olmak"
+    ],
+    [
+     "Dikkat et, sıcak.",
+     "Be careful, it's hot.",
+     null,
+     "careful = dikkatli"
+    ],
+    [
+     "Üstüne alınma.",
+     "Don't take it personally.",
+     null,
+     "personally = kişisel olarak"
+    ],
+    [
+     "Kafana takma, rahat ol.",
+     "Take it easy.",
+     null,
+     "take it easy = rahat ol"
+    ],
+    [
+     "Bana güven, işe yarayacak.",
+     "Trust me, it'll work.",
+     null,
+     "trust = güvenmek · work = işe yaramak"
+    ],
+    [
+     "Emin değilim ama bence işe yarayabilir.",
+     "I'm not sure, but I think it might work.",
+     null,
+     "might = -ebilir"
+    ],
+    [
+     "Yurt dışında okumayı hiç düşündün mü?",
+     "Have you thought about studying abroad?",
+     null,
+     null
+    ],
+    [
+     "Öğrenmenin en iyi yolu her gün pratik yapmak.",
+     "The best way to learn is to practice every day.",
+     null,
+     "way = yol"
+    ],
+    [
+     "Şimdi çıksan iyi olur, yoksa geç kalacaksın.",
+     "You'd better leave now, or you'll be late.",
+     null,
+     "you'd better = ...san iyi olur · or = yoksa"
+    ],
+    [
+     "Karar vermeden önce bunu düşünelim.",
+     "Let's think about it before we decide.",
+     null,
+     "decide = karar vermek"
+    ],
+    [
+     "İyi bir fikir ama çok riskli.",
+     "It's a good idea, but it's too risky.",
+     null,
+     "risky = riskli"
+    ],
+    [
+     "Biraz zaman tanı.",
+     "Give it some time.",
+     null,
+     null
+    ],
+    [
+     "İçgüdüne güven.",
+     "Go with your gut.",
+     null,
+     "gut = içgüdü (kelimesi kelimesine: bağırsak)"
+    ],
+    [
+     "Bunu yarına erteleme.",
+     "Don't put it off until tomorrow.",
+     null,
+     "put off = ertelemek"
+    ],
+    [
+     "Akıllıca bir hamle.",
+     "That's a smart move.",
+     null,
+     "move = hamle"
+    ]
+   ]
+  },
+  {
+   "id": "temel-T",
+   "letter": "T",
+   "start": 476,
+   "date": "Cümle 476–500",
+   "title": "Set T · Vedalaşma ve kapanış",
+   "sub": "Günlük hayatta en çok kullanılan doğal cümleler. Notlarda kelime anlamları var.",
+   "items": [
+    [
+     "Şimdi gitmem lazım.",
+     "I've got to go now.",
+     null,
+     "I've got to = -mem lazım (günlük dil)"
+    ],
+    [
+     "Seninle konuşmak güzeldi.",
+     "It was nice talking to you.",
+     null,
+     null
+    ],
+    [
+     "Tanıştığımıza memnun oldum. (vedalaşırken)",
+     "It was nice meeting you.",
+     null,
+     null
+    ],
+    [
+     "Kendine iyi bak!",
+     "Take care!",
+     null,
+     null
+    ],
+    [
+     "Yakında görüşürüz.",
+     "See you soon.",
+     null,
+     null
+    ],
+    [
+     "Yarın görüşürüz.",
+     "See you tomorrow.",
+     null,
+     null
+    ],
+    [
+     "İyi günler!",
+     "Have a nice day!",
+     null,
+     null
+    ],
+    [
+     "İyi hafta sonları!",
+     "Have a good weekend!",
+     null,
+     null
+    ],
+    [
+     "Sağ ol, sana da.",
+     "Thanks, you too.",
+     null,
+     null
+    ],
+    [
+     "İyi yolculuklar!",
+     "Have a safe trip!",
+     null,
+     null
+    ],
+    [
+     "İyi geceler. İyi uykular.",
+     "Good night. Sleep well.",
+     null,
+     null
+    ],
+    [
+     "Ailene benden selam söyle.",
+     "Say hi to your family for me.",
+     null,
+     null
+    ],
+    [
+     "İletişimde kalalım.",
+     "Let's keep in touch.",
+     null,
+     "keep in touch = iletişimde kalmak"
+    ],
+    [
+     "Eve varınca beni ara.",
+     "Call me when you get home.",
+     null,
+     null
+    ],
+    [
+     "Seni özleyeceğim.",
+     "I'll miss you.",
+     null,
+     null
+    ],
+    [
+     "Her şey için teşekkürler.",
+     "Thanks for everything.",
+     null,
+     null
+    ],
+    [
+     "Çok güzel vakit geçirdim.",
+     "I had a great time.",
+     null,
+     null
+    ],
+    [
+     "Bunu bir ara tekrar yapmalıyız.",
+     "We should do this again sometime.",
+     null,
+     null
+    ],
+    [
+     "Kusura bakma, bugün erken çıkmam gerekiyor.",
+     "Sorry, I need to leave early today.",
+     null,
+     null
+    ],
+    [
+     "Geç oluyor. Gitmeliyim.",
+     "It's getting late. I should go.",
+     null,
+     null
+    ],
+    [
+     "Geldiğin için teşekkürler.",
+     "Thanks for coming.",
+     null,
+     null
+    ],
+    [
+     "Dikkatli sür.",
+     "Drive safe.",
+     null,
+     "drive = araba sürmek"
+    ],
+    [
+     "Seni kapıya kadar geçireyim.",
+     "Let me walk you out.",
+     null,
+     "walk out = uğurlamak"
+    ],
+    [
+     "Hoşça kal, her şeyde bol şans.",
+     "Bye, and good luck with everything.",
+     null,
+     null
+    ],
+    [
+     "Bir dahaki sefere görüşürüz!",
+     "See you next time!",
+     null,
+     null
     ]
    ]
   }

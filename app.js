@@ -254,12 +254,15 @@
       var total = ITEMS.length, known = 0, weak = 0;
       ITEMS.forEach(function (it) { var s = state(it.id); if (s === "known") known++; else if (s === "weak") weak++; });
       var ttsBad = A && A.ttsOk && !A.ttsOk() && ttsChecked;
-      var lastSet = SETS[SETS.length - 1];
+      var coreSets = SETS.filter(function (x) { return x.start; }).sort(function (a, b) { return a.start - b.start; });
+      var nextSet = coreSets.filter(function (x) { var t = setStats(x); return t.k < t.n; })[0] || coreSets[coreSets.length - 1];
+      var lastSet = nextSet || SETS[SETS.length - 1];
+      var lastLabel = nextSet ? "Sıradaki set · " + nextSet.date : "Son ders · " + (lastSet ? lastSet.date : "");
       return top("Her Yerde İngilizce", "Claude ile derslerimiz") +
         (ttsBad ? '<div class="banner"><div><b>İngilizce ses bulunamadı.</b> Telefonda Ayarlar › Metin okuma bölümünden Google ses motorunu seç ve İngilizce (ABD) sesi indir.</div><div class="btns"><button class="btn small" data-act="ttsSettings">Ses ayarlarını aç</button></div></div>' : "") +
         '<section class="hero"><div><h2>Günün tekrarı</h2><p>10 karışık cümle. Önce zorlandıkların, sonra hiç görmediklerin gelir.</p></div>' +
         '<button class="btn" data-act="startMixed">' + I.play + "Başla</button></section>" +
-        (lastSet ? '<div class="label">Son ders · ' + esc(lastSet.date) + '</div>' + lessonCard(lastSet) : "") +
+        (lastSet ? '<div class="label">' + esc(lastLabel) + '</div>' + lessonCard(lastSet) : "") +
         '<div class="label">İlerleme</div><div class="stats">' +
         '<div class="stat"><b>' + total + "</b><span>Cümle</span></div>" +
         '<div class="stat good"><b>' + known + "</b><span>Öğrendim</span></div>" +
@@ -298,11 +301,12 @@
     },
 
     sets: function () {
-      var list = SETS.slice().reverse();
-      return top("Derslerim", "Sesli derslerde çalıştığımız cümleler") +
-        '<p class="lead">Her ders kendi tarihiyle burada. En yenisi en üstte.</p>' +
-        (list.length ? '<div class="list" style="margin-top:12px">' + list.map(setRow).join("") + "</div>"
-          : '<p class="lead" style="margin-top:16px">Henüz ders eklenmedi.</p>');
+      var core = SETS.filter(function (x) { return x.start; }).sort(function (a, b) { return a.start - b.start; });
+      var other = SETS.filter(function (x) { return !x.start; }).reverse();
+      return top("Derslerim", "Setler ve sesli dersler") +
+        (core.length ? '<div class="label">En çok kullanılan ' + core.reduce(function (t, x) { return t + x.items.length; }, 0) + ' cümle</div><div class="list">' + core.map(setRow).join("") + "</div>" : "") +
+        (other.length ? '<div class="label">Sesli derslerden</div><div class="list">' + other.map(setRow).join("") + "</div>" : "") +
+        (SETS.length ? "" : '<p class="lead" style="margin-top:16px">Henüz ders eklenmedi.</p>');
     },
 
     set: function (a, c) {
@@ -313,7 +317,7 @@
         '<div class="list" style="margin:12px 0 8px">' + toggleRow("hideEn", "İngilizceyi gizle", "Önce kendin kur, sonra dokun") + "</div>" +
         '<div class="list">' + st.items.map(function (e, i) {
           var id = "d:" + st.id + ":" + i, hid = S.hideEn && !c.rev[i];
-          return '<div class="ex' + (c.playing === i ? " playing" : "") + '" data-i="' + i + '"><span class="num">' + (i + 1) + '</span><button class="tx" data-act="setTap" data-i="' + i + '"><div class="tr">' + esc(e[0]) + '</div><div class="en' + (hid ? ' hid">Göstermek için dokun' : '">' + esc(e[1])) + "</div>" +
+          return '<div class="ex' + (c.playing === i ? " playing" : "") + '" data-i="' + i + '"><span class="num">' + ((st.start || 1) + i) + '</span><button class="tx" data-act="setTap" data-i="' + i + '"><div class="tr">' + esc(e[0]) + '</div><div class="en' + (hid ? ' hid">Göstermek için dokun' : '">' + esc(e[1])) + "</div>" +
             (e[3] && !hid ? '<div class="hint">' + esc(e[3]) + "</div>" : "") + "</button>" +
             dots(id) +
             '<button class="btn icon small" data-act="say" data-t="' + esc(e[1]) + '" aria-label="Dinle">' + I.spk + "</button>" +
@@ -439,7 +443,7 @@
   }
   function setRow(st) {
     var x = setStats(st);
-    return '<button class="row" data-act="set" data-id="' + st.id + '"><span class="num">' + x.n + '</span><div class="main"><div class="t">' + esc(st.title) + '</div><div class="s">' + esc(st.date) + " · " + x.k + "/" + x.n + ' öğrenildi</div></div><span class="chev">' + I.chev + "</span></button>";
+    return '<button class="row" data-act="set" data-id="' + st.id + '"><span class="num">' + esc(st.letter || x.n) + '</span><div class="main"><div class="t">' + esc(st.title) + '</div><div class="s">' + esc(st.date) + " · " + x.k + "/" + x.n + ' öğrenildi</div></div><span class="chev">' + I.chev + "</span></button>";
   }
   function lessonCard(st) {
     var x = setStats(st), pct = x.n ? Math.round(x.k / x.n * 100) : 0;
