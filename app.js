@@ -86,8 +86,48 @@
     var rate = slow ? 0.62 : 0.92;
     var id = "u" + (++sid);
     if (opt.onDone) cbs[id] = opt.onDone;
+    if (song.el && !song.el.paused) song.el.pause();
     if (!S.deviceVoice && playRecorded(text, slow, id)) return;
     deviceSpeak(text, rate, id);
+  }
+  // Ritimli tekrar parçaları (songs/A1.mp3 ...): ekran değişse de çalmaya devam eder
+  var song = { el: null, key: null, l: null, p: 0, n: 0, start: 1 };
+  function mmss(x) { x = Math.max(0, Math.floor(x || 0)); return Math.floor(x / 60) + ":" + ("0" + (x % 60)).slice(-2); }
+  function songRange() { var a = song.start + (song.p - 1) * 5; return a + "–" + (a + 4); }
+  function songInfo() {
+    var el = document.getElementById("songInfo"); if (!el || !song.key) return;
+    var a = song.el;
+    el.textContent = song.key + " · cümle " + songRange() + " · " + mmss(a.currentTime) + (isFinite(a.duration) ? " / " + mmss(a.duration) : "");
+  }
+  function songRefresh() { if (cur().n === "set") rerender(); }
+  function songPlay(l, p, n, start) {
+    var key = l + p;
+    if (!song.el) {
+      var a = song.el = new Audio(); a.preload = "auto";
+      a.ontimeupdate = songInfo;
+      a.onplay = songRefresh; a.onpause = songRefresh;
+      a.onended = function () { if (song.p < song.n) songPlay(song.l, song.p + 1, song.n, song.start); else { song.key = null; songRefresh(); } };
+      a.onerror = function () { song.key = null; toast("Parça açılamadı, internetini kontrol et"); songRefresh(); };
+    }
+    if (song.key === key) { if (song.el.paused) song.el.play(); else song.el.pause(); return; }
+    if (player) { try { player.pause(); } catch (e) {} }
+    if (window.speechSynthesis) { try { speechSynthesis.cancel(); } catch (e) {} }
+    song.key = key; song.l = l; song.p = p; song.n = n; song.start = start;
+    song.el.src = "songs/" + key + ".mp3";
+    var pr = song.el.play(); if (pr && pr.catch) pr.catch(function () {});
+    try {
+      if (navigator.mediaSession && window.MediaMetadata) navigator.mediaSession.metadata = new MediaMetadata({ title: "Set " + key + " · cümle " + songRange(), artist: "Ritimli tekrar", album: "Her Yerde İngilizce" });
+    } catch (e) {}
+    songRefresh();
+  }
+  function songCard(st) {
+    if (!st.songs || !st.letter) return "";
+    var h = '<section class="lesson" style="margin:12px 0 8px"><div class="lt">Ritimli tekrar</div><div class="ls">İngilizce, Türkçesi, yine İngilizce, sonra boşlukta sen söyle. Parçalar sırayla devam eder.</div><div class="btns grow" style="flex-wrap:nowrap;gap:6px">';
+    for (var p = 1; p <= st.songs; p++) {
+      var k = st.letter + p, on = song.key === k, pl = on && song.el && !song.el.paused;
+      h += '<button class="btn' + (on ? " primary" : "") + '" style="padding:0 4px;min-width:0;gap:4px" data-act="song" data-l="' + st.letter + '" data-p="' + p + '" data-n="' + st.songs + '" data-s="' + (st.start || 1) + '" aria-label="' + k + (pl ? " durdur" : " çal") + '">' + (pl ? I.stop : "") + k + "</button>";
+    }
+    return h + '</div><div class="ls" id="songInfo" style="margin-top:0;font-variant-numeric:tabular-nums">' + (song.key && song.l === st.letter ? song.key + " · cümle " + songRange() : "Dinlemek için bir parçaya dokun") + "</div></section>";
   }
   // Kayıtlı doğal ses (audio/index.json); yoksa telefonun sesi
   var player = null;
@@ -314,7 +354,7 @@
       c.rev = c.rev || {};
       return top(st.title, st.date, true) +
         (st.sub ? '<p class="lead">' + esc(st.sub) + "</p>" : "") +
-        '<div class="list" style="margin:12px 0 8px">' + toggleRow("hideEn", "İngilizceyi gizle", "Önce kendin kur, sonra dokun") + "</div>" +
+        '<div class="list" style="margin:12px 0 8px">' + toggleRow("hideEn", "İngilizceyi gizle", "Önce kendin kur, sonra dokun") + "</div>" + songCard(st) +
         '<div class="list">' + st.items.map(function (e, i) {
           var id = "d:" + st.id + ":" + i, hid = S.hideEn && !c.rev[i];
           return '<div class="ex' + (c.playing === i ? " playing" : "") + '" data-i="' + i + '"><span class="num">' + ((st.start || 1) + i) + '</span><button class="tx" data-act="setTap" data-i="' + i + '"><div class="tr">' + esc(e[0]) + '</div><div class="en' + (hid ? ' hid">Göstermek için dokun' : '">' + esc(e[1])) + "</div>" +
@@ -542,6 +582,7 @@
       case "scene": go("scene", { id: el.dataset.id }); break;
       case "verb": go("verb", { id: el.dataset.id }); break;
       case "set": go("set", { id: el.dataset.id }); break;
+      case "song": songPlay(el.dataset.l, +el.dataset.p, +el.dataset.n, +el.dataset.s); break;
       case "tab": setTab(el.dataset.t); break;
       case "voices": go("voices"); break;
       case "pickVoice": S.voice = el.dataset.v; S.deviceVoice = true; save("hyi_s", S); rerender(); speak("Hi! I'm on my way. Let me know if you need anything."); break;

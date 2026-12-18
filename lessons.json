@@ -1,6 +1,6 @@
 {
- "version": 8,
- "updated": "6 Aralık 2026",
+ "version": 9,
+ "updated": "19 Aralık 2026",
  "scenes": [
   {
    "id": "kafe",
@@ -1979,7 +1979,8 @@
      null,
      null
     ]
-   ]
+   ],
+   "songs": 5
   },
   {
    "id": "kalip-B",
@@ -2139,7 +2140,8 @@
      null,
      "kind of you = senin inceliğin"
     ]
-   ]
+   ],
+   "songs": 5
   },
   {
    "id": "kalip-C",
@@ -2299,7 +2301,8 @@
      null,
      "just to be clear = netleştirmek için"
     ]
-   ]
+   ],
+   "songs": 5
   },
   {
    "id": "kalip-D",
@@ -2459,7 +2462,8 @@
      null,
      "believe it or not = ister inan ister inanma"
     ]
-   ]
+   ],
+   "songs": 5
   },
   {
    "id": "kalip-E",
@@ -2619,7 +2623,8 @@
      null,
      null
     ]
-   ]
+   ],
+   "songs": 5
   },
   {
    "id": "kalip-F",
@@ -2779,7 +2784,8 @@
      null,
      null
     ]
-   ]
+   ],
+   "songs": 5
   },
   {
    "id": "kalip-G",
@@ -2939,7 +2945,8 @@
      null,
      "keep in touch = iletişimde kalmak"
     ]
-   ]
+   ],
+   "songs": 5
   },
   {
    "id": "kalip-H",
@@ -3099,7 +3106,8 @@
      null,
      "get going = yola koyulmak"
     ]
-   ]
+   ],
+   "songs": 5
   },
   {
    "id": "kalip-I",
@@ -3259,7 +3267,8 @@
      null,
      "had no idea = hiç bilmiyordum"
     ]
-   ]
+   ],
+   "songs": 5
   },
   {
    "id": "kalip-J",
@@ -3419,7 +3428,8 @@
      null,
      "if I had = olsa · I'd = -ırdım"
     ]
-   ]
+   ],
+   "songs": 5
   },
   {
    "id": "kalip-K",
@@ -3579,7 +3589,8 @@
      null,
      null
     ]
-   ]
+   ],
+   "songs": 5
   },
   {
    "id": "kalip-L",
@@ -3739,7 +3750,8 @@
      null,
      "warranty = garanti · repair = tamir"
     ]
-   ]
+   ],
+   "songs": 5
   },
   {
    "id": "kalip-M",
@@ -3899,7 +3911,8 @@
      null,
      null
     ]
-   ]
+   ],
+   "songs": 5
   },
   {
    "id": "kalip-N",
@@ -4059,7 +4072,8 @@
      null,
      "without you = sensiz"
     ]
-   ]
+   ],
+   "songs": 5
   },
   {
    "id": "kalip-O",
@@ -4219,7 +4233,8 @@
      null,
      null
     ]
-   ]
+   ],
+   "songs": 5
   },
   {
    "id": "kalip-P",
@@ -4379,7 +4394,8 @@
      null,
      "book = ayırtmak"
     ]
-   ]
+   ],
+   "songs": 5
   },
   {
    "id": "kalip-Q",
@@ -4539,7 +4555,8 @@
      null,
      "get better = gelişmek"
     ]
-   ]
+   ],
+   "songs": 5
   },
   {
    "id": "kalip-R",
@@ -4699,7 +4716,8 @@
      null,
      "looking back = geriye dönüp bakınca · decision = karar"
     ]
-   ]
+   ],
+   "songs": 5
   },
   {
    "id": "kalip-S",
@@ -4859,7 +4877,8 @@
      null,
      "give it a try = denemek"
     ]
-   ]
+   ],
+   "songs": 5
   },
   {
    "id": "kalip-T",
@@ -5019,7 +5038,8 @@
      null,
      "see you when I see you = ne zaman denk gelirsek"
     ]
-   ]
+   ],
+   "songs": 5
   }
  ]
 }
